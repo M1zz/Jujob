@@ -60,18 +60,11 @@ struct MoodSelectionView: View {
     }
 
     private var HeaderSection: some View {
-        VStack(spacing: 10) {
-            Text("오늘 기분이 어때요?")
-                .font(.system(.title, weight: .bold))
-                .accessibilityAddTraits(.isHeader)
-                .foregroundColor(.white)
-
-            Text("기분이나 상황에 맞는\n주접을 골라드릴게요!")
-                .font(.system(.callout))
-                .foregroundColor(.gray)
-                .multilineTextAlignment(.center)
-        }
-        .padding(.top, 20)
+        Text("오늘 기분이 어때요?")
+            .font(.system(.title, weight: .bold))
+            .accessibilityAddTraits(.isHeader)
+            .foregroundColor(.white)
+            .padding(.top, 20)
     }
 }
 

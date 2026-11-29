@@ -513,12 +513,6 @@ struct MainContentView: View {
     private var DeveloperContact: some View {
         VStack {
             createSectionHeader(title: String(localized: "개발자에게 문의"))
-            Text("버그 제보와 기능 제안을 환영합니다.")
-                .font(.system(.footnote))
-                .foregroundColor(.gray)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.leading, 15)
-                .padding(.top, 2)
                 .padding(.bottom, 10)
 
             VStack(spacing: 20) {

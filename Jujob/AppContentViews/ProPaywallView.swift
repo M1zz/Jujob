@@ -109,9 +109,8 @@ struct ProPaywallView: View {
             String(localized: "배경 색과 글자 색은 Pro에서 직접 고를 수 있어요.", comment: "Paywall lead: tried to change the widget background or text color")
         case .lineSpacing:
             String(localized: "행간 조절은 Pro에서 열려요.", comment: "Paywall lead: tried to change the widget line spacing")
-        case .streak:
-            String(localized: "7일 연속으로 주접을 받았어요. 오래 둘 위젯, 한 번에 꾸며 두세요.", comment: "Paywall lead: opened from the card shown on the day the 7-day streak achievement unlocks")
-        case .settings:
+        case .streak, .settings:
+            // 7일 연속 카드에서 왔으면 그 카드가 방금 같은 말을 했다.
             nil
         }
     }
