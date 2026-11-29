@@ -195,14 +195,10 @@ struct MainContentView: View {
     
     /// Main header text view
     private var HeaderView: some View {
-        VStack {
-            Text("오늘의 주접")
-                .font(.largeTitle).bold()
-                .accessibilityAddTraits(.isHeader)
-            Text("왜 우리애 기죽이고 그래요!\n스스로를 격려해 줄 한마디를 골라주세요!")
-                .font(.headline)
-                .foregroundColor(.secondary)
-        }.multilineTextAlignment(.center)
+        Text("오늘의 주접")
+            .font(.largeTitle).bold()
+            .accessibilityAddTraits(.isHeader)
+            .multilineTextAlignment(.center)
     }
     
     /// Editing tools container view
@@ -319,15 +315,7 @@ struct MainContentView: View {
     // MARK: - Detailed Settings Section
     private var DetailedSettings: some View {
         VStack(spacing: 30) {
-            VStack {
-                createSectionHeader(title: String(localized: "상세 설정"))
-                Text("위젯 모양과 글꼴을 세밀하게 조정하세요")
-                    .font(.system(.footnote))
-                    .foregroundColor(.gray)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.leading, 15)
-                    .padding(.top, 2)
-            }
+            createSectionHeader(title: String(localized: "상세 설정"))
 
             BackgroundGradient
             FontStyle

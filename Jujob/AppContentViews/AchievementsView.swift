@@ -222,12 +222,6 @@ struct AchievementCard: View {
             }
 
             Spacer()
-
-            if !achievement.isUnlocked {
-                Text("\(achievement.requirement)일")
-                    .font(.system(.subheadline))
-                    .foregroundColor(.gray)
-            }
         }
         .padding()
         .background(

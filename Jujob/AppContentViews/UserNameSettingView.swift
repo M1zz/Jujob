@@ -51,44 +51,26 @@ struct UserNameSettingView: View {
     }
 
     private var HeaderSection: some View {
-        VStack(spacing: 15) {
-            Image(systemName: "person.circle.fill")
-                .font(.system(size: 80))
-                .foregroundColor(.blue)
-                .accessibilityHidden(true)
-
-            Text("이름을 알려주세요!")
-                .font(.system(.title2, weight: .bold))
-                .accessibilityAddTraits(.isHeader)
-                .foregroundColor(.white)
-
-            Text("주접에서 '당신' 대신\n이름을 넣어드릴게요!")
-                .font(.system(.callout))
-                .foregroundColor(.gray)
-                .multilineTextAlignment(.center)
-        }
+        Text("주접에서 '당신' 대신\n이름을 넣어드릴게요!")
+            .font(.system(.callout))
+            .foregroundColor(.gray)
+            .multilineTextAlignment(.center)
     }
 
     private var InputSection: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("이름")
-                .font(.system(.callout, weight: .semibold))
-                .foregroundColor(.white)
-
-            TextField("이름을 입력하세요", text: $tempName)
-                .accessibilityLabel(Text("이름"))
-                .font(.system(.title3))
-                .foregroundColor(.white)
-                .padding()
-                .background(
-                    RoundedRectangle(cornerRadius: 12)
-                        .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-                )
-                .overlay(
-                    RoundedRectangle(cornerRadius: 12)
-                        .stroke(Color.blue.opacity(0.5), lineWidth: 1)
-                )
-        }
+        TextField("이름을 입력하세요", text: $tempName)
+            .accessibilityLabel(Text("이름"))
+            .font(.system(.title3))
+            .foregroundColor(.white)
+            .padding()
+            .background(
+                RoundedRectangle(cornerRadius: 12)
+                    .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: 12)
+                    .stroke(Color.blue.opacity(0.5), lineWidth: 1)
+            )
     }
 
     private var PreviewSection: some View {

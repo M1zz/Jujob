@@ -61,7 +61,6 @@ struct ProPaywallView: View {
                 .frame(maxWidth: .infinity)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("오늘의 주접 Pro")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -96,10 +95,6 @@ struct ProPaywallView: View {
             Text("오늘의 주접 Pro")
                 .font(.largeTitle.bold())
                 .accessibilityAddTraits(.isHeader)
-            Text("내 홈 화면에 어울리는 주접 위젯으로. 연 구독이나 평생 중에 고르세요.")
-                .font(.body)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
@@ -423,13 +418,9 @@ struct ProSettingsSection: View {
             if !pro.hasPro {
                 Button { pro.present(.settings) } label: {
                     row(icon: "sparkles", color: .orange) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text("오늘의 주접 Pro").font(.body.weight(.semibold))
-                            Text("글꼴 13종 · 배경 이미지 · 배경 색 · 글자 색 · 행간")
-                                .font(.body)
-                                .foregroundColor(.gray)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
+                        Text("글꼴 13종 · 배경 이미지 · 배경 색 · 글자 색 · 행간")
+                            .font(.body)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
             } else if pro.ownsLifetime {
