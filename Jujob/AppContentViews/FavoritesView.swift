@@ -101,6 +101,13 @@ struct FavoriteQuoteCard: View {
                 .multilineTextAlignment(.leading)
 
             HStack {
+                // 이 한마디만 내보내기. 공유 시트에서 클립키보드를 고르면 새 문구로 담긴다.
+                ShareLink(item: preferencesManager.customizeQuote(quoteText)) {
+                    Image(systemName: "square.and.arrow.up")
+                        .foregroundColor(.white)
+                }
+                .accessibilityLabel(Text("이 주접 공유"))
+
                 Spacer()
 
                 Button(action: {
