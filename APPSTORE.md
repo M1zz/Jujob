@@ -16,15 +16,15 @@ https://m1zz.github.io/Jujob/ko/index.html
 
 ### 이름
 
-오늘의 주접
+오늘의 주접 - 응원 명언 위젯
 
 ### 부제
 
-같이주접떨자
+매일 과하게 받는 칭찬 한마디
 
 ### 키워드
 
-명언,리이오,주접,응원,화이팅,오늘의주접,칭찬,위젯,자존감,격려,동기부여,힐링,좋은말,긍정,기분,출근,면접,위로
+리이오,화이팅,자존감,격려,동기부여,힐링,좋은말,긍정,기분,출근,면접,위로,확언,긍정확언,자신감,좋은글,힘내,파이팅,멘탈,덕질,기분전환,시험,데이트,운동,홈화면,행복,웃음,팬심
 
 ### 프로모션 텍스트
 
@@ -68,15 +68,15 @@ https://m1zz.github.io/Jujob/en/index.html
 
 ### 이름
 
-Daily Hype
+Daily Hype: Affirmation Widget
 
 ### 부제
 
-Gush Over Yourself, Together
+Over-the-top praise every day
 
 ### 키워드
 
-widget,quotes,motivation,affirmations,positive,cheer,confidence,uplifting,selflove,mood,peptalk
+quotes,motivation,positive,cheer,confidence,uplifting,selflove,mood,peptalk,compliments,selfesteem
 
 ### 프로모션 텍스트
 
@@ -120,7 +120,7 @@ https://m1zz.github.io/Jujob/en-GB/index.html
 
 ### 이름
 
-Daily Gush
+Daily Gush: Affirmation Widget
 
 ### 부제
 
@@ -128,7 +128,7 @@ Proper over-the-top praise
 
 ### 키워드
 
-widget,quotes,motivation,affirmations,compliment,confidence,cheer,banter,uplifting,mood,peptalk
+quotes,motivation,compliment,confidence,cheer,banter,uplifting,mood,peptalk,selfesteem,positive
 
 ### 프로모션 텍스트
 
@@ -172,15 +172,15 @@ https://m1zz.github.io/Jujob/zh-Hans/index.html
 
 ### 이름
 
-今日彩虹屁
+今日彩虹屁：鼓励语录小组件
 
 ### 부제
 
-一起夸夸，夸到飞起来
+每天收到一句超夸张的夸奖
 
 ### 키워드
 
-鼓励,打气,赞美,小组件,桌面组件,励志,语录,治愈,自信,正能量,心情,上班,面试,考试,健身,约会,安慰,情话,文案,加油,每日一句,暖心,表扬,搞笑,解压,小部件,桌面,夸人,暖心话,日常
+打气,赞美,桌面组件,励志,治愈,自信,正能量,心情,上班,面试,考试,健身,约会,安慰,情话,文案,加油,每日一句,暖心,表扬,搞笑,解压,小部件,桌面,夸人,暖心话,夸夸,自我肯定,早安,情绪价值
 
 ### 프로모션 텍스트
 
@@ -226,7 +226,7 @@ https://m1zz.github.io/Jujob/zh-Hant/index.html
 
 ### 이름
 
-今日彩虹屁
+今日彩虹屁：打氣語錄小工具
 
 ### 부제
 
@@ -234,7 +234,7 @@ https://m1zz.github.io/Jujob/zh-Hant/index.html
 
 ### 키워드
 
-小工具,誇獎,稱讚,打氣,加油,勵志,正能量,語錄,名言,金句,療癒,心情,自信,自我肯定,鼓勵,上班,面試,考試,健身,約會,暖心,情緒價值,桌面,安慰,搞笑,心靈雞湯,早安,晚安,打卡,收藏
+誇獎,加油,勵志,正能量,名言,金句,療癒,心情,自信,自我肯定,鼓勵,上班,面試,考試,健身,約會,暖心,情緒價值,桌面,安慰,搞笑,心靈雞湯,早安,晚安,打卡,收藏,讚美,誇誇,鼓舞,正面,早安圖
 
 ### 프로모션 텍스트
 
@@ -278,7 +278,7 @@ https://m1zz.github.io/Jujob/ja/index.html
 
 ### 이름
 
-今日のほめちぎり
+今日のほめちぎり：応援名言ウィジェット
 
 ### 부제
 
@@ -286,7 +286,7 @@ https://m1zz.github.io/Jujob/ja/index.html
 
 ### 키워드
 
-名言,励まし,応援,褒め言葉,ウィジェット,自己肯定感,癒やし,モチベーション,元気,出勤,面接,試験,デート,ポジティブ,ひとこと,やる気,恋愛,仕事,勉強,メンタル,前向き,名前入り,ホーム画面
+励まし,褒め言葉,自己肯定感,癒やし,モチベーション,元気,出勤,面接,試験,デート,ポジティブ,ひとこと,やる気,恋愛,仕事,勉強,メンタル,前向き,名前入り,ホーム画面,褒める,アファメーション
 
 ### 프로모션 텍스트
 
@@ -330,15 +330,15 @@ https://m1zz.github.io/Jujob/ru/index.html
 
 ### 이름
 
-Ода дня
+Ода дня: виджет поддержки
 
 ### 부제
 
-Давай немного перехвалим
+Щедрые комплименты каждый день
 
 ### 키워드
 
-цитаты,комплименты,виджет,мотивация,поддержка,настроение,самооценка,позитив,похвала,юмор,мемы,уют
+цитаты,мотивация,настроение,самооценка,позитив,похвала,юмор,мемы,уют,аффирмации,вдохновение,радость
 
 ### 프로모션 텍스트
 
@@ -382,7 +382,7 @@ https://m1zz.github.io/Jujob/es/index.html
 
 ### 이름
 
-Piropo del Día
+Piropo del Día: Afirmaciones
 
 ### 부제
 
@@ -435,15 +435,15 @@ https://m1zz.github.io/Jujob/de/index.html
 
 ### 이름
 
-Hype des Tages
+Hype des Tages: Mutmach-Widget
 
 ### 부제
 
-Lass uns gemeinsam schwärmen
+Täglich übertriebenes Lob
 
 ### 키워드
 
-Widget,Komplimente,Motivation,Sprüche,Zitate,Selbstliebe,Aufmunterung,Mutmacher,Trost,Prüfung,Lob
+Komplimente,Motivation,Sprüche,Zitate,Selbstliebe,Aufmunterung,Mutmacher,Trost,Prüfung,Affirmationen
 
 ### 프로모션 텍스트
 
@@ -487,7 +487,7 @@ https://m1zz.github.io/Jujob/fr/index.html
 
 ### 이름
 
-Trop Fan de Toi
+Trop Fan de Toi: Affirmations
 
 ### 부제
 
@@ -591,15 +591,15 @@ https://m1zz.github.io/Jujob/pt-BR/index.html
 
 ### 이름
 
-Elogio Exagerado
+Elogio Exagerado: Afirmações
 
 ### 부제
 
-Bora babar juntos
+Mensagens de incentivo diárias
 
 ### 키워드
 
-frases,motivacional,widget,autoestima,positividade,incentivo,humor,carinho,ânimo,mensagem,bomdia
+frases,motivacional,widget,autoestima,positividade,humor,carinho,ânimo,bomdia,motivação,confiança
 
 ### 프로모션 텍스트
 
@@ -643,7 +643,7 @@ https://m1zz.github.io/Jujob/th/index.html
 
 ### 이름
 
-ชมเว่อร์ทุกวัน
+ชมเว่อร์ทุกวัน: วิดเจ็ตกำลังใจ
 
 ### 부제
 
@@ -651,7 +651,7 @@ https://m1zz.github.io/Jujob/th/index.html
 
 ### 키워드
 
-คำคม,กำลังใจ,วิดเจ็ต,มั่นใจ,แรงบันดาลใจ,ผ่อนคลาย,สัมภาษณ์งาน,สอบ,ออกกำลังกาย,เดต,ตลก,คิดบวก,ปลอบใจ
+คำคม,มั่นใจ,แรงบันดาลใจ,ผ่อนคลาย,สัมภาษณ์งาน,สอบ,ออกกำลังกาย,เดต,ตลก,คิดบวก,ปลอบใจ,คำชม,เติมพลัง
 
 ### 프로모션 텍스트
 
@@ -695,15 +695,15 @@ https://m1zz.github.io/Jujob/vi/index.html
 
 ### 이름
 
-Khen Lố Mỗi Ngày
+Khen Lố Mỗi Ngày: Widget cổ vũ
 
 ### 부제
 
-Cùng nhau bốc thơm nhé
+Được tâng bốc hết cỡ cả ngày
 
 ### 키워드
 
-câu nói hay,động viên,cổ vũ,widget,tự tin,tích cực,tâm trạng,đi làm,phỏng vấn,thi cử,an ủi,chữa lành
+câu nói hay,động viên,tự tin,tích cực,tâm trạng,đi làm,phỏng vấn,thi cử,an ủi,chữa lành,khích lệ
 
 ### 프로모션 텍스트
 
@@ -747,15 +747,15 @@ https://m1zz.github.io/Jujob/cs/index.html
 
 ### 이름
 
-Pochvala dne
+Pochvala dne: motivační widget
 
 ### 부제
 
-Pojďme přehánět spolu
+Přehnané chvály na každý den
 
 ### 키워드
 
-citáty,motivace,widget,komplimenty,podpora,sebevědomí,povzbuzení,hlášky,nálada,ráno,rande,pohoda
+citáty,motivace,komplimenty,podpora,sebevědomí,povzbuzení,hlášky,nálada,ráno,rande,pohoda,afirmace
 
 ### 프로모션 텍스트
 
@@ -799,7 +799,7 @@ https://m1zz.github.io/Jujob/da/index.html
 
 ### 이름
 
-Dagens Ros
+Dagens Ros: Opmuntrings-widget
 
 ### 부제
 
@@ -807,7 +807,7 @@ Fuld skrue på komplimenterne
 
 ### 키워드
 
-citater,opmuntring,motivation,selvtillid,widget,humør,hygge,positiv,morgen,eksamen,jobsamtale,trøst
+citater,motivation,selvtillid,humør,hygge,positiv,morgen,eksamen,jobsamtale,trøst,peptalk,glæde,smil
 
 ### 프로모션 텍스트
 
@@ -851,15 +851,15 @@ https://m1zz.github.io/Jujob/el/index.html
 
 ### 이름
 
-Το Παίνεμα της Ημέρας
+Το Παίνεμα της Ημέρας: widget
 
 ### 부제
 
-Υπερβολικό κέφι, κάθε μέρα
+Υπερβολικοί έπαινοι καθημερινά
 
 ### 키워드
 
-widget,κομπλιμέντα,κίνητρο,αυτοπεποίθηση,θετική,σκέψη,ενθάρρυνση,ευτυχία,χαλάρωση,ρητά,διάθεση,άγχος
+κομπλιμέντα,κίνητρο,αυτοπεποίθηση,θετική,σκέψη,ενθάρρυνση,ευτυχία,χαλάρωση,ρητά,διάθεση,άγχος,γέλιο
 
 ### 프로모션 텍스트
 
@@ -903,7 +903,7 @@ https://m1zz.github.io/Jujob/fi/index.html
 
 ### 이름
 
-Päivän hehkutus
+Päivän hehkutus: tsemppiwidget
 
 ### 부제
 
@@ -911,7 +911,7 @@ Kehuja överiksi asti
 
 ### 키워드
 
-motivaatio,itsetunto,kannustus,mietelause,widget,positiivisuus,haastattelu,treffit,tsemppi
+motivaatio,itsetunto,kannustus,mietelause,widget,positiivisuus,haastattelu,treffit,ilo,hymy,mieliala
 
 ### 프로모션 텍스트
 
@@ -956,15 +956,15 @@ https://m1zz.github.io/Jujob/id/index.html
 
 ### 이름
 
-Pujian Lebay Harian
+Pujian Lebay Harian: Afirmasi
 
 ### 부제
 
-Yuk, kita heboh bareng!
+Sanjungan heboh setiap hari
 
 ### 키워드
 
-widget,motivasi,semangat,afirmasi,quotes,positif,healing,mood,pede,galau,gombal,ujian,kencan,favorit
+widget,motivasi,semangat,quotes,positif,healing,mood,pede,galau,gombal,ujian,kencan,favorit,lucu
 
 ### 프로모션 텍스트
 
@@ -1008,7 +1008,7 @@ https://m1zz.github.io/Jujob/nb/index.html
 
 ### 이름
 
-Dagens skryt
+Dagens skryt: ros og pepp
 
 ### 부제
 
@@ -1016,7 +1016,7 @@ Overdrevne komplimenter
 
 ### 키워드
 
-ros,pepp,motivasjon,selvtillit,heiagjeng,widget,hjemskjerm,humør,jobb,intervju,eksamen,kos,trening
+motivasjon,selvtillit,heiagjeng,widget,hjemskjerm,humør,jobb,intervju,eksamen,kos,trening,glede
 
 ### 프로모션 텍스트
 
@@ -1060,7 +1060,7 @@ https://m1zz.github.io/Jujob/nl/index.html
 
 ### 이름
 
-Dagelijkse Hypeman
+Dagelijkse Hypeman: Peptalk
 
 ### 부제
 
@@ -1068,7 +1068,7 @@ Overdreven complimenten
 
 ### 키워드
 
-widget,motivatie,zelfvertrouwen,peptalk,positief,quotes,spreuken,steun,zelfliefde,stemming,tentamen
+widget,motivatie,zelfvertrouwen,positief,quotes,spreuken,steun,zelfliefde,stemming,tentamen,humor
 
 ### 프로모션 텍스트
 
@@ -1112,7 +1112,7 @@ https://m1zz.github.io/Jujob/pl/index.html
 
 ### 이름
 
-Dzienna Dawka Peanów
+Dzienna Dawka Peanów: widżet
 
 ### 부제
 
@@ -1120,7 +1120,7 @@ Pochwały z grubej rury
 
 ### 키워드
 
-widżet,wsparcie,samoocena,afirmacje,nastrój,zachęta,humor,śmieszne,relaks,randka,egzamin,odwaga
+wsparcie,samoocena,afirmacje,nastrój,zachęta,humor,śmieszne,relaks,randka,egzamin,odwaga,motywacja
 
 ### 프로모션 텍스트
 
@@ -1164,7 +1164,7 @@ https://m1zz.github.io/Jujob/sv/index.html
 
 ### 이름
 
-Dagens Pepp
+Dagens Pepp: Uppmuntran
 
 ### 부제
 
@@ -1172,7 +1172,7 @@ Hajpa dig själv varje dag
 
 ### 키워드
 
-komplimanger,uppmuntran,motivation,widget,självkänsla,hemskärm,humör,glädje,tröst,kärlek,citat,stöd
+komplimanger,motivation,widget,självkänsla,hemskärm,humör,glädje,tröst,kärlek,stöd,positiv,citat
 
 ### 프로모션 텍스트
 
@@ -1216,15 +1216,15 @@ https://m1zz.github.io/Jujob/tr/index.html
 
 ### 이름
 
-Günün Pohpohu
+Günün Pohpohu: Moral Sözleri
 
 ### 부제
 
-Birlikte abartalım
+Her gün abartılı iltifatlar
 
 ### 키워드
 
-motivasyon,iltifat,övgü,widget,özgüven,moral,destek,güzelsözler,mülakat,sınav,pozitif,komik,ilham
+motivasyon,övgü,widget,özgüven,destek,güzelsözler,mülakat,sınav,pozitif,komik,ilham,olumlama,neşe
 
 ### 프로모션 텍스트
 
