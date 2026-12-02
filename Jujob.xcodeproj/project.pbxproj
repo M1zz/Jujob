@@ -30,6 +30,7 @@
 		581A09D62A532760004F2DBA /* FontsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09CF2A532760004F2DBA /* FontsListView.swift */; };
 		581A09D72A532760004F2DBA /* PKDarkThemeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09D02A532760004F2DBA /* PKDarkThemeView.swift */; };
 		581A09D82A532760004F2DBA /* TutorialContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09D12A532760004F2DBA /* TutorialContentView.swift */; };
+		5F0B0A1D2E3C4B5A69788702 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */; };
 		581A09D92A532760004F2DBA /* MainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09D22A532760004F2DBA /* MainContentView.swift */; };
 		581A09DA2A532816004F2DBA /* WidgetManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09BC2A53238E004F2DBA /* WidgetManager.swift */; };
 		581A09DB2A53281C004F2DBA /* QuotesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09BB2A53238E004F2DBA /* QuotesManager.swift */; };
@@ -103,6 +104,7 @@
 		581A09CF2A532760004F2DBA /* FontsListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FontsListView.swift; sourceTree = "<group>"; };
 		581A09D02A532760004F2DBA /* PKDarkThemeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PKDarkThemeView.swift; sourceTree = "<group>"; };
 		581A09D12A532760004F2DBA /* TutorialContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TutorialContentView.swift; sourceTree = "<group>"; };
+		5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		581A09D22A532760004F2DBA /* MainContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
 		581A09FF2B6F3400004F2DBA /* UserPreferencesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferencesManager.swift; sourceTree = "<group>"; };
 		581A0A012B6F3401004F2DBA /* MoodSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodSelectionView.swift; sourceTree = "<group>"; };
@@ -250,6 +252,7 @@
 				581A09D22A532760004F2DBA /* MainContentView.swift */,
 				581A09D02A532760004F2DBA /* PKDarkThemeView.swift */,
 				581A09D12A532760004F2DBA /* TutorialContentView.swift */,
+				5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */,
 				581A09CC2A532760004F2DBA /* WidgetSizePreview.swift */,
 				581A0A012B6F3401004F2DBA /* MoodSelectionView.swift */,
 				581A0A032B6F3402004F2DBA /* FavoritesView.swift */,
@@ -413,6 +416,7 @@
 				5C1A7E0A2F00000000000002 /* JujobTipJar.swift in Sources */,
 				581A09C32A532731004F2DBA /* WidgetView.swift in Sources */,
 				581A09D82A532760004F2DBA /* TutorialContentView.swift in Sources */,
+				5F0B0A1D2E3C4B5A69788702 /* OnboardingView.swift in Sources */,
 				581A09D92A532760004F2DBA /* MainContentView.swift in Sources */,
 				581A0A002B6F3400004F2DBA /* UserPreferencesManager.swift in Sources */,
 				581A0A022B6F3401004F2DBA /* MoodSelectionView.swift in Sources */,

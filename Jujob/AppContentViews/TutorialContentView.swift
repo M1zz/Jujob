@@ -32,11 +32,20 @@ struct TutorialContentView: View {
     var body: some View {
         NavigationView {
             ScrollView {
-                ForEach(TutorialStep.allCases) { step in
-                    TutorialStepView(step: step)
-                }
+                TutorialSteps()
             }
             .navigationBarTitle(Text("Tutorial"))
+        }
+    }
+}
+
+/// 위젯을 홈 화면에 더하는 세 단계. 튜토리얼 화면과 첫 실행 안내(`OnboardingView`)가 함께 쓴다.
+struct TutorialSteps: View {
+    var body: some View {
+        VStack(spacing: 0) {
+            ForEach(TutorialStep.allCases) { step in
+                TutorialStepView(step: step)
+            }
         }
     }
     
