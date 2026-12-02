@@ -17908,144 +17908,144 @@
         }
       }
     },
-    "주접 281개 · 기분 선택" : {
+    "주접 363개 · 기분 선택" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 hype lines · mood picker"
+            "value" : "363 hype lines · mood picker"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 gushes · mood picker"
+            "value" : "363 gushes · mood picker"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 条彩虹屁 · 选择心情"
+            "value" : "363 条彩虹屁 · 选择心情"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 則彩虹屁 · 選擇心情"
+            "value" : "363 則彩虹屁 · 選擇心情"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ほめちぎり281個 · 気分を選ぶ"
+            "value" : "ほめちぎり363個 · 気分を選ぶ"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 ода · выбор настроения"
+            "value" : "363 оды · выбор настроения"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 piropos · elige tu estado"
+            "value" : "363 piropos · elige tu estado"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 Sprüche · Stimmung wählen"
+            "value" : "363 Sprüche · Stimmung wählen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 compliments · choix de l'humeur"
+            "value" : "363 compliments · choix de l'humeur"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 complimenti · scelta dell'umore"
+            "value" : "363 complimenti · scelta dell'umore"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 elogios · escolha do humor"
+            "value" : "363 elogios · escolha do humor"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำชม 281 แบบ · เลือกอารมณ์"
+            "value" : "คำชม 363 แบบ · เลือกอารมณ์"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 lời khen · chọn tâm trạng"
+            "value" : "363 lời khen · chọn tâm trạng"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 hlášek · výběr nálady"
+            "value" : "363 hlášek · výběr nálady"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 roser · vælg humør"
+            "value" : "363 roser · vælg humør"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 παινέματα · επιλογή διάθεσης"
+            "value" : "363 παινέματα · επιλογή διάθεσης"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 hehkutusta · fiiliksen valinta"
+            "value" : "363 hehkutusta · fiiliksen valinta"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 pujian · pilih mood"
+            "value" : "363 pujian · pilih mood"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 skryt · velg humør"
+            "value" : "363 skryt · velg humør"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 hypes · kies je stemming"
+            "value" : "363 hypes · kies je stemming"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 peanów · wybór nastroju"
+            "value" : "363 peany · wybór nastroju"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 pepp · välj humör"
+            "value" : "363 pepp · välj humör"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "281 pohpoh · ruh hali seçimi"
+            "value" : "363 pohpoh · ruh hali seçimi"
           }
         }
       }
@@ -23019,6 +23019,148 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bu Apple Hesabında satın alım bulunamadı."
+          }
+        }
+      }
+    },
+    "덕질" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan Mode"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Superfan"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追星"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追星"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推し活"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фанатство"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo fan"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fan-Modus"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode fan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modalità fan"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo fã"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โหมดติ่ง"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đu idol"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fandění"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Superfan"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λατρεία"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fanitus"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngefans"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Superfan"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fangirlen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stanowanie"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Superfan"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan Modu"
           }
         }
       }

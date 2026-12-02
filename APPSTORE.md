@@ -33,7 +33,7 @@ https://m1zz.github.io/Jujob/ko/index.html
 ### 설명
 
 칭찬을 과하게, 아주 과하게 퍼부어 주는 위젯 앱이에요. 하루에도 몇 번씩 홈 화면에서 주접 한마디가 나를 반겨 줘요.
-나를 깎아먹는 자존감을 막아 줄 응원의 메시지를 받아보세요. 281개의 주접이 아침, 출근길, 면접 전, 힘들 때까지 기분과 상황에 맞춰 기다리고 있어요.
+나를 깎아먹는 자존감을 막아 줄 응원의 메시지를 받아보세요. 363개의 주접이 아침, 출근길, 면접 전, 힘들 때까지 기분과 상황에 맞춰 기다리고 있어요.
 
 주요 기능
 - 홈 화면 위젯: 크기와 글꼴, 글자 색, 배경 이미지, 정렬, 새로고침 주기를 마음대로 꾸밀 수 있어요.
@@ -45,7 +45,7 @@ https://m1zz.github.io/Jujob/ko/index.html
 개인정보는 수집하지 않아요. 이름과 즐겨찾기 같은 정보는 내 기기 안에만 저장돼요.
 버그 제보와 기능 제안은 설정 화면에서 이메일이나 인스타그램으로 보내 주세요.
 
-무료로 받아 주접 281개와 위젯, 이름 넣기, 즐겨찾기, 연속 기록을 모두 써요. 글꼴 13종 전부, 배경 이미지, 배경 색과 글자 색 고르기, 행간 조절은 오늘의 주접 Pro(주 · 월 · 연 구독 또는 평생)예요. 무료로 바뀌기 전에 앱을 사신 분은 그대로 Pro예요.
+무료로 받아 주접 363개와 위젯, 이름 넣기, 즐겨찾기, 연속 기록을 모두 써요. 글꼴 13종 전부, 배경 이미지, 배경 색과 글자 색 고르기, 행간 조절은 오늘의 주접 Pro(주 · 월 · 연 구독 또는 평생)예요. 무료로 바뀌기 전에 앱을 사신 분은 그대로 Pro예요.
 
 구독 안내
 오늘의 주접 Pro 구독은 자동 갱신 구독이에요. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있어요.
@@ -85,7 +85,7 @@ A friendly voice that cheers you on, way over the top. Put a hype line on your H
 ### 설명
 
 Daily Hype is a widget app that piles on the compliments, and then piles on a few more. Every time you glance at your Home Screen, a fresh over-the-top cheer is waiting for you.
-When your confidence needs a boost, pick a line from 281 hype lines made for mornings, commutes, interviews, tests, rough days, and more.
+When your confidence needs a boost, pick a line from 363 hype lines made for mornings, commutes, interviews, tests, rough days, and more.
 
 What you get
 - Home Screen widget: choose the font, text color, background image, alignment, line spacing, and how often it refreshes.
@@ -97,7 +97,7 @@ What you get
 Your privacy matters. The app collects no personal information, and things like your name and favorites stay on your device only.
 Bug reports and feature ideas are welcome from the settings screen, by email or Instagram.
 
-Download for free and get all 281 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Hype Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
+Download for free and get all 363 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Hype Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
 
 Subscriptions
 Daily Hype Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings.
@@ -137,7 +137,7 @@ A mate who cheers you on, way over the top. Pop a gush on your Home Screen for e
 ### 설명
 
 Daily Gush is a widget app that showers you with compliments, then adds a few more for good measure. Every time you glance at your Home Screen, a fresh, wildly over-the-top bit of praise is waiting for you.
-Need a lift when your confidence is flagging? 281 gushes are on standby, sorted by mood and moment: morning, commute, before an interview, before an exam, after a rough day, and plenty more.
+Need a lift when your confidence is flagging? 363 gushes are on standby, sorted by mood and moment: morning, commute, before an interview, before an exam, after a rough day, and plenty more.
 
 What you get
 - Home Screen widget: choose the size, font, text colour, background image, alignment, line spacing and how often it refreshes.
@@ -149,7 +149,7 @@ What you get
 No personal data is collected. Your name, favourites and history stay on your device and nowhere else.
 Found a bug or have a bright idea? Send it by email or Instagram from the Settings screen. We would love to hear from you.
 
-Download for free and get all 281 lines, the widget, your name, favourites and streaks. All 13 fonts, background images, your own background and text colours, and line spacing come with Daily Gush Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
+Download for free and get all 363 lines, the widget, your name, favourites and streaks. All 13 fonts, background images, your own background and text colours, and line spacing come with Daily Gush Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
 
 Subscriptions
 Daily Gush Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel at any time in Settings.
@@ -191,7 +191,7 @@ https://m1zz.github.io/Jujob/zh-Hans/index.html
 把你夸上天的小组件应用，一句句彩虹屁直接出现在主屏幕上。
 心情低落时来一句，出门打拼前来一句，每天都被夸得美滋滋。
 
-281句原创彩虹屁，按心情和场景分好类：早晨、上班路上、开工前、面试前、考试前、运动前、约会前、下班路上、傍晚、难过的时候、治愈、自信、打鸡血……想被怎么夸，自己挑。
+363句原创彩虹屁，按心情和场景分好类：早晨、上班路上、开工前、面试前、考试前、运动前、约会前、下班路上、傍晚、难过的时候、治愈、自信、打鸡血……想被怎么夸，自己挑。
 
 主要功能
 - 主屏幕小组件：字体、文字颜色、背景图片、对齐方式、行距、刷新间隔，都可以按你的喜好调整。
@@ -203,7 +203,7 @@ https://m1zz.github.io/Jujob/zh-Hans/index.html
 不收集任何个人信息。名字、收藏等数据只保存在你的设备里。
 遇到问题或有好点子，欢迎在设置页通过邮件或Instagram告诉我们。
 
-免费下载即可使用全部281句彩虹屁、小组件、填名字、收藏和连续记录。全部13种字体、背景图片、自选背景色和文字颜色、行距调整属于今日彩虹屁 Pro（按周、按月、按年订阅或永久买断）。在改为免费之前买过本应用的用户，直接享有 Pro。
+免费下载即可使用全部363句彩虹屁、小组件、填名字、收藏和连续记录。全部13种字体、背景图片、自选背景色和文字颜色、行距调整属于今日彩虹屁 Pro（按周、按月、按年订阅或永久买断）。在改为免费之前买过本应用的用户，直接享有 Pro。
 
 订阅说明
 今日彩虹屁 Pro 订阅为自动续期订阅。费用从你的 Apple 账户扣除，除非在当期结束前至少 24 小时取消，否则将自动续期。可随时在“设置”中管理或取消。
@@ -243,7 +243,7 @@ https://m1zz.github.io/Jujob/zh-Hant/index.html
 ### 설명
 
 今日彩虹屁是一款專門狂誇你的小工具 App，每天在主畫面用超誇張的稱讚幫你打氣。
-被生活磨到沒自信的時候，來一句彩虹屁就對了。281 則彩虹屁，從早上、上班路上、面試前，到心累的時候，都幫你準備好了。
+被生活磨到沒自信的時候，來一句彩虹屁就對了。363 則彩虹屁，從早上、上班路上、面試前，到心累的時候，都幫你準備好了。
 
 主要功能
 - 主畫面小工具：字型、文字顏色、背景圖片、對齊方式、行距、更新頻率，通通可以自己調。
@@ -255,7 +255,7 @@ https://m1zz.github.io/Jujob/zh-Hant/index.html
 不蒐集任何個人資料。名字、我的最愛等資訊只存放在你的裝置裡。
 遇到問題或有想法，歡迎在設定頁用電子郵件或 Instagram 告訴開發者。
 
-免費下載即可使用全部281句彩虹屁、小工具、填名字、我的最愛和連續紀錄。全部13種字型、背景圖片、自選背景色和文字顏色、行距調整屬於今日彩虹屁 Pro（按週、按月、按年訂閱或永久買斷）。在改為免費之前買過本 App 的人，直接享有 Pro。
+免費下載即可使用全部363句彩虹屁、小工具、填名字、我的最愛和連續紀錄。全部13種字型、背景圖片、自選背景色和文字顏色、行距調整屬於今日彩虹屁 Pro（按週、按月、按年訂閱或永久買斷）。在改為免費之前買過本 App 的人，直接享有 Pro。
 
 訂閱說明
 今日彩虹屁 Pro 訂閱為自動續訂訂閱。費用會從你的 Apple 帳號扣款，除非在當期結束前至少 24 小時取消，否則將自動續訂。可隨時在「設定」中管理或取消。
@@ -295,7 +295,7 @@ https://m1zz.github.io/Jujob/ja/index.html
 ### 설명
 
 ほめ言葉を大げさに、とにかく大げさに届けてくれるウィジェットアプリです。ホーム画面を開くたびに、元気が出るひとことが待っています。
-自己肯定感がしぼみそうな日も、281個のほめちぎりが朝、通勤中、面接前、つらい時まで、気分とシーンに合わせて応援します。
+自己肯定感がしぼみそうな日も、363個のほめちぎりが朝、通勤中、面接前、つらい時まで、気分とシーンに合わせて応援します。
 
 主な機能
 - ホーム画面ウィジェット: サイズ、フォント、文字色、背景画像、配置、行間、更新間隔を自由にカスタマイズできます。
@@ -307,7 +307,7 @@ https://m1zz.github.io/Jujob/ja/index.html
 個人情報は収集しません。名前やお気に入りなどの情報は、お使いの端末の中にだけ保存されます。
 不具合の報告や機能のご提案は、設定画面からメールまたはInstagramでお送りください。
 
-無料でダウンロードして、281のほめちぎり、ウィジェット、名前の挿入、お気に入り、連続記録がすべて使えます。13種すべてのフォント、背景画像、背景色と文字色の選択、行間の調整は今日のほめちぎり Pro（週額・月額・年額または買い切り）です。無料になる前にアプリを購入した方は、そのままProです。
+無料でダウンロードして、363のほめちぎり、ウィジェット、名前の挿入、お気に入り、連続記録がすべて使えます。13種すべてのフォント、背景画像、背景色と文字色の選択、行間の調整は今日のほめちぎり Pro（週額・月額・年額または買い切り）です。無料になる前にアプリを購入した方は、そのままProです。
 
 サブスクリプションについて
 今日のほめちぎり Proのサブスクリプションは自動更新です。期間終了の24時間前までに解約しない限り、Apple Accountに自動で請求され更新されます。設定のサブスクリプション管理からいつでも解約できます。
@@ -347,7 +347,7 @@ https://m1zz.github.io/Jujob/ru/index.html
 ### 설명
 
 Виджет, который хвалит вас так, как не хвалил никто: громко, смешно и с размахом. Одна лихая ода на главном экране — и настроение уже в плюсе.
-В приложении 281 ода на любой случай: утро, дорога на работу, перед собеседованием, перед экзаменом, перед тренировкой, перед свиданием, вечер, трудный день, отдых.
+В приложении 363 оды на любой случай: утро, дорога на работу, перед собеседованием, перед экзаменом, перед тренировкой, перед свиданием, вечер, трудный день, отдых.
 
 Что внутри
 - Виджет на главный экран: шрифт, цвет текста, фоновое изображение, выравнивание, интервал между строками и период обновления настраиваются под себя.
@@ -359,7 +359,7 @@ https://m1zz.github.io/Jujob/ru/index.html
 Мы не собираем личные данные. Имя, избранное и настройки хранятся только на вашем устройстве.
 Нашли ошибку или есть идея? Напишите разработчику прямо из настроек: на почту или в Instagram.
 
-Скачайте бесплатно и пользуйтесь всеми 281 одами, виджетом, своим именем, избранным и сериями. Все 13 шрифтов, фоновые фото, свой цвет фона и текста и интервал строк входят в Ода дня Pro (подписка на неделю, месяц или год либо покупка навсегда). Если вы купили приложение до того, как оно стало бесплатным, Pro уже ваш.
+Скачайте бесплатно и пользуйтесь всеми 363 одами, виджетом, своим именем, избранным и сериями. Все 13 шрифтов, фоновые фото, свой цвет фона и текста и интервал строк входят в Ода дня Pro (подписка на неделю, месяц или год либо покупка навсегда). Если вы купили приложение до того, как оно стало бесплатным, Pro уже ваш.
 
 Подписки
 Ода дня Pro — подписка с автопродлением. Оплата списывается с вашего аккаунта Apple, и подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
@@ -399,11 +399,11 @@ Un piropo exagerado para empezar el día con una sonrisa. Widgets para tu pantal
 ### 설명
 
 Un widget que te llena de cumplidos exagerados, de los que sacan sonrisas. Cada vez que mires tu pantalla de inicio, tendrás un piropo nuevo esperándote.
-Con 281 frases para animarte, subirte la autoestima y reírte un rato, hay mensajes para cada momento: la mañana, el camino al trabajo, antes de una entrevista o un examen, o esos días duros en los que hace falta un empujón.
+Con 363 frases para animarte, subirte la autoestima y reírte un rato, hay mensajes para cada momento: la mañana, el camino al trabajo, antes de una entrevista o un examen, o esos días duros en los que hace falta un empujón.
 
 Qué puedes hacer
 - Widget en la pantalla de inicio: elige la fuente, el color del texto, la imagen de fondo, la alineación, el interlineado y cada cuánto se actualiza.
-- 281 piropos exagerados, siempre con humor y cariño.
+- 363 piropos exagerados, siempre con humor y cariño.
 - Elige tu estado o situación: mañana, camino al trabajo, antes de una entrevista, antes de un examen, antes de entrenar, antes de una cita, vuelta a casa, noche, días duros, relax, confianza y motivación.
 - Ponle tu nombre: la app cambia el "tú" de los piropos por tu nombre y se convierte en tu fan número uno.
 - Favoritos e historial: guarda con la estrella los piropos que más te gusten y vuelve a verlos cuando quieras.
@@ -412,7 +412,7 @@ Qué puedes hacer
 Tu privacidad importa: la app no recoge ningún dato personal. Tu nombre, tus favoritos y tus ajustes se quedan solo en tu dispositivo.
 ¿Has encontrado un error o tienes una idea? Escríbenos desde los ajustes, por correo o por Instagram.
 
-Descárgala gratis y disfruta de los 281 piropos, el widget, tu nombre, los favoritos y las rachas. Las 13 fuentes, las imágenes de fondo, el color de fondo y de texto a tu gusto y el interlineado vienen con Piropo del Día Pro (semanal, mensual, anual o para siempre). Si compraste la app antes de que fuera gratis, ya tienes Pro.
+Descárgala gratis y disfruta de los 363 piropos, el widget, tu nombre, los favoritos y las rachas. Las 13 fuentes, las imágenes de fondo, el color de fondo y de texto a tu gusto y el interlineado vienen con Piropo del Día Pro (semanal, mensual, anual o para siempre). Si compraste la app antes de que fuera gratis, ya tienes Pro.
 
 Suscripciones
 La suscripción a Piropo del Día Pro se renueva automáticamente. El cargo se realiza en tu cuenta de Apple y la suscripción se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en Ajustes.
@@ -452,7 +452,7 @@ Dein täglicher Mutmacher: Mit dem Widget wirst du vom Morgen bis zum Heimweg he
 ### 설명
 
 Übertriebene Komplimente direkt auf deinem Home-Bildschirm: Hype des Tages ist das Widget, das dich mehrmals täglich feiert, als hättest du gerade den Weltrekord im Großartigsein geknackt.
-281 Hype-Sprüche warten auf dich, für den Morgen, den Arbeitsweg, das Vorstellungsgespräch, schwere Tage und alles dazwischen. Perfekt zum Aufmuntern, zum Verschenken und zum Schmunzeln.
+363 Hype-Sprüche warten auf dich, für den Morgen, den Arbeitsweg, das Vorstellungsgespräch, schwere Tage und alles dazwischen. Perfekt zum Aufmuntern, zum Verschenken und zum Schmunzeln.
 
 Das kann die App
 - Homescreen-Widget: Schrift, Schriftfarbe, Hintergrundbild, Ausrichtung, Zeilenabstand und Aktualisierungsintervall stellst du ganz nach deinem Geschmack ein.
@@ -464,7 +464,7 @@ Das kann die App
 Datenschutz ist uns wichtig: Die App sammelt keine persönlichen Daten. Name, Favoriten und Einstellungen bleiben ausschließlich auf deinem Gerät.
 Fehler gemeldet, Idee gehabt? Schreib uns in den Einstellungen per E-Mail oder auf Instagram.
 
-Kostenlos laden und alle 281 Sprüche, das Widget, deinen Namen, Favoriten und Serien nutzen. Alle 13 Schriften, Hintergrundbilder, eigene Hintergrund- und Schriftfarbe sowie der Zeilenabstand gehören zu Hype des Tages Pro (wöchentlich, monatlich, jährlich oder für immer). Wer die App gekauft hat, bevor sie kostenlos wurde, hat Pro bereits.
+Kostenlos laden und alle 363 Sprüche, das Widget, deinen Namen, Favoriten und Serien nutzen. Alle 13 Schriften, Hintergrundbilder, eigene Hintergrund- und Schriftfarbe sowie der Zeilenabstand gehören zu Hype des Tages Pro (wöchentlich, monatlich, jährlich oder für immer). Wer die App gekauft hat, bevor sie kostenlos wurde, hat Pro bereits.
 
 Abos
 Das Abo von Hype des Tages Pro verlängert sich automatisch. Die Zahlung erfolgt über deinen Apple Account. Das Abo verlängert sich, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums kündigst. Verwalten oder kündigen kannst du jederzeit in den Einstellungen.
@@ -504,7 +504,7 @@ Un petit mot qui te booste, directement sur ton écran d'accueil ! Du réveil à
 ### 설명
 
 Un widget qui te couvre de compliments, mais vraiment beaucoup trop. Plusieurs fois par jour, un petit mot complètement excessif t'attend sur ton écran d'accueil.
-Fini les coups de mou : 281 compliments dignes d'un fan absolu t'accompagnent le matin, sur le trajet du boulot, avant un entretien ou quand le moral flanche.
+Fini les coups de mou : 363 compliments dignes d'un fan absolu t'accompagnent le matin, sur le trajet du boulot, avant un entretien ou quand le moral flanche.
 
 Ce que tu peux faire
 - Widget d'écran d'accueil : choisis la police, la couleur du texte, l'image de fond, l'alignement, l'interligne et la fréquence d'actualisation.
@@ -516,7 +516,7 @@ Ce que tu peux faire
 Zéro collecte de données personnelles. Ton prénom et tes favoris restent uniquement sur ton appareil.
 Un bug, une idée ? Écris-nous par e-mail ou sur Instagram depuis les réglages.
 
-Télécharge-la gratuitement et profite des 281 compliments, du widget, de ton prénom, des favoris et des séries. Les 13 polices, les images de fond, les couleurs du fond et du texte au choix et l'interligne font partie de Trop Fan de Toi Pro (à la semaine, au mois, à l'année ou à vie). Si tu as acheté l'app avant qu'elle devienne gratuite, Pro est déjà à toi.
+Télécharge-la gratuitement et profite des 363 compliments, du widget, de ton prénom, des favoris et des séries. Les 13 polices, les images de fond, les couleurs du fond et du texte au choix et l'interligne font partie de Trop Fan de Toi Pro (à la semaine, au mois, à l'année ou à vie). Si tu as acheté l'app avant qu'elle devienne gratuite, Pro est déjà à toi.
 
 Abonnements
 L'abonnement Trop Fan de Toi Pro se renouvelle automatiquement. Le paiement est débité sur ton compte Apple, et l'abonnement est reconduit sauf résiliation au moins 24 heures avant la fin de la période en cours. Gère-le ou résilie-le à tout moment dans Réglages.
@@ -556,7 +556,7 @@ Una dose extra di tifo per te! Con il widget sulla Home ricevi applausi esagerat
 ### 설명
 
 Un'app con widget che ti riempie di complimenti, anche troppi. Ogni volta che guardi la Home, una frase esagerata ti strappa un sorriso.
-Per le giornate in cui l'autostima fa le bizze: 281 frasi di tifo per ogni umore e momento, dal buongiorno al colloquio, dall'esame ai giorni no.
+Per le giornate in cui l'autostima fa le bizze: 363 frasi di tifo per ogni umore e momento, dal buongiorno al colloquio, dall'esame ai giorni no.
 
 Cosa trovi
 - Widget per la Home: scegli font, colore del testo, immagine di sfondo, allineamento, interlinea e frequenza di aggiornamento.
@@ -568,7 +568,7 @@ Cosa trovi
 Nessun dato personale viene raccolto. Nome, preferiti e impostazioni restano solo sul dispositivo.
 Per segnalare un bug o proporre un'idea, scrivi via email o Instagram dalle impostazioni.
 
-Scaricala gratis e usa tutti i 281 complimenti, il widget, il tuo nome, i preferiti e i giorni di fila. Tutti i 13 font, le immagini di sfondo, i colori di sfondo e testo a scelta e l'interlinea sono inclusi in Overdose di Complimenti Pro (settimanale, mensile, annuale o a vita). Se hai comprato l'app prima che diventasse gratuita, Pro è già tuo.
+Scaricala gratis e usa tutti i 363 complimenti, il widget, il tuo nome, i preferiti e i giorni di fila. Tutti i 13 font, le immagini di sfondo, i colori di sfondo e testo a scelta e l'interlinea sono inclusi in Overdose di Complimenti Pro (settimanale, mensile, annuale o a vita). Se hai comprato l'app prima che diventasse gratuita, Pro è già tuo.
 
 Abbonamenti
 L'abbonamento Overdose di Complimenti Pro si rinnova automaticamente. Il pagamento viene addebitato sul tuo Account Apple e l'abbonamento si rinnova se non lo disdici almeno 24 ore prima della fine del periodo. Puoi gestirlo o disdirlo in qualsiasi momento in Impostazioni.
@@ -608,7 +608,7 @@ Uma frase de elogio exagerado pra ficar do seu lado todo dia! Do bom dia à volt
 ### 설명
 
 Um widget que joga elogio exagerado em você, sem dó. Toda vez que olhar a tela inicial, tem uma frase pronta pra te deixar com o ego nas alturas.
-São 281 frases pra dar aquele empurrão de autoestima: de manhã, na ida pro trabalho, antes da entrevista, nos dias difíceis e na hora de relaxar. Tem exagero, tem trocadilho, tem carinho.
+São 363 frases pra dar aquele empurrão de autoestima: de manhã, na ida pro trabalho, antes da entrevista, nos dias difíceis e na hora de relaxar. Tem exagero, tem trocadilho, tem carinho.
 
 O que tem no app
 - Widget na tela inicial: escolha a fonte, a cor do texto, a imagem de fundo, o alinhamento, a entrelinha e de quanto em quanto tempo ele atualiza.
@@ -620,7 +620,7 @@ O que tem no app
 Privacidade em primeiro lugar: o app não coleta nenhum dado pessoal. Seu nome, seus favoritos e seus ajustes ficam guardados só no seu aparelho.
 Achou um bug ou tem uma ideia? Mande por e-mail ou Instagram direto pelos ajustes do app.
 
-Baixe de graça e use todos os 281 elogios, o widget, seu nome, os favoritos e as sequências. Todas as 13 fontes, imagens de fundo, cor do fundo e do texto à sua escolha e a entrelinha fazem parte do Elogio Exagerado Pro (semanal, mensal, anual ou vitalício). Se você comprou o app antes de ele ficar grátis, o Pro já é seu.
+Baixe de graça e use todos os 363 elogios, o widget, seu nome, os favoritos e as sequências. Todas as 13 fontes, imagens de fundo, cor do fundo e do texto à sua escolha e a entrelinha fazem parte do Elogio Exagerado Pro (semanal, mensal, anual ou vitalício). Se você comprou o app antes de ele ficar grátis, o Pro já é seu.
 
 Assinaturas
 A assinatura Elogio Exagerado Pro é renovada automaticamente. A cobrança é feita na sua Conta Apple e a assinatura é renovada, a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele quando quiser em Ajustes.
@@ -660,7 +660,7 @@ https://m1zz.github.io/Jujob/th/index.html
 ### 설명
 
 แอปวิดเจ็ตที่ชมคุณแบบเว่อร์สุดๆ แค่เปิดหน้าโฮมก็มีคำชมฮาๆ มารอให้กำลังใจทุกครั้ง
-มีคำชม 281 ข้อ เลือกได้ตามอารมณ์และสถานการณ์ ตั้งแต่ตอนเช้า ทางไปทำงาน ก่อนสัมภาษณ์ ก่อนสอบ ไปจนถึงวันที่ใจห่อเหี่ยว
+มีคำชม 363 ข้อ เลือกได้ตามอารมณ์และสถานการณ์ ตั้งแต่ตอนเช้า ทางไปทำงาน ก่อนสัมภาษณ์ ก่อนสอบ ไปจนถึงวันที่ใจห่อเหี่ยว
 
 ฟีเจอร์เด่น
 - วิดเจ็ตหน้าโฮม: ปรับฟอนต์ สีตัวอักษร รูปพื้นหลัง การจัดวาง ระยะบรรทัด และรอบการรีเฟรชได้ตามใจ
@@ -672,7 +672,7 @@ https://m1zz.github.io/Jujob/th/index.html
 เราไม่เก็บข้อมูลส่วนตัวของคุณ ชื่อ รายการโปรด และข้อมูลอื่นๆ จะอยู่ในเครื่องของคุณเท่านั้น
 แจ้งบั๊กหรือเสนอฟีเจอร์ได้ทางอีเมลหรืออินสตาแกรมจากหน้าตั้งค่า
 
-ดาวน์โหลดฟรีแล้วใช้คำชม 281 ประโยค วิดเจ็ต การใส่ชื่อ รายการโปรด และสถิติต่อเนื่องได้ทั้งหมด ฟอนต์ครบ 13 แบบ รูปพื้นหลัง การเลือกสีพื้นหลังและสีตัวอักษร และการปรับระยะบรรทัด อยู่ใน ชมเว่อร์ทุกวัน Pro (รายสัปดาห์ รายเดือน รายปี หรือตลอดชีพ) ใครซื้อแอปไว้ก่อนเปลี่ยนเป็นฟรี ได้ Pro ไปเลย
+ดาวน์โหลดฟรีแล้วใช้คำชม 363 ประโยค วิดเจ็ต การใส่ชื่อ รายการโปรด และสถิติต่อเนื่องได้ทั้งหมด ฟอนต์ครบ 13 แบบ รูปพื้นหลัง การเลือกสีพื้นหลังและสีตัวอักษร และการปรับระยะบรรทัด อยู่ใน ชมเว่อร์ทุกวัน Pro (รายสัปดาห์ รายเดือน รายปี หรือตลอดชีพ) ใครซื้อแอปไว้ก่อนเปลี่ยนเป็นฟรี ได้ Pro ไปเลย
 
 การสมัครสมาชิก
 ชมเว่อร์ทุกวัน Pro เป็นการสมัครสมาชิกที่ต่ออายุอัตโนมัติ ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณและต่ออายุ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า
@@ -712,7 +712,7 @@ Mỗi ngày một lời khen hơi lố để làm bạn cười! Widget màn hì
 ### 설명
 
 Ứng dụng widget khen bạn thật lố, lố tới mức không đỡ nổi. Mỗi lần mở màn hình chính, một lời khen bốc thơm lại chờ sẵn để làm bạn bật cười.
-Có 281 câu khen lố cho đủ tâm trạng và tình huống, từ buổi sáng, đi làm, trước phỏng vấn, trước kỳ thi cho đến lúc mệt mỏi cần được động viên.
+Có 363 câu khen lố cho đủ tâm trạng và tình huống, từ buổi sáng, đi làm, trước phỏng vấn, trước kỳ thi cho đến lúc mệt mỏi cần được động viên.
 
 Tính năng chính
 - Widget màn hình chính: tùy chỉnh phông chữ, màu chữ, ảnh nền, căn lề, giãn dòng và chu kỳ làm mới.
@@ -724,7 +724,7 @@ Tính năng chính
 Ứng dụng không thu thập dữ liệu cá nhân. Tên, mục yêu thích và mọi thông tin khác chỉ nằm trong thiết bị của bạn.
 Báo lỗi và góp ý qua email hoặc Instagram ngay trong phần Cài đặt nhé.
 
-Tải miễn phí và dùng toàn bộ 281 câu khen, widget, gắn tên, mục yêu thích và chuỗi ngày. Đủ 13 phông chữ, ảnh nền, tự chọn màu nền và màu chữ, chỉnh giãn dòng có trong Khen Lố Mỗi Ngày Pro (theo tuần, tháng, năm hoặc trọn đời). Nếu bạn đã mua ứng dụng trước khi chuyển sang miễn phí, Pro đã là của bạn.
+Tải miễn phí và dùng toàn bộ 363 câu khen, widget, gắn tên, mục yêu thích và chuỗi ngày. Đủ 13 phông chữ, ảnh nền, tự chọn màu nền và màu chữ, chỉnh giãn dòng có trong Khen Lố Mỗi Ngày Pro (theo tuần, tháng, năm hoặc trọn đời). Nếu bạn đã mua ứng dụng trước khi chuyển sang miễn phí, Pro đã là của bạn.
 
 Gói đăng ký
 Khen Lố Mỗi Ngày Pro là gói đăng ký tự động gia hạn. Phí được tính vào Tài khoản Apple của bạn và tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong Cài đặt.
@@ -764,7 +764,7 @@ Hláška, která tě dnes zvedne ze židle! Widget na ploše tě od rána až po
 ### 설명
 
 Widget, který tě chválí přehnaně, nahlas a s humorem. Na ploše tě několikrát denně přivítá hláška, po které se prostě usměješ.
-Celých 281 hlášek čeká na každou náladu a situaci: ráno, cestu do práce, pohovor, zkoušku, trému i špatný den.
+Celých 363 hlášek čeká na každou náladu a situaci: ráno, cestu do práce, pohovor, zkoušku, trému i špatný den.
 
 Co v aplikaci najdeš
 - Widget na ploše: nastav si velikost, písmo, barvu textu, obrázek na pozadí, zarovnání, řádkování i interval obnovy.
@@ -776,7 +776,7 @@ Co v aplikaci najdeš
 Osobní údaje nesbíráme. Jméno, oblíbené a další data zůstávají jen v tvém zařízení.
 Chyby a nápady na vylepšení nám pošli e-mailem nebo přes Instagram přímo z nastavení.
 
-Stáhněte si ji zdarma a používejte všech 281 hlášek, widget, své jméno, oblíbené i série. Všech 13 písem, obrázky na pozadí, vlastní barva pozadí a písma a řádkování jsou součástí Pochvala dne Pro (týdně, měsíčně, ročně nebo navždy). Kdo si aplikaci koupil dřív, než byla zdarma, má Pro.
+Stáhněte si ji zdarma a používejte všech 363 hlášek, widget, své jméno, oblíbené i série. Všech 13 písem, obrázky na pozadí, vlastní barva pozadí a písma a řádkování jsou součástí Pochvala dne Pro (týdně, měsíčně, ročně nebo navždy). Kdo si aplikaci koupil dřív, než byla zdarma, má Pro.
 
 Předplatné
 Pochvala dne Pro je automaticky obnovované předplatné. Platba se strhává z tvého účtu Apple a předplatné se obnoví, pokud ho nezrušíš alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžeš kdykoli v Nastavení.
@@ -816,7 +816,7 @@ Få en overdreven opmuntring med ét blik på hjemmeskærmen. Dagens Ros hepper 
 ### 설명
 
 Dagens Ros er widget-appen, der overdriver komplimenterne helt vildt. Flere gange om dagen hilser en ekstra stor ros på dig fra hjemmeskærmen.
-Få opmuntring, der løfter selvtilliden, når den er i bund. 281 roser venter på dig, fra morgenstunden og pendlerturen til jobsamtalen og de svære dage, alt efter humør og situation.
+Få opmuntring, der løfter selvtilliden, når den er i bund. 363 roser venter på dig, fra morgenstunden og pendlerturen til jobsamtalen og de svære dage, alt efter humør og situation.
 
 Det kan appen
 - Widget til hjemmeskærmen: Vælg skrifttype, tekstfarve, baggrundsbillede, justering, linjeafstand og hvor ofte den skal opdatere.
@@ -828,7 +828,7 @@ Det kan appen
 Dit privatliv er helt i fred. Appen indsamler ingen personlige oplysninger, og dit navn og dine favoritter bliver kun på din egen enhed.
 Har du en fejl at melde eller et forslag? Skriv en e-mail eller en besked på Instagram fra indstillinger.
 
-Hent den gratis og brug alle 281 roser, widgetten, dit navn, favoritter og striber. Alle 13 skrifttyper, baggrundsbilleder, egen baggrunds- og tekstfarve og linjeafstand følger med Dagens Ros Pro (ugentligt, månedligt, årligt eller livstid). Købte du appen, før den blev gratis, har du allerede Pro.
+Hent den gratis og brug alle 363 roser, widgetten, dit navn, favoritter og striber. Alle 13 skrifttyper, baggrundsbilleder, egen baggrunds- og tekstfarve og linjeafstand følger med Dagens Ros Pro (ugentligt, månedligt, årligt eller livstid). Købte du appen, før den blev gratis, har du allerede Pro.
 
 Abonnementer
 Dagens Ros Pro er et abonnement, der fornyes automatisk. Betalingen trækkes på din Apple-konto, og abonnementet fornyes, medmindre du opsiger det mindst 24 timer før perioden slutter. Administrer eller opsig når som helst i Indstillinger.
@@ -868,7 +868,7 @@ https://m1zz.github.io/Jujob/el/index.html
 ### 설명
 
 Ένα widget που σε παινεύει υπερβολικά, και με το παραπάνω. Κάθε φορά που κοιτάς την αρχική οθόνη, σε περιμένει μια κουβέντα που σου φτιάχνει τη διάθεση.
-Αν ο εσωτερικός σου επικριτής δουλεύει υπερωρίες, εδώ θα βρεις το αντίδοτο: 281 παινέματα για το πρωί, τον δρόμο για τη δουλειά, τη συνέντευξη, τις εξετάσεις και τις δύσκολες μέρες.
+Αν ο εσωτερικός σου επικριτής δουλεύει υπερωρίες, εδώ θα βρεις το αντίδοτο: 363 παινέματα για το πρωί, τον δρόμο για τη δουλειά, τη συνέντευξη, τις εξετάσεις και τις δύσκολες μέρες.
 
 Τι θα βρεις
 - Widget αρχικής οθόνης: διάλεξε γραμματοσειρά, χρώμα κειμένου, εικόνα φόντου, στοίχιση, διάστιχο και συχνότητα ανανέωσης.
@@ -880,7 +880,7 @@ https://m1zz.github.io/Jujob/el/index.html
 Η ιδιωτικότητά σου μένει ανέγγιχτη. Δεν συλλέγουμε προσωπικά δεδομένα, και ό,τι αποθηκεύεται, όπως το όνομα και τα αγαπημένα, μένει μόνο στη συσκευή σου.
 Για σφάλματα και ιδέες, γράψε μας από τις ρυθμίσεις με email ή Instagram.
 
-Κατέβασέ την δωρεάν και χρησιμοποίησε και τα 281 παινέματα, το widget, το όνομά σου, τα αγαπημένα και τα σερί. Και οι 13 γραμματοσειρές, οι εικόνες φόντου, το δικό σου χρώμα φόντου και κειμένου και το διάστιχο είναι στο Το Παίνεμα της Ημέρας Pro (εβδομαδιαία, μηνιαία, ετήσια ή εφ' όρου ζωής). Αν αγόρασες την εφαρμογή πριν γίνει δωρεάν, το Pro είναι ήδη δικό σου.
+Κατέβασέ την δωρεάν και χρησιμοποίησε και τα 363 παινέματα, το widget, το όνομά σου, τα αγαπημένα και τα σερί. Και οι 13 γραμματοσειρές, οι εικόνες φόντου, το δικό σου χρώμα φόντου και κειμένου και το διάστιχο είναι στο Το Παίνεμα της Ημέρας Pro (εβδομαδιαία, μηνιαία, ετήσια ή εφ' όρου ζωής). Αν αγόρασες την εφαρμογή πριν γίνει δωρεάν, το Pro είναι ήδη δικό σου.
 
 Συνδρομές
 Το Παίνεμα της Ημέρας Pro είναι συνδρομή με αυτόματη ανανέωση. Η χρέωση γίνεται στον λογαριασμό Apple σου και η συνδρομή ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Μπορείς να τη διαχειριστείς ή να την ακυρώσεις οποτεδήποτε από τις Ρυθμίσεις.
@@ -920,11 +920,11 @@ Saat oman hehkuttajan kotinäytölle! Widget kannustaa aamusta iltaan, ja nimesi
 ### 설명
 
 Widget-sovellus, joka kehuu sinua aivan överiksi. Kotinäytölläsi odottaa päivittäin uusi hehkutus, joka saa hymyn huulille.
-Tarvitsetko tsemppiä aamuun, työmatkalle tai haastatteluun? 281 liioiteltua kehua kulkee mukanasi aamusta iltaan, ja ne ovat tehty naurattamaan ja nostamaan itsetuntoa.
+Tarvitsetko tsemppiä aamuun, työmatkalle tai haastatteluun? 363 liioiteltua kehua kulkee mukanasi aamusta iltaan, ja ne ovat tehty naurattamaan ja nostamaan itsetuntoa.
 
 Ominaisuudet
 - Kotinäytön widget: muokkaa fonttia, tekstin väriä, taustakuvaa, tasausta, riviväliä ja päivitysväliä oman makusi mukaan.
-- 281 kehua: hupaisia, ylistäviä ja välillä täysin överiksi vedettyjä.
+- 363 kehua: hupaisia, ylistäviä ja välillä täysin överiksi vedettyjä.
 - Fiilis ja tilanne: valitse aamu, työmatka, haastattelu, koe, treeni, treffit, kotimatka, ilta, rankka hetki, rentoutus, itsevarmuus tai motivaatio.
 - Nimi mukaan: sovellus vaihtaa kehuissa esiintyvän sanan "sinä" omaksi nimeksesi, jolloin kehut kuulostavat henkilökohtaisilta.
 - Suosikit ja historia: tallenna parhaat tähtipainikkeella ja palaa jo nähtyihin kehuihin milloin vain.
@@ -933,7 +933,7 @@ Ominaisuudet
 Yksityisyys on meille tärkeää. Sovellus ei kerää mitään henkilötietoja. Nimesi, suosikkisi ja muut tiedot pysyvät vain omalla laitteellasi.
 Virheilmoitukset ja kehitysideat voit lähettää asetuksista sähköpostilla tai Instagramissa.
 
-Lataa ilmaiseksi ja käytä kaikkia 281 hehkutusta, widgetiä, omaa nimeäsi, suosikkeja ja putkia. Kaikki 13 fonttia, taustakuvat, omat taustan ja tekstin värit sekä riviväli kuuluvat Päivän hehkutus Prohon (viikko, kuukausi, vuosi tai ikuinen). Jos ostit sovelluksen ennen kuin siitä tuli ilmainen, Pro on jo sinun.
+Lataa ilmaiseksi ja käytä kaikkia 363 hehkutusta, widgetiä, omaa nimeäsi, suosikkeja ja putkia. Kaikki 13 fonttia, taustakuvat, omat taustan ja tekstin värit sekä riviväli kuuluvat Päivän hehkutus Prohon (viikko, kuukausi, vuosi tai ikuinen). Jos ostit sovelluksen ennen kuin siitä tuli ilmainen, Pro on jo sinun.
 
 Tilaukset
 Päivän hehkutus Pro on automaattisesti uusiutuva tilaus. Maksu veloitetaan Apple-tililtäsi, ja tilaus uusiutuu, ellei sitä peruta vähintään 24 tuntia ennen jakson päättymistä. Hallitse tai peru milloin tahansa Asetuksissa.
@@ -973,7 +973,7 @@ Pujian lebay yang selalu nemenin kamu! Dari pagi sampai pulang kerja, widget di 
 ### 설명
 
 Aplikasi widget yang bakal muji kamu habis-habisan, lebay banget, tanpa ampun. Beberapa kali sehari, satu kalimat pujian muncul di layar utamamu.
-Biar rasa percaya dirimu nggak gampang turun, ada 281 pujian lebay yang siap menemani dari pagi, berangkat kerja, sebelum wawancara, sampai pas lagi berat.
+Biar rasa percaya dirimu nggak gampang turun, ada 363 pujian lebay yang siap menemani dari pagi, berangkat kerja, sebelum wawancara, sampai pas lagi berat.
 
 Fitur utama
 - Widget layar utama: atur font, warna teks, gambar latar, perataan, jarak baris, dan interval refresh sesuka hati.
@@ -985,7 +985,7 @@ Fitur utama
 Privasi aman. Aplikasi ini tidak mengumpulkan data pribadi apa pun. Nama, favorit, dan pengaturan cuma tersimpan di perangkatmu.
 Ada bug atau ide fitur? Kirim lewat email atau Instagram dari layar pengaturan.
 
-Unduh gratis dan pakai semua 281 pujian, widget, nama sendiri, favorit, dan rekor beruntun. Semua 13 font, gambar latar, warna latar dan teks pilihanmu, serta jarak baris ada di Pujian Lebay Harian Pro (mingguan, bulanan, tahunan, atau seumur hidup). Kalau kamu membeli aplikasinya sebelum jadi gratis, Pro sudah jadi milikmu.
+Unduh gratis dan pakai semua 363 pujian, widget, nama sendiri, favorit, dan rekor beruntun. Semua 13 font, gambar latar, warna latar dan teks pilihanmu, serta jarak baris ada di Pujian Lebay Harian Pro (mingguan, bulanan, tahunan, atau seumur hidup). Kalau kamu membeli aplikasinya sebelum jadi gratis, Pro sudah jadi milikmu.
 
 Langganan
 Pujian Lebay Harian Pro adalah langganan yang diperpanjang otomatis. Pembayaran ditagihkan ke Akun Apple kamu dan langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di Pengaturan.
@@ -1025,7 +1025,7 @@ Dagens heiagjeng rett på hjemskjermen! Få overdrevent mye pepp fra morgen til 
 ### 설명
 
 Dagens skryt er widgeten som øser over deg med komplimenter, helt uten måtehold. Flere ganger om dagen møter du en liten overdrevet hyllest på hjemskjermen.
-Får du en dårlig dag, tar appen deg med et smil. 281 skryt venter, fordelt på morgen, jobbvei, intervju, eksamen og dager som er litt tunge.
+Får du en dårlig dag, tar appen deg med et smil. 363 skryt venter, fordelt på morgen, jobbvei, intervju, eksamen og dager som er litt tunge.
 
 Dette får du
 - Widget på hjemskjermen: velg skrifttype, tekstfarge, bakgrunnsbilde, plassering, linjeavstand og hvor ofte den skal oppdateres.
@@ -1037,7 +1037,7 @@ Dette får du
 Personvern er enkelt. Appen samler ikke inn noe om deg, og alt du lagrer ligger bare på din egen enhet.
 Feil og ideer kan du sende på e-post eller Instagram fra innstillinger i appen.
 
-Last ned gratis og bruk alle 281 skryt, widgeten, navnet ditt, favoritter og dagsrekker. Alle 13 skrifttyper, bakgrunnsbilder, egen bakgrunns- og tekstfarge og linjeavstand følger med Dagens skryt Pro (ukentlig, månedlig, årlig eller livstid). Kjøpte du appen før den ble gratis, har du allerede Pro.
+Last ned gratis og bruk alle 363 skryt, widgeten, navnet ditt, favoritter og dagsrekker. Alle 13 skrifttyper, bakgrunnsbilder, egen bakgrunns- og tekstfarge og linjeavstand følger med Dagens skryt Pro (ukentlig, månedlig, årlig eller livstid). Kjøpte du appen før den ble gratis, har du allerede Pro.
 
 Abonnementer
 Dagens skryt Pro er et abonnement som fornyes automatisk. Betalingen belastes Apple-kontoen din, og abonnementet fornyes med mindre du sier det opp minst 24 timer før perioden er over. Administrer eller si opp når som helst i Innstillinger.
@@ -1077,7 +1077,7 @@ Een vriend die je elke dag veel te hard ophemelt, rechtstreeks op je beginscherm
 ### 설명
 
 Dagelijkse Hypeman is de widget-app die je met veel te veel complimenten overlaadt. Meerdere keren per dag verschijnt er een overdreven peptalk op je beginscherm.
-Heb je een zetje nodig? 281 opgeklopte complimenten wachten op je, voor elke stemming en situatie: ochtend, onderweg naar werk, voor een sollicitatie of toets, of op een zware dag.
+Heb je een zetje nodig? 363 opgeklopte complimenten wachten op je, voor elke stemming en situatie: ochtend, onderweg naar werk, voor een sollicitatie of toets, of op een zware dag.
 
 Wat je kunt doen
 - Widget op je beginscherm: pas lettertype, tekstkleur, achtergrondfoto, uitlijning, regelafstand en verversinterval helemaal naar eigen smaak aan.
@@ -1089,7 +1089,7 @@ Wat je kunt doen
 Je privacy blijft van jou. De app verzamelt geen persoonlijke gegevens. Je naam, favorieten en instellingen blijven alleen op je eigen toestel.
 Bugs of ideeën? Stuur ze via Instellingen per mail of Instagram naar de maker.
 
-Download gratis en gebruik alle 281 hypes, de widget, je naam, favorieten en reeksen. Alle 13 lettertypen, achtergrondfoto's, je eigen achtergrond- en tekstkleur en regelafstand horen bij Dagelijkse Hypeman Pro (per week, maand, jaar of levenslang). Kocht je de app voordat hij gratis werd, dan heb je Pro al.
+Download gratis en gebruik alle 363 hypes, de widget, je naam, favorieten en reeksen. Alle 13 lettertypen, achtergrondfoto's, je eigen achtergrond- en tekstkleur en regelafstand horen bij Dagelijkse Hypeman Pro (per week, maand, jaar of levenslang). Kocht je de app voordat hij gratis werd, dan heb je Pro al.
 
 Abonnementen
 Dagelijkse Hypeman Pro is een automatisch verlengend abonnement. De betaling loopt via je Apple Account en het abonnement wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in Instellingen.
@@ -1129,7 +1129,7 @@ Ktoś w końcu musi cię nazwać legendą, więc robi to widżet na ekranie gł�
 ### 설명
 
 Dzienna Dawka Peanów to widżet, który zasypuje cię przesadnymi pochwałami wprost na ekranie głównym. Kilka razy dziennie dostajesz porcję zachwytów, po której trudno się nie uśmiechnąć.
-Na dobry nastrój, na stres, na rozmowę o pracę albo na gorszy dzień: 281 peanów czeka na swoją kolej.
+Na dobry nastrój, na stres, na rozmowę o pracę albo na gorszy dzień: 363 peany czekają na swoją kolej.
 
 Co potrafi aplikacja
 - Widżet na ekran główny: dopasuj rozmiar, czcionkę, kolor tekstu, obraz tła, wyrównanie, interlinię i częstotliwość odświeżania.
@@ -1141,7 +1141,7 @@ Co potrafi aplikacja
 Nie zbieramy żadnych danych osobowych. Imię, ulubione i ustawienia zostają wyłącznie na twoim urządzeniu.
 Błędy i pomysły możesz wysłać z ustawień, mailem albo przez Instagram.
 
-Pobierz za darmo i korzystaj ze wszystkich 281 peanów, widżetu, swojego imienia, ulubionych i serii. Wszystkie 13 czcionek, obrazy tła, własny kolor tła i tekstu oraz interlinia są w Dzienna Dawka Peanów Pro (tygodniowo, miesięcznie, rocznie lub na zawsze). Jeśli aplikacja została kupiona, zanim stała się darmowa, Pro jest już Twoje.
+Pobierz za darmo i korzystaj ze wszystkich 363 peanów, widżetu, swojego imienia, ulubionych i serii. Wszystkie 13 czcionek, obrazy tła, własny kolor tła i tekstu oraz interlinia są w Dzienna Dawka Peanów Pro (tygodniowo, miesięcznie, rocznie lub na zawsze). Jeśli aplikacja została kupiona, zanim stała się darmowa, Pro jest już Twoje.
 
 Subskrypcje
 Dzienna Dawka Peanów Pro to subskrypcja odnawiana automatycznie. Opłata jest pobierana z Twojego konta Apple, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu. Zarządzaj nią lub anuluj ją w dowolnej chwili w Ustawieniach.
@@ -1181,7 +1181,7 @@ Få en överdriven komplimang direkt på hemskärmen, från morgon till kväll! 
 ### 설명
 
 Dagens Pepp är widgetappen som överöser dig med komplimanger, helt utan måttlighet. Flera gånger om dagen välkomnar en hejarramsa dig direkt på hemskärmen.
-Här får du 281 peppande rader som passar både humör och situation: morgon, på väg till jobbet, före intervjun, före provet, före träningen, före dejten, på väg hem, kväll, tuffa stunder, lugn och ro, självförtroende och motivation.
+Här får du 363 peppande rader som passar både humör och situation: morgon, på väg till jobbet, före intervjun, före provet, före träningen, före dejten, på väg hem, kväll, tuffa stunder, lugn och ro, självförtroende och motivation.
 
 Det här kan appen:
 - Widget på hemskärmen: välj typsnitt, textfärg, bakgrundsbild, justering, radavstånd och hur ofta den ska uppdateras.
@@ -1193,7 +1193,7 @@ Det här kan appen:
 Din integritet är viktig. Appen samlar inte in några personuppgifter, och namn, favoriter och inställningar ligger bara kvar på din enhet.
 Har du hittat en bugg eller har ett förslag? Skriv till oss via e-post eller Instagram i inställningarna.
 
-Ladda ner gratis och använd alla 281 peppar, widgeten, ditt namn, favoriter och streaks. Alla 13 typsnitt, bakgrundsbilder, egen bakgrunds- och textfärg och radavstånd ingår i Dagens Pepp Pro (vecka, månad, år eller livstid). Köpte du appen innan den blev gratis har du redan Pro.
+Ladda ner gratis och använd alla 363 peppar, widgeten, ditt namn, favoriter och streaks. Alla 13 typsnitt, bakgrundsbilder, egen bakgrunds- och textfärg och radavstånd ingår i Dagens Pepp Pro (vecka, månad, år eller livstid). Köpte du appen innan den blev gratis har du redan Pro.
 
 Prenumerationer
 Dagens Pepp Pro är en prenumeration som förnyas automatiskt. Betalningen dras från ditt Apple-konto och prenumerationen förnyas om du inte avslutar den minst 24 timmar innan perioden slutar. Hantera eller avsluta när som helst i Inställningar.
@@ -1233,7 +1233,7 @@ Her gün yanında biri olsun: ana ekran widget'ında sabahtan akşama abartılı
 ### 설명
 
 Fazlasıyla, hem de gereğinden fazla pohpohlayan bir widget uygulaması. Ana ekranda gün içinde defalarca karşına çıkan abartılı bir söz moralini yükseltir.
-Özgüvenini düşüren günlerde yanında olacak 281 pohpoh; sabahtan mülakata, işe gidişten zor zamanlara kadar ruh haline ve duruma göre hazır bekliyor.
+Özgüvenini düşüren günlerde yanında olacak 363 pohpoh; sabahtan mülakata, işe gidişten zor zamanlara kadar ruh haline ve duruma göre hazır bekliyor.
 
 Öne çıkan özellikler
 - Ana ekran widget'ı: Boyutu, yazı tipini, yazı rengini, arka plan görselini, hizalamayı, satır aralığını ve yenileme sıklığını istediğin gibi ayarla.
@@ -1245,7 +1245,7 @@ Fazlasıyla, hem de gereğinden fazla pohpohlayan bir widget uygulaması. Ana ek
 Kişisel veri toplamıyoruz. İsmin ve favorilerin gibi bilgiler yalnızca cihazında kalır.
 Hata bildirimi ve önerilerini ayarlar ekranından e-posta veya Instagram üzerinden gönderebilirsin.
 
-Ücretsiz indir; 281 pohpohun tamamını, widget'ı, adını eklemeyi, favorileri ve serileri kullan. 13 yazı tipinin tamamı, arka plan görselleri, arka plan ve yazı rengini seçmek ve satır aralığı Günün Pohpohu Pro'da (haftalık, aylık, yıllık ya da ömür boyu). Uygulamayı ücretsiz olmadan önce aldıysan Pro zaten senin.
+Ücretsiz indir; 363 pohpohun tamamını, widget'ı, adını eklemeyi, favorileri ve serileri kullan. 13 yazı tipinin tamamı, arka plan görselleri, arka plan ve yazı rengini seçmek ve satır aralığı Günün Pohpohu Pro'da (haftalık, aylık, yıllık ya da ömür boyu). Uygulamayı ücretsiz olmadan önce aldıysan Pro zaten senin.
 
 Abonelikler
 Günün Pohpohu Pro otomatik yenilenen bir aboneliktir. Ödeme Apple Hesabınızdan alınır ve abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse yenilenir. Ayarlar'dan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.

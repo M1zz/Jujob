@@ -89,6 +89,7 @@ struct CategoryCard: View {
         case .motivation: return "🔥"
         case .confidence: return "✨"
         case .healing: return "🌿"
+        case .fandom: return "🎤"
         case .random: return "🎲"
         }
     }
@@ -109,6 +110,7 @@ struct CategoryCard: View {
         case .motivation: return Color(#colorLiteral(red: 1, green: 0.5, blue: 0.3, alpha: 1))
         case .confidence: return Color(#colorLiteral(red: 0.9, green: 0.8, blue: 0.3, alpha: 1))
         case .healing: return Color(#colorLiteral(red: 0.5, green: 0.8, blue: 0.7, alpha: 1))
+        case .fandom: return Color(#colorLiteral(red: 1, green: 0.4, blue: 0.6, alpha: 1))
         case .random: return Color(#colorLiteral(red: 0.7, green: 0.5, blue: 0.9, alpha: 1))
         }
     }
