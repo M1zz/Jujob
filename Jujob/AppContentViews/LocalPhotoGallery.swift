@@ -40,5 +40,6 @@ struct LocalPhotoGallery: View {
             }
             .padding(5)
         }
+        .jujobScreen()
     }
 }

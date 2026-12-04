@@ -35,7 +35,7 @@
 		581A09DB2A53281C004F2DBA /* QuotesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09BB2A53238E004F2DBA /* QuotesManager.swift */; };
 		581A09DC2A53282D004F2DBA /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09C72A53274D004F2DBA /* AppConfig.swift */; };
 		581A0A002B6F3400004F2DBA /* UserPreferencesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09FF2B6F3400004F2DBA /* UserPreferencesManager.swift */; };
-		581A0A022B6F3401004F2DBA /* MoodSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A0A012B6F3401004F2DBA /* MoodSelectionView.swift */; };
+		581A0A022B6F3401004F2DBA /* SavedQuotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A0A012B6F3401004F2DBA /* SavedQuotesView.swift */; };
 		581A0A042B6F3402004F2DBA /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A0A032B6F3402004F2DBA /* FavoritesView.swift */; };
 		581A0A062B6F3403004F2DBA /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A0A052B6F3403004F2DBA /* HistoryView.swift */; };
 		581A0A082B6F3404004F2DBA /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A0A072B6F3404004F2DBA /* AchievementsView.swift */; };
@@ -51,6 +51,9 @@
 		5C1A7E0A2F00000000000014 /* ProPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1A7E0A2F00000000000013 /* ProPaywallView.swift */; };
 		8B0ABFB40B6246F2A6ED03E8 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8663D8EF93B74BDA848B7162 /* LeeoKit */; };
 		B1140315717828E1DDBF0FC8 /* CheerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */; };
+		5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000001 /* JujobTheme.swift */; };
+		5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000003 /* WidgetSetupView.swift */; };
+		5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000005 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -105,7 +108,7 @@
 		581A09D12A532760004F2DBA /* TutorialContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TutorialContentView.swift; sourceTree = "<group>"; };
 		581A09D22A532760004F2DBA /* MainContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
 		581A09FF2B6F3400004F2DBA /* UserPreferencesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferencesManager.swift; sourceTree = "<group>"; };
-		581A0A012B6F3401004F2DBA /* MoodSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodSelectionView.swift; sourceTree = "<group>"; };
+		581A0A012B6F3401004F2DBA /* SavedQuotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedQuotesView.swift; sourceTree = "<group>"; };
 		581A0A032B6F3402004F2DBA /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		581A0A052B6F3403004F2DBA /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
 		581A0A072B6F3404004F2DBA /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
@@ -119,6 +122,9 @@
 		5C1A7E0A2F00000000000013 /* ProPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPaywallView.swift; sourceTree = "<group>"; };
 		5C1A7E0A2F00000000000015 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CheerIntents.swift; sourceTree = "<group>"; };
+		5C2B0B0A3000000000000001 /* JujobTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JujobTheme.swift; sourceTree = "<group>"; };
+		5C2B0B0A3000000000000003 /* WidgetSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSetupView.swift; sourceTree = "<group>"; };
+		5C2B0B0A3000000000000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -251,12 +257,15 @@
 				581A09D02A532760004F2DBA /* PKDarkThemeView.swift */,
 				581A09D12A532760004F2DBA /* TutorialContentView.swift */,
 				581A09CC2A532760004F2DBA /* WidgetSizePreview.swift */,
-				581A0A012B6F3401004F2DBA /* MoodSelectionView.swift */,
+				581A0A012B6F3401004F2DBA /* SavedQuotesView.swift */,
 				581A0A032B6F3402004F2DBA /* FavoritesView.swift */,
 				581A0A052B6F3403004F2DBA /* HistoryView.swift */,
 				581A0A072B6F3404004F2DBA /* AchievementsView.swift */,
 				581A0A092B6F3405004F2DBA /* UserNameSettingView.swift */,
 				5C1A7E0A2F00000000000013 /* ProPaywallView.swift */,
+				5C2B0B0A3000000000000005 /* SettingsView.swift */,
+				5C2B0B0A3000000000000003 /* WidgetSetupView.swift */,
+				5C2B0B0A3000000000000001 /* JujobTheme.swift */,
 			);
 			path = AppContentViews;
 			sourceTree = "<group>";
@@ -415,12 +424,15 @@
 				581A09D82A532760004F2DBA /* TutorialContentView.swift in Sources */,
 				581A09D92A532760004F2DBA /* MainContentView.swift in Sources */,
 				581A0A002B6F3400004F2DBA /* UserPreferencesManager.swift in Sources */,
-				581A0A022B6F3401004F2DBA /* MoodSelectionView.swift in Sources */,
+				581A0A022B6F3401004F2DBA /* SavedQuotesView.swift in Sources */,
 				581A0A042B6F3402004F2DBA /* FavoritesView.swift in Sources */,
 				581A0A062B6F3403004F2DBA /* HistoryView.swift in Sources */,
 				581A0A082B6F3404004F2DBA /* AchievementsView.swift in Sources */,
 				581A0A0A2B6F3405004F2DBA /* UserNameSettingView.swift in Sources */,
 				B1140315717828E1DDBF0FC8 /* CheerIntents.swift in Sources */,
+				5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */,
+				5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */,
+				5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -733,7 +745,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.60.0;
+				minimumVersion = 3.63.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

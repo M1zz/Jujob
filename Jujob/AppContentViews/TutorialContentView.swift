@@ -27,17 +27,18 @@ enum TutorialStep: String, CaseIterable, Identifiable {
     }
 }
 
-/// This is the `how to` screen
+/// This is the `how to` screen. 설정에서 밀어 넣어 연다.
 struct TutorialContentView: View {
     var body: some View {
-        NavigationView {
-            ScrollView {
-                ForEach(TutorialStep.allCases) { step in
-                    TutorialStepView(step: step)
-                }
+        ScrollView {
+            ForEach(TutorialStep.allCases) { step in
+                TutorialStepView(step: step)
             }
-            .navigationBarTitle(Text("Tutorial"))
+            .padding(.top)
         }
+        .jujobScreen()
+        .navigationTitle(Text("Tutorial"))
+        .navigationBarTitleDisplayMode(.inline)
     }
     
     private func TutorialStepView(step: TutorialStep) -> some View {
@@ -45,13 +46,14 @@ struct TutorialContentView: View {
             Text(step.rawValue)
                 .font(.system(.title2)).bold()
                 .padding()
-                .foregroundColor(.white)
-                .background(Circle().foregroundColor(.blue))
+                .foregroundStyle(JujobTheme.plum)
+                .background(Circle().foregroundStyle(JujobTheme.bubble))
             Text(step.description)
                 .font(.system(.title3))
-                .padding(30)
+                .padding(24)
                 .multilineTextAlignment(.center)
-                .background(RoundedRectangle(cornerRadius: 20).foregroundColor(.secondary).opacity(0.15))
+                .frame(maxWidth: .infinity)
+                .jujobCard(cornerRadius: 20)
         }
         .accessibilityElement(children: .combine)
         .padding([.leading, .trailing, .bottom], 22)
@@ -61,7 +63,7 @@ struct TutorialContentView: View {
 // MARK: - Render preview UI
 struct TutorialContentView_Previews: PreviewProvider {
     static var previews: some View {
-        TutorialContentView()
+        NavigationStack { TutorialContentView() }
     }
 }
 

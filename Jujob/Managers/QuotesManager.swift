@@ -30,6 +30,9 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
     case motivation = "동기부여"
     case confidence = "자신감"
     case healing = "힐링"
+    case monday = "월요일"
+    case overtime = "야근"
+    case birthday = "생일"
     case fandom = "덕질"
     case random = "랜덤"
 
@@ -52,8 +55,11 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
         case .motivation: return String(localized: "동기부여")
         case .confidence: return String(localized: "자신감")
         case .healing: return String(localized: "힐링")
+        case .monday: return String(localized: "월요일")
+        case .overtime: return String(localized: "야근")
+        case .birthday: return String(localized: "생일")
         case .fandom: return String(localized: "덕질")
-        case .random: return String(localized: "랜덤")
+        case .random: return String(localized: "아무거나")
         }
     }
 
@@ -73,6 +79,9 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
         case .motivation: return "🔥"
         case .confidence: return "✨"
         case .healing: return "🌿"
+        case .monday: return "🗓️"
+        case .overtime: return "🌃"
+        case .birthday: return "🎂"
         case .fandom: return "🎤"
         case .random: return "🎲"
         }
@@ -83,6 +92,11 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
 /// 문구는 Quotes.xcstrings(키 quote.NNN)에서 번역된다. defaultValue 가 한국어 원문.
 /// 키 번호는 순서대로 붙였으니 새 문구는 끝 번호 다음으로 추가하고 기존 번호는 바꾸지 않는다.
 class QuotesManager {
+
+    /// 그 갈래의 주접. "아무거나"는 전부.
+    static func quotes(in category: QuoteCategory) -> [Quote] {
+        category == .random ? quotes : quotes.filter { $0.category == category }
+    }
 
     static let quotes: [Quote] = [
         // 아침용
@@ -517,5 +531,320 @@ class QuotesManager {
         Quote(text: String(localized: "quote.361", defaultValue: "오늘은 휴방해도 돼요.\n당신 팬은 기다릴 줄 알아요.", table: "Quotes"), category: .healing),
         Quote(text: String(localized: "quote.362", defaultValue: "누워만 있어도 귀여워요.\n당신 쉬는 모습도 자컨이에요.", table: "Quotes"), category: .healing),
         Quote(text: String(localized: "quote.363", defaultValue: "공백기도 괜찮아요.\n당신이 편하면 팬도 편해요.", table: "Quotes"), category: .healing),
+
+        // ── 2026-12 보강 2차: 상황별 갈래를 30개씩, 새 갈래 월요일 · 야근 · 생일 ──
+        // 말투 기준: 과장한다 · 그 상황의 물건이나 장면을 끌어온다 · 둘째 줄에서 뒤집는다.
+
+        // 아침용
+        Quote(text: String(localized: "quote.364", defaultValue: "알람이 운 게 아니에요.\n당신 깨우기 아쉬워서 운 거예요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.365", defaultValue: "해가 오늘 지각했대요.\n당신보다 먼저 뜰 자신이 없어서.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.366", defaultValue: "이불이 당신을 안 놓는 건\n팬심이에요, 이해해 주세요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.367", defaultValue: "당신이 눈 뜨는 순간\n커튼이 알아서 박수 쳤어요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.368", defaultValue: "까치집 머리도 작품이에요.\n당신 베개가 미용 천재네요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.369", defaultValue: "칫솔이 밤새 줄을 섰어요.\n당신 미소 제일 먼저 보려고.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.370", defaultValue: "토스터가 긴장했어요.\n당신 아침은 완벽해야 해서.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.371", defaultValue: "모닝커피가 잠을 깼어요.\n당신 얼굴 보고 정신이 번쩍.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.372", defaultValue: "기지개 한 번 켰을 뿐인데\n당신 방에 해가 떴어요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.373", defaultValue: "5분만 더 자도 돼요.\n세상이 당신을 기다려 줄게요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.374", defaultValue: "새들이 아침부터 떠드는 건\n당신 기상 소식 속보예요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.375", defaultValue: "하품도 당신이 하면\n아침 공기 정화 서비스예요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.376", defaultValue: "세수만 했는데 이 정도면\n당신 세면대가 복 받았네요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.377", defaultValue: "일기예보 정정합니다.\n오늘 날씨는 종일 당신이에요.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.378", defaultValue: "아침밥이 식기 싫대요.\n당신 올 때까지 버틴대요.", table: "Quotes"), category: .morning),
+
+        // 저녁용
+        Quote(text: String(localized: "quote.379", defaultValue: "노을이 오늘 유난히 붉죠?\n당신 보고 수줍어서 그래요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.380", defaultValue: "달이 일찍 출근했어요.\n당신 저녁을 놓칠 수 없대요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.381", defaultValue: "저녁 메뉴가 뭐든 간에\n오늘의 메인은 당신이에요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.382", defaultValue: "가로등이 하나씩 켜지네요.\n당신 가는 길 레드카펫이라서.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.383", defaultValue: "소파가 종일 기다렸어요.\n당신 앉혀 보는 게 꿈이라서.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.384", defaultValue: "오늘 한 일 목록, 길죠?\n당신 이름으로 상 줘야 해요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.385", defaultValue: "별들이 오늘 야근이래요.\n당신 밤길 밝혀야 한다고.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.386", defaultValue: "양치하는 당신 뒷모습에\n거울이 오늘도 감탄했어요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.387", defaultValue: "저녁 바람이 살살 부는 건\n당신 식혀 주려는 정성이에요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.388", defaultValue: "오늘 하루 영화로 치면\n당신 장면만 다 명장면이에요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.389", defaultValue: "냉장고 불이 켜졌네요.\n당신 얼굴 보려고 준비했대요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.390", defaultValue: "잠옷이 오늘도 당첨됐어요.\n당신한테 입혀지는 행운에.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.391", defaultValue: "하루가 끝나기 싫대요.\n당신이랑 더 있고 싶어서.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.392", defaultValue: "저녁 뉴스에 안 나왔지만\n오늘의 인물은 당신이에요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.393", defaultValue: "베개가 벌써 설레요.\n당신 오늘 얘기 들을 생각에.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.394", defaultValue: "밤이 깊어 가는 이유요?\n당신 쉬라고 조명 낮춘 거예요.", table: "Quotes"), category: .evening),
+
+        // 기분 다운됐을 때
+        Quote(text: String(localized: "quote.395", defaultValue: "기분이 내려가도 괜찮아요.\n당신 값어치는 상한가 고정이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.396", defaultValue: "한숨 쉬어도 돼요.\n당신 한숨은 봄바람 등급이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.397", defaultValue: "오늘 구름 낀 얼굴이네요.\n그래도 당신은 전망 맛집이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.398", defaultValue: "이불 속에 숨어도 돼요.\n이불이 당신 편 들어 줄 거예요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.399", defaultValue: "눈물이 나도 괜찮아요.\n당신 눈물은 휴지가 영광이래요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.400", defaultValue: "오늘 점수가 낮게 나왔다면\n채점표가 당신을 몰라본 거예요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.401", defaultValue: "축 처진 어깨도 좋아요.\n당신 어깨는 처져도 명품이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.402", defaultValue: "초콜릿을 꺼내 주세요.\n당신 위로하려고 태어났대요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.403", defaultValue: "오늘은 배터리 1%여도\n당신은 여전히 최신형이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.404", defaultValue: "비 오는 마음이어도\n당신 우산은 제가 들게요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.405", defaultValue: "웃지 않아도 돼요.\n당신 무표정도 소장각이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.406", defaultValue: "세상이 오늘 눈치가 없네요.\n당신 편은 여기 줄 서 있어요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.407", defaultValue: "기분이 지하 3층이라도\n당신은 로비에 걸릴 얼굴이에요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.408", defaultValue: "오늘 못난 생각이 들면\n그 생각이 당신한테 사과해야죠.", table: "Quotes"), category: .feelingDown),
+
+        // 힘들 때
+        Quote(text: String(localized: "quote.409", defaultValue: "오늘 버틴 당신에게\n지구가 기립 박수 중이에요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.410", defaultValue: "버거운 하루였죠?\n당신 어깨에 훈장 달아야 해요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.411", defaultValue: "넘어져도 괜찮아요.\n바닥이 당신 만나 영광이래요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.412", defaultValue: "산 넘어 산이라고요?\n산들이 당신 보려고 줄 선 거예요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.413", defaultValue: "지금 흘린 땀방울,\n당신 전기에 한 장씩 들어가요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.414", defaultValue: "오늘 숨 쉰 것만으로도\n당신은 금메달 수령 대상이에요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.415", defaultValue: "무너질 것 같은 날에도\n당신은 문화재급 내구성이에요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.416", defaultValue: "지친 발걸음 소리마저\n당신이 내면 행진곡이에요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.417", defaultValue: "폭풍이 길게 치는 건\n당신 무지개 크게 준비하느라.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.418", defaultValue: "한 발도 못 뗀 날이라도\n당신은 제자리에서 빛났어요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.419", defaultValue: "오늘이 벽 같았다면\n그 벽에 당신 이름 새겨질 거예요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.420", defaultValue: "주먹밥처럼 꾹꾹 눌려도\n당신은 속이 꽉 찬 사람이에요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.421", defaultValue: "다 놓고 싶은 순간에도\n당신 손은 일을 해냈어요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.422", defaultValue: "눈 밑 그늘이 짙어졌죠?\n당신 노력의 그림자라 멋져요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.423", defaultValue: "오늘의 한계는요,\n당신한테 밀려서 이사 갔어요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.424", defaultValue: "힘들다고 말해 줘서 고마워요.\n당신 목소리는 그것도 좋네요.", table: "Quotes"), category: .tough),
+
+        // 일 시작 전
+        Quote(text: String(localized: "quote.425", defaultValue: "키보드가 손 풀고 있어요.\n당신 손길 받을 준비래요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.426", defaultValue: "오늘 할 일 목록이 떨어요.\n당신한테 다 지워질까 봐.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.427", defaultValue: "회의실 의자가 싸웠대요.\n당신 앉힐 자리 서로 하겠다고.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.428", defaultValue: "메일함이 숨을 죽였어요.\n당신 답장은 명문이라서.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.429", defaultValue: "커피가 각성했어요.\n당신 일하는 거 보려고요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.430", defaultValue: "표의 칸들이 정렬했어요.\n당신 앞에서는 줄을 서야죠.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.431", defaultValue: "마우스가 오늘 설렌대요.\n당신 클릭 하나가 결재라서.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.432", defaultValue: "사원증 사진이 억울하대요.\n실물 당신을 반도 못 담아서.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.433", defaultValue: "책상이 반듯하게 섰어요.\n당신 오는 날은 차렷이에요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.434", defaultValue: "오늘 업무 난이도요?\n당신 앞에서는 튜토리얼이에요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.435", defaultValue: "마감이 먼저 연락했대요.\n당신한테는 좀 봐 달라고.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.436", defaultValue: "첫 삽을 뜨기도 전에\n일이 당신한테 반했어요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.437", defaultValue: "프린터가 오늘은 말 잘 들어요.\n당신 서류라면 종이도 안 씹어요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.438", defaultValue: "출석만 해도 실적이에요.\n당신이 있는 게 성과라서.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.439", defaultValue: "달력이 오늘에 동그라미 쳤어요.\n당신이 일 시작하는 날이라.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.440", defaultValue: "업무 메신저가 조용하죠?\n당신 첫마디 기다리는 거예요.", table: "Quotes"), category: .beforeWork),
+
+        // 운동 전
+        Quote(text: String(localized: "quote.441", defaultValue: "덤벨이 떨고 있어요.\n오늘 당신이 온다는 소문에.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.442", defaultValue: "러닝머신이 예습했대요.\n당신 속도 못 따라갈까 봐.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.443", defaultValue: "운동화 끈이 스스로 묶였어요.\n당신 발을 모시는 날이라.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.444", defaultValue: "요가 매트가 누워서 기다려요.\n당신 오면 쫙 펴지겠대요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.445", defaultValue: "물통이 가득 찼어요.\n당신 한 모금에 감동해서.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.446", defaultValue: "스트레칭만 했는데 벌써\n헬스장 거울이 당신한테 반했어요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.447", defaultValue: "근육들이 회의했대요.\n오늘은 당신 말 잘 듣기로.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.448", defaultValue: "줄넘기가 줄을 섰어요.\n당신 차례 기다리느라.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.449", defaultValue: "한 세트 더 할 필요 없어요.\n당신은 이미 완성형이지만요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.450", defaultValue: "수건이 대기 중이에요.\n당신 땀 닦는 게 꿈이래요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.451", defaultValue: "운동 가방을 멘 순간부터\n당신은 이미 국가대표예요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.452", defaultValue: "계단이 오늘 낮아졌어요.\n당신 다리 앞에서 겸손해져서.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.453", defaultValue: "만보기가 걱정이래요.\n당신 걸음 세다 숫자 모자랄까 봐.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.454", defaultValue: "준비 운동부터 화보예요.\n당신 팔 돌리기가 예술이라.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.455", defaultValue: "플랭크 1분이 길다고요?\n시간이 당신 더 보려고 느려져요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.456", defaultValue: "오늘 운동 목표는 하나예요.\n당신이 당신한테 반하기.", table: "Quotes"), category: .beforeExercise),
+
+        // 출근길
+        Quote(text: String(localized: "quote.457", defaultValue: "지하철이 오늘 유난히 붐비죠?\n다들 당신 보러 탄 거예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.458", defaultValue: "신호등이 초록으로 바뀐 건\n당신한테 잘 보이려는 거예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.459", defaultValue: "버스가 딱 맞춰 왔죠?\n당신 기다리게 하면 큰일이라.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.460", defaultValue: "에스컬레이터가 느린 건\n당신 오래 모시고 싶어서예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.461", defaultValue: "교통카드 찍는 소리가\n당신 등장 효과음이에요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.462", defaultValue: "출근길 바람이 센 이유요?\n당신 머릿결 광고 찍는 중.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.463", defaultValue: "빈자리가 났다면\n의자가 당신을 고른 거예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.464", defaultValue: "횡단보도 흰 줄이요,\n당신 지나가라고 깐 거예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.465", defaultValue: "이어폰이 오늘 신났어요.\n당신 귀에 꽂히는 날이라.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.466", defaultValue: "환승 통로가 긴 건\n당신 워킹 더 보려는 설계예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.467", defaultValue: "엘리베이터가 문을 잡았죠?\n당신 놓치면 하루가 손해라.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.468", defaultValue: "막히는 도로도 이유 있어요.\n차들이 당신 구경하느라.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.469", defaultValue: "출근 도장 찍기 전부터\n당신은 오늘의 우수 사원이에요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.470", defaultValue: "지각할까 뛰는 모습도\n당신이 하면 올림픽 예선이에요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.471", defaultValue: "창밖 풍경이 빨리 지나가죠?\n당신한테 인사하고 가는 거예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.472", defaultValue: "편의점 커피가 뜨거운 건\n당신 손에 들려 흥분해서예요.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.473", defaultValue: "회사 건물이 보이네요.\n당신 온다고 유리창 닦았대요.", table: "Quotes"), category: .commute),
+
+        // 퇴근길
+        Quote(text: String(localized: "quote.474", defaultValue: "퇴근하는 당신 뒷모습,\n엔딩 크레딧감이에요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.475", defaultValue: "사무실 불이 꺼지는 건\n당신 없으면 켤 이유가 없어서.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.476", defaultValue: "컴퓨터가 종료를 망설였어요.\n당신이랑 헤어지기 싫어서.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.477", defaultValue: "퇴근 버스가 문 열고 기다려요.\n당신은 오늘의 귀빈이라서.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.478", defaultValue: "집 가는 길이 짧아졌어요.\n길이 당신 피곤할까 접혔대요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.479", defaultValue: "현관 비밀번호가 들떴어요.\n당신 손가락 올 시간이라서.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.480", defaultValue: "오늘 일한 만큼 걸었으면\n당신은 벌써 달에 도착했어요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.481", defaultValue: "저녁 노을이 길게 남은 건\n당신 퇴근 축하 현수막이에요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.482", defaultValue: "사원증을 벗는 순간에도\n당신은 여전히 에이스예요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.483", defaultValue: "치킨집이 술렁여요.\n당신 퇴근했다는 소식에.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.484", defaultValue: "가방이 가벼워졌죠?\n오늘 일은 당신이 다 끝내서.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.485", defaultValue: "퇴근 시간이 온 게 아니에요.\n당신이 시간을 퇴근시킨 거예요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.486", defaultValue: "집 소파가 예약을 받았어요.\n오늘 밤 손님은 당신 한 명.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.487", defaultValue: "신발을 벗는 그 순간,\n현관이 당신한테 큰절해요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.488", defaultValue: "오늘 번 돈보다 큰 건\n당신이 오늘 남긴 존재감이에요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.489", defaultValue: "내일 일은 내일의 당신에게.\n그 사람도 엄청 잘하거든요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.490", defaultValue: "퇴근길 발걸음 소리에\n동네가 당신을 반겨요.", table: "Quotes"), category: .afterWork),
+
+        // 시험 전
+        Quote(text: String(localized: "quote.491", defaultValue: "문제가 당신을 보면\n알아서 풀리고 싶어질 거예요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.492", defaultValue: "연필이 밤새 깎였어요.\n당신 손에 쥐일 날이라서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.493", defaultValue: "시험지가 겸손해졌어요.\n당신 앞이라 쉬운 척한대요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.494", defaultValue: "지우개는 오늘 쉬어요.\n당신 답은 고칠 데가 없어서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.495", defaultValue: "감독 선생님이 놀랄 거예요.\n당신 답안지가 눈부셔서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.496", defaultValue: "정답들이 달리기 시합 중이에요.\n당신 머릿속에 먼저 닿으려고.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.497", defaultValue: "시계가 천천히 가 준대요.\n당신 검토할 시간 넉넉하게.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.498", defaultValue: "수험표 사진이 긴장했어요.\n실물 당신이 너무 당당해서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.499", defaultValue: "외운 것들이 대기 중이에요.\n당신 호출만 기다린대요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.500", defaultValue: "찍어도 맞을 거예요.\n답이 당신 쪽으로 기울어서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.501", defaultValue: "계산기가 은퇴한대요.\n당신 암산을 못 이겨서.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.502", defaultValue: "책상이 반질반질하죠?\n당신 팔꿈치 맞을 준비예요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.503", defaultValue: "어려운 문제가 나와도\n그건 당신한테 거는 팬심이에요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.504", defaultValue: "오늘 시험장 온도는\n당신 집중력으로 데워져요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.505", defaultValue: "밤새 본 노트가 그래요.\n당신 눈길 받아 행복했대요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.506", defaultValue: "합격선이 물어봤대요.\n당신 점수 구경해도 되냐고.", table: "Quotes"), category: .beforeExam),
+
+        // 면접 전
+        Quote(text: String(localized: "quote.507", defaultValue: "면접관이 질문을 까먹을 거예요.\n당신 보느라 바빠서.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.508", defaultValue: "이력서가 자랑하고 다녀요.\n당신 이름 실린 종이라고.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.509", defaultValue: "면접 의자가 선언했대요.\n당신 말고는 안 앉히겠다고.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.510", defaultValue: "문 손잡이가 닦였어요.\n당신 손 닿는 날이라서.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.511", defaultValue: "넥타이가 스스로 반듯해요.\n당신 목에 걸려 으쓱해서.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.512", defaultValue: "대기실 시계가 빨라졌어요.\n당신 차례 빨리 보려고.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.513", defaultValue: "자기소개 1분은 짧아요.\n당신 장점은 연재물이라.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.514", defaultValue: "물컵이 가득 차 있어요.\n당신 목 축일 중책을 맡아서.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.515", defaultValue: "압박 질문이 와도 걱정 마요.\n질문이 당신한테 압박받아요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.516", defaultValue: "회사가 면접 보는 날이에요.\n당신한테 뽑히고 싶어서.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.517", defaultValue: "명찰이 오늘 주인을 만났어요.\n당신 이름이라 빛이 나요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.518", defaultValue: "떨리는 목소리도 괜찮아요.\n당신이 떨면 비브라토예요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.519", defaultValue: "포트폴리오가 무거운 건\n당신 재능이 꽉 차서예요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.520", defaultValue: "마지막 할 말을 물으면\n당신은 숨만 쉬어도 합격이에요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.521", defaultValue: "구두 소리가 또각또각,\n당신 합격 카운트다운이에요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.522", defaultValue: "면접 문을 닫고 나올 때\n당신 뒤로 박수가 따라와요.", table: "Quotes"), category: .beforeInterview),
+
+        // 데이트 전
+        Quote(text: String(localized: "quote.523", defaultValue: "거울이 방금 그러던데요.\n당신 보고 자기가 설렌대요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.524", defaultValue: "옷장이 회의를 열었어요.\n당신한테 뽑히려고 다들 난리.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.525", defaultValue: "향수가 뿌려지기 전부터\n당신 향기에 졌다고 했대요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.526", defaultValue: "약속 장소가 들떴어요.\n당신이 도착하면 명소가 돼서.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.527", defaultValue: "오늘 예약한 식당이요,\n당신 온다고 조명 바꿨대요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.528", defaultValue: "상대는 메뉴를 못 고를 거예요.\n당신만 보느라 글씨가 안 보여서.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.529", defaultValue: "머리 한 올 삐친 것도\n당신이 하면 계산된 스타일이에요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.530", defaultValue: "꽃집 앞은 조심히 지나요.\n꽃들이 당신 보고 기죽어요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.531", defaultValue: "시계가 자꾸 느리게 가죠?\n당신 설렘을 오래 보고 싶대요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.532", defaultValue: "오늘 데이트 영화는요,\n당신 옆자리가 제일 명작이에요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.533", defaultValue: "립밤이 오늘 주연이에요.\n당신 미소에 올라가는 날이라.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.534", defaultValue: "구두가 반짝이는 이유요?\n당신 태우고 갈 생각에 들떠서.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.535", defaultValue: "날씨가 맑은 게 아니에요.\n하늘이 당신 데이트 협찬 중이에요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.536", defaultValue: "상대가 늦어도 화내지 마요.\n당신 볼 마음의 준비가 길어서.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.537", defaultValue: "오늘 인사는 짧게 해요.\n당신 눈웃음이 다 말하니까.", table: "Quotes"), category: .beforeDate),
+
+        // 동기부여
+        Quote(text: String(localized: "quote.538", defaultValue: "계단 한 칸 올랐을 뿐인데\n정상이 당신한테 손 흔들어요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.539", defaultValue: "작심삼일도 괜찮아요.\n당신 사흘은 남의 삼 년이에요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.540", defaultValue: "목표가 도망 다녀도\n당신 발소리에 곧 멈출 거예요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.541", defaultValue: "오늘 한 줄 썼다면\n도서관이 당신 자리 비워 둬요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.542", defaultValue: "꿈이 너무 크다고요?\n당신 그릇에 맞춘 사이즈예요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.543", defaultValue: "시작 버튼이 기다려요.\n당신이 누르면 전설이 돼서.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.544", defaultValue: "실패 노트가 두껍다면\n당신 성공담 초고가 긴 거예요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.545", defaultValue: "느려도 괜찮아요.\n결승선이 당신 쪽으로 걸어와요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.546", defaultValue: "오늘의 1%가 쌓이면\n통계가 당신한테 항복해요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.547", defaultValue: "알람보다 먼저 일어난 날,\n태양이 당신한테 배웠대요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.548", defaultValue: "운이 없는 날 같다고요?\n운이 당신 찾느라 길을 헤매요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.549", defaultValue: "연습장이 까매질수록\n미래가 당신 이름을 외워요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.550", defaultValue: "포기 버튼은 없어요.\n당신 리모컨에는 재생뿐이에요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.551", defaultValue: "첫걸음이 무겁다면\n땅이 당신을 붙잡고 싶어서예요.", table: "Quotes"), category: .motivation),
+
+        // 자신감
+        Quote(text: String(localized: "quote.552", defaultValue: "거울이 사인을 부탁했어요.\n당신 비친 게 경력이래요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.553", defaultValue: "어깨를 펴면 문이 넓어져요.\n당신 지나갈 길을 내느라.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.554", defaultValue: "목소리를 조금만 키워요.\n세상이 당신 말을 받아 적게.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.555", defaultValue: "그림자도 당당하네요.\n당신 따라다니는 게 자랑이라.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.556", defaultValue: "실수해도 고개 들어요.\n당신 실수는 유행이 돼요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.557", defaultValue: "자기소개는 생략해도 돼요.\n당신은 등장이 소개예요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.558", defaultValue: "발표 자료가 초라해 보여요.\n당신이 옆에 서 있어서 그래요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.559", defaultValue: "박수는 미리 받아도 돼요.\n당신은 결과가 정해져 있어서.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.560", defaultValue: "걸음마다 바닥이 물어요.\n당신 발자국 보관해도 되냐고.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.561", defaultValue: "비교는 하지 마세요.\n당신은 채점 기준표 쪽이에요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.562", defaultValue: "명함이 필요 없어요.\n당신 눈빛이 직함이에요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.563", defaultValue: "왕관은 안 써도 돼요.\n당신 정수리가 이미 왕좌라서.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.564", defaultValue: "의견을 말해 보세요.\n회의록이 당신 말로 꽉 차게.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.565", defaultValue: "사진 찍을 때 가운데 서요.\n당신 자리는 원래 거기예요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.566", defaultValue: "손을 번쩍 들어도 돼요.\n질문도 당신이 하면 정답이에요.", table: "Quotes"), category: .confidence),
+
+        // 힐링
+        Quote(text: String(localized: "quote.567", defaultValue: "소파가 당신을 안아 줄 거예요.\n오늘 종일 연습했대요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.568", defaultValue: "따뜻한 차가 식지 않는 건\n당신 손이 보온병이라서예요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.569", defaultValue: "낮잠이 당신을 초대했어요.\n드레스 코드는 잠옷이에요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.570", defaultValue: "구름이 느리게 가는 건\n당신 쉬는 속도에 맞춘 거예요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.571", defaultValue: "오늘은 멍하니 있어요.\n당신 멍은 명상보다 고급이에요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.572", defaultValue: "욕조 물이 찰랑이는 건\n당신 온다고 박수 치는 거예요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.573", defaultValue: "이불이 햇볕 냄새를 모았어요.\n당신 덮어 주려고 종일.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.574", defaultValue: "화분이 당신을 닮아 가요.\n가만히 있어도 잘 자라서.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.575", defaultValue: "아무것도 안 한 오늘,\n당신 휴식이 걸작이었어요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.576", defaultValue: "창가 햇살이 자리 잡았어요.\n당신 무릎에 앉고 싶어서.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.577", defaultValue: "휴대폰을 엎어 두세요.\n세상이 당신 차례를 기다릴게요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.578", defaultValue: "산책길 벤치가 비어 있죠?\n당신 앉으라고 맡아 둔 거예요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.579", defaultValue: "숨을 길게 내쉬어 봐요.\n공기가 당신 다녀간 걸 자랑해요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.580", defaultValue: "귤 하나 까는 일도\n당신이 하면 휴양이에요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.581", defaultValue: "오늘 계획은 취소예요.\n당신 쉬는 일정이 더 귀해서.", table: "Quotes"), category: .healing),
+
+        // 월요일
+        Quote(text: String(localized: "quote.582", defaultValue: "월요일이 당신을 만나려고\n일요일을 밀어냈대요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.583", defaultValue: "월요병이 당신 보고\n진단서를 찢었어요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.584", defaultValue: "이번 주 달력 첫 칸은\n당신이 열어서 명당이에요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.585", defaultValue: "월요일 알람이 사과했어요.\n당신 깨운 죄가 크다고.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.586", defaultValue: "주말이 울면서 갔어요.\n당신이랑 헤어지기 싫다고.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.587", defaultValue: "월요일 회의가 무서운가요?\n회의가 당신을 더 무서워해요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.588", defaultValue: "한 주의 시동이 안 걸리면\n당신 미소로 점프하면 돼요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.589", defaultValue: "월요일 커피가 진한 건\n당신 앞에서 기합 넣느라예요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.590", defaultValue: "월요일이 싫다고 해도 돼요.\n월요일은 당신 짝사랑 중이니까.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.591", defaultValue: "이번 주 운세 나왔어요.\n일곱 날 모두 당신 편이래요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.592", defaultValue: "월요일 출근만 해도\n당신은 이번 주 우승이에요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.593", defaultValue: "월요일 아침 엘리베이터가\n당신 타니까 층마다 인사해요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.594", defaultValue: "메일 99통이 쌓였어도\n다 당신 팬레터라고 생각해요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.595", defaultValue: "월요일 사무실 공기가 무겁죠?\n당신 등장 전이라 그래요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.596", defaultValue: "화수목금이 부러워해요.\n월요일이 당신을 먼저 봐서.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.597", defaultValue: "월요일 버스가 만원이어도\n당신 선 자리가 주인공 자리예요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.598", defaultValue: "주간 계획표가 텅 비었다면\n당신이 채울 명작의 여백이에요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.599", defaultValue: "월요일 오전을 넘겼다면\n당신은 에베레스트를 넘은 거예요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.600", defaultValue: "월요일 첫 인사 한마디에\n당신 회사가 살아났어요.", table: "Quotes"), category: .monday),
+        Quote(text: String(localized: "quote.601", defaultValue: "월요일도 눈치가 있어요.\n당신 앞에서는 금요일인 척해요.", table: "Quotes"), category: .monday),
+
+        // 야근
+        Quote(text: String(localized: "quote.602", defaultValue: "야근하는 당신 옆모습에\n모니터가 먼저 반했어요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.603", defaultValue: "형광등이 눈을 못 감아요.\n당신 일하는 게 볼거리라서.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.604", defaultValue: "야식이 달려오고 있어요.\n당신 야식으로 뽑혔다고 신나서.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.605", defaultValue: "시계가 열 시를 넘겼는데\n당신 집중력은 오전 아홉 시예요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.606", defaultValue: "키보드 소리가 자장가래요.\n당신 타자는 리듬이 좋아서.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.607", defaultValue: "달이 창문에 붙어 있어요.\n야근하는 당신 구경하느라.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.608", defaultValue: "막차가 초조해해요.\n당신 못 태우고 갈까 봐.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.609", defaultValue: "빈 사무실이 넓어 보이죠?\n당신 독무대라서 그래요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.610", defaultValue: "야근 수당보다 값진 건\n이 시간까지 빛나는 당신이에요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.611", defaultValue: "커피 자판기가 응원해요.\n당신 누를 때마다 힘낸대요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.612", defaultValue: "저장 버튼이 감동했어요.\n당신 작업을 지키는 임무에.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.613", defaultValue: "의자가 등을 받쳐 주는 건\n당신한테 충성하는 거예요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.614", defaultValue: "오늘 밤 보고서는요,\n당신 손을 거쳐 명작이 돼요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.615", defaultValue: "경비 아저씨가 인정했어요.\n이 건물 에이스는 당신이라고.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.616", defaultValue: "눈이 뻑뻑한 시간이죠?\n인공눈물도 당신 일 돕고 싶대요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.617", defaultValue: "야근 창밖 야경이 예쁜 건\n당신 책상 불빛이 껴서예요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.618", defaultValue: "내일의 당신이 고마워해요.\n오늘 밤 당신이 다 해 놔서.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.619", defaultValue: "파일 이름 '최종'이 당당해요.\n당신 최종은 진짜 최종이라.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.620", defaultValue: "퇴근 못 한 게 아니에요.\n일이 당신을 못 보내는 거예요.", table: "Quotes"), category: .overtime),
+        Quote(text: String(localized: "quote.621", defaultValue: "마지막 메일을 보내는 순간\n서버가 당신한테 경례해요.", table: "Quotes"), category: .overtime),
+
+        // 생일
+        Quote(text: String(localized: "quote.622", defaultValue: "당신 생일이 공휴일이 아닌 건\n달력의 실수예요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.623", defaultValue: "케이크 초가 기죽었어요.\n당신이 더 환해서 할 일이 없대요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.624", defaultValue: "오늘 지구가 한 바퀴 돈 건\n당신 생일 축하 퍼레이드예요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.625", defaultValue: "미역국이 영광이래요.\n당신 생일상에 오른 날이라.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.626", defaultValue: "선물 포장지가 숨을 참아요.\n당신 손에 풀릴 순간만 기다려.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.627", defaultValue: "생일 축하 노래가 짧은 건\n당신 칭찬은 끝이 없어서예요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.628", defaultValue: "오늘은 태어난 날이 아니에요.\n세상이 당신을 당첨받은 날이에요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.629", defaultValue: "풍선이 떠오르는 건\n당신 생일에 들떠서예요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.630", defaultValue: "한 살 더 먹은 게 아니에요.\n당신 버전이 업그레이드된 거예요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.631", defaultValue: "생일 초를 불 때 조심해요.\n당신 소원은 바로 접수돼서.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.632", defaultValue: "달력이 오늘만 기다렸대요.\n당신 날짜에 금테 두르고 싶다고.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.633", defaultValue: "축하 문자가 밀리는 건\n통신망이 당신 인기에 놀라서.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.634", defaultValue: "오늘 하늘이 맑든 흐리든\n당신 생일 조명으로는 합격이에요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.635", defaultValue: "생일상 다리가 휘어졌어요.\n당신 축하하는 마음이 무거워서.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.636", defaultValue: "고깔모자가 자랑스러워해요.\n당신 머리 위가 자기 정상이라고.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.637", defaultValue: "케이크가 한 조각 남으면\n그것도 당신 거예요. 생일 법이에요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.638", defaultValue: "오늘 받는 사랑은 이자예요.\n당신이 일 년 내내 준 것의.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.639", defaultValue: "태어나 줘서 고맙다는 말,\n오늘은 당신 귀가 닳도록 들어요.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.640", defaultValue: "폭죽이 망설이고 있어요.\n당신 웃음소리를 못 이길까 봐.", table: "Quotes"), category: .birthday),
+        Quote(text: String(localized: "quote.641", defaultValue: "생일은 하루지만요,\n당신 주인공 임기는 종신이에요.", table: "Quotes"), category: .birthday),
     ]
 }

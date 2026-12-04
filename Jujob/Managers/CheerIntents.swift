@@ -2,7 +2,7 @@
 //  CheerIntents.swift
 //  Jujob
 //
-//  "오늘의 주접 하나" — Siri 가 주접 한마디를 읽어 준다. 낮 2시 전에는 아침용, 그 뒤로는 저녁용에서 고른다.
+//  "오늘의 주접 하나" — Siri 가 주접 한마디를 읽어 준다. 낮 2시 전에는 아침용(월요일 아침에는 월요일용), 그 뒤로는 저녁용에서 고른다.
 //  Spotlight: 즐겨찾기한 주접을 싣는다(iOS 18+). 누르면 즐겨찾기 화면이 열린다.
 //
 
@@ -17,14 +17,20 @@ struct DailyCheerIntent: AppIntent {
     )
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
-        let hour = Calendar.current.component(.hour, from: .now)
-        // 무료로 열린 아침 · 저녁 주접에서만 고른다(앱의 잠금과 같은 범위).
-        let mood: QuoteCategory = hour < 14 ? .morning : .evening
+        let mood = Self.mood(at: .now)
         let pool = QuotesManager.quotes.filter { $0.category == mood }
         guard let quote = (pool.isEmpty ? QuotesManager.quotes : pool).randomElement() else {
             return .result(dialog: "")
         }
         return .result(dialog: IntentDialog(stringLiteral: quote.text.replacingOccurrences(of: "\n", with: " ")))
+    }
+
+    /// 지금 시간에 맞는 갈래. 월요일 아침에는 월요일 주접, 그 밖에는 낮 2시를 기준으로 아침 · 저녁.
+    /// 야근 · 생일처럼 때를 알 수 없는 갈래는 사람이 고를 때만 나온다.
+    static func mood(at date: Date, calendar: Calendar = .current) -> QuoteCategory {
+        let parts = calendar.dateComponents([.hour, .weekday], from: date)
+        guard (parts.hour ?? 0) < 14 else { return .evening }
+        return parts.weekday == 2 ? .monday : .morning
     }
 }
 

@@ -9,51 +9,34 @@ import SwiftUI
 
 struct UserNameSettingView: View {
     @ObservedObject var preferencesManager = UserPreferencesManager.shared
-    @Environment(\.presentationMode) var presentationMode
+    @Environment(\.dismiss) private var dismiss
     @State private var tempName: String = ""
 
     var body: some View {
-        NavigationView {
-            ZStack {
-                Color(#colorLiteral(red: 0.1350388601, green: 0.1350388601, blue: 0.1350388601, alpha: 1))
-                    .edgesIgnoringSafeArea(.all)
+        ScrollView {
+            VStack(spacing: 30) {
+                HeaderSection
 
-                VStack(spacing: 30) {
-                    HeaderSection
+                InputSection
 
-                    InputSection
-
-                    PreviewSection
-
-                    Spacer()
-
-                    SaveButton
-                }
-                .padding()
+                PreviewSection
             }
-            .navigationTitle("이름 설정")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    Button(action: {
-                        presentationMode.wrappedValue.dismiss()
-                    }) {
-                        Image(systemName: "xmark.circle.fill")
-                            .foregroundColor(.white)
-                    }
-                    .accessibilityLabel(Text("닫기"))
-                }
-            }
-            .onAppear {
-                tempName = preferencesManager.userName
-            }
+            .padding()
+        }
+        .safeAreaInset(edge: .bottom) {
+            SaveButton.padding()
+        }
+        .jujobScreen()
+        .navigationTitle("이름 설정")
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            tempName = preferencesManager.userName
         }
     }
 
     private var HeaderSection: some View {
         Text("주접에서 '당신' 대신\n이름을 넣어드릴게요!")
             .font(.system(.callout))
-            .foregroundColor(.gray)
             .multilineTextAlignment(.center)
     }
 
@@ -61,23 +44,15 @@ struct UserNameSettingView: View {
         TextField("이름을 입력하세요", text: $tempName)
             .accessibilityLabel(Text("이름"))
             .font(.system(.title3))
-            .foregroundColor(.white)
             .padding()
-            .background(
-                RoundedRectangle(cornerRadius: 12)
-                    .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: 12)
-                    .stroke(Color.blue.opacity(0.5), lineWidth: 1)
-            )
+            .jujobCard(cornerRadius: 12)
     }
 
     private var PreviewSection: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("미리보기")
                 .font(.system(.callout, weight: .semibold))
-                .foregroundColor(.white)
+                .accessibilityAddTraits(.isHeader)
 
             VStack(spacing: 15) {
                 PreviewQuote(
@@ -98,18 +73,11 @@ struct UserNameSettingView: View {
     private var SaveButton: some View {
         Button(action: {
             preferencesManager.saveUserName(tempName)
-            presentationMode.wrappedValue.dismiss()
+            dismiss()
         }) {
             Text("저장하기")
-                .font(.system(.title3, weight: .bold))
-                .foregroundColor(.white)
-                .frame(maxWidth: .infinity)
-                .padding()
-                .background(
-                    RoundedRectangle(cornerRadius: 12)
-                        .fill(Color.blue)
-                )
         }
+        .buttonStyle(JujobPrimaryButtonStyle())
     }
 }
 
@@ -129,20 +97,17 @@ struct PreviewQuote: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(displayText)
-                .font(.system(.callout))
-                .foregroundColor(.white)
+                .font(.system(.callout, design: .rounded, weight: .bold))
+                .foregroundStyle(JujobTheme.plum)
                 .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 12)
-                .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-        )
+        .background(JujobTheme.bubble, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }
 
 struct UserNameSettingView_Previews: PreviewProvider {
     static var previews: some View {
-        UserNameSettingView()
+        NavigationStack { UserNameSettingView() }
     }
 }

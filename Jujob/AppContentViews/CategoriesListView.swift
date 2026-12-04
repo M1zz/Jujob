@@ -41,8 +41,10 @@ struct CategoriesListView: View {
         return ZStack {
             Color(#colorLiteral(red: 0.8759310233, green: 0.8759310233, blue: 0.8759310233, alpha: 1))
             GeometryReader { _ in
-                Image(uiImage: UIImage(named: categories[row][item])!)
-                    .resizable().aspectRatio(contentMode: .fill)
+                if let image = UIImage(named: categories[row][item]) {
+                    Image(uiImage: image)
+                        .resizable().aspectRatio(contentMode: .fill)
+                }
                 LinearGradient(gradient: Gradient(colors: [Color.black.opacity(0.9), Color.black.opacity(0), Color.black.opacity(0)]), startPoint: .bottom, endPoint: .top).layoutPriority(1)
             }
             VStack {

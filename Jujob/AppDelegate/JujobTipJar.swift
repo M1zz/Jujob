@@ -70,22 +70,11 @@ struct JujobTipJarRow: View {
     var body: some View {
         if tipJar.isAvailable {
             VStack(spacing: 20) {
-                Divider().background(Color.white)
+                Divider()
                 Button {
                     showTipJar = true
                 } label: {
-                    HStack {
-                        Image(systemName: "heart.fill")
-                            .font(.system(size: 18))
-                            .foregroundColor(.orange)
-                            .frame(width: 28)
-                        Text(LeeoTipText.entry)
-                            .foregroundColor(.white)
-                        Spacer()
-                        Image(systemName: "chevron.right")
-                            .font(.system(size: 13, weight: .semibold))
-                            .foregroundColor(.gray)
-                    }
+                    SettingsRow(icon: "heart.fill", title: Text(LeeoTipText.entry))
                 }
             }
             .sheet(isPresented: $showTipJar) {
@@ -109,22 +98,11 @@ struct JujobVaultRow: View {
 
     var body: some View {
         VStack(spacing: 20) {
-            Divider().background(Color.white)
+            Divider()
             Button {
                 showVault = true
             } label: {
-                HStack {
-                    Image(systemName: "externaldrive.badge.timemachine")
-                        .font(.system(size: 18))
-                        .foregroundColor(.green)
-                        .frame(width: 28)
-                    Text(LeeoVaultText.entry)
-                        .foregroundColor(.white)
-                    Spacer()
-                    Image(systemName: "chevron.right")
-                        .font(.system(size: 13, weight: .semibold))
-                        .foregroundColor(.gray)
-                }
+                SettingsRow(icon: "externaldrive.badge.timemachine", title: Text(LeeoVaultText.entry))
             }
         }
         .sheet(isPresented: $showVault) {
@@ -142,12 +120,11 @@ struct JujobVaultRow: View {
 }
 
 private extension View {
-    /// 본 화면의 꾸미기 판은 글자를 흰색으로 건다(`EditingToolsView` 의 `.foregroundColor(.white)`).
-    /// 시트는 띄운 자리의 환경을 물려받으므로, 그대로 두면 밝은 모드에서 목록의 줄이 흰 바탕에 흰 글자가 되어
-    /// 화면이 비어 보인다 — 1.0.5(5) 심사에서 "백업 및 복원이 불러와지지 않는다"로 리젝된 까닭이다.
-    /// 물려받은 글자색을 지우고, 이 앱의 다른 시트처럼 어두운 모양으로 맞춘다.
+    /// 설정 화면은 글자를 앱의 글자색으로 건다. 시트는 띄운 자리의 환경을 물려받으므로, 그대로 두면
+    /// LeeoKit 목록의 줄이 제 바탕과 안 맞는 글자색이 된다 — 1.0.5(5) 심사에서 흰 바탕에 흰 글자로
+    /// "백업 및 복원이 불러와지지 않는다"고 리젝된 까닭이다. 물려받은 글자색과 단추 모양을 지운다.
     func supportSheetStyle() -> some View {
-        foregroundColor(nil)
-            .preferredColorScheme(.dark)
+        foregroundStyle(.primary)
+            .buttonStyle(.automatic)
     }
 }

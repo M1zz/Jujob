@@ -204,6 +204,15 @@ class WidgetManager: WidgetConfigurator, ObservableObject {
         }
     }
 
+    /// 앱의 "주접 한 번 더" · 순간 고르기: 고른 갈래에서 지금과 다른 주접을 뽑는다 ("아무거나"는 전부에서).
+    /// 위젯 타임라인은 위의 `loadNextQuote()` 를 그대로 쓴다.
+    func showAnotherQuote() {
+        let pool = QuotesManager.quotes(in: currentQuoteCategory).filter { $0.text != currentQuote.text }
+        guard let next = pool.randomElement() else { return }
+        currentQuote = next
+        preferencesManager.addToHistory(quote: next)
+    }
+
     /// Get customized quote text with user's name
     func getCustomizedQuoteText() -> String {
         return preferencesManager.customizeQuote(currentQuote.text)

@@ -4,52 +4,53 @@
 //
 //  Created by hyunho lee on 2024/11/24.
 //
+//  나의 기록: 큰 숫자 하나("12일째")와 한 줄(최고 · 모두), 업적은 노란 스티커.
+//  받은 스티커를 누르면 그 업적으로 열린 특별 주접을 아래에서 읽는다.
+//
 
 import SwiftUI
 import LeeoKit
 
 struct AchievementsView: View {
     @ObservedObject var preferencesManager = UserPreferencesManager.shared
-    @Environment(\.presentationMode) var presentationMode
     @ObservedObject private var pro = JujobPro.shared
+    @Environment(\.dynamicTypeSize) private var typeSize
     /// 7일 연속 카드를 닫았는가. 한 번 닫으면 다시 서지 않는다.
     @AppStorage("pro.streakCard.dismissed") private var streakCardDismissed = false
+    /// 특별 주접을 읽을 스티커. 고르지 않았으면 가장 최근에 받은 것.
+    @State private var selectedID: String?
 
     var body: some View {
-        NavigationView {
-            ZStack {
-                Color(#colorLiteral(red: 0.1350388601, green: 0.1350388601, blue: 0.1350388601, alpha: 1))
-                    .edgesIgnoringSafeArea(.all)
-
-                ScrollView {
-                    VStack(spacing: 25) {
-                        StreakSection
-                        if pro.hasPro {
-                            // 주접을 받은 날이 쌓였을 때만, 드물게 응원을 부탁한다 (모달 아님). 이미 Pro 를 가진 사람에게만.
-                            LeeoTipAskSlot<JujobSpec>(tipJar: JujobSpec.tipJar,
-                                                      reached: JujobTipMoments.reached(daysViewed: preferencesManager.dailyStreak.totalDaysViewed))
-                        } else if showsStreakProCard {
-                            StreakProCard
-                        }
-                        AchievementsSection
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 24) {
+                    StreakSection
+                    if pro.hasPro {
+                        // 주접을 받은 날이 쌓였을 때만, 드물게 응원을 부탁한다 (모달 아님). 이미 Pro 를 가진 사람에게만.
+                        LeeoTipAskSlot<JujobSpec>(tipJar: JujobSpec.tipJar,
+                                                  reached: JujobTipMoments.reached(daysViewed: preferencesManager.dailyStreak.totalDaysViewed))
+                    } else if showsStreakProCard {
+                        StreakProCard
                     }
-                    .padding()
+                    StickerSection
+                    if let selected {
+                        SpecialQuotesCard(achievement: selected)
+                    }
                 }
+                .padding(20)
             }
+            .jujobScreen()
             .navigationTitle("나의 기록")
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    Button(action: {
-                        presentationMode.wrappedValue.dismiss()
-                    }) {
-                        Image(systemName: "xmark.circle.fill")
-                            .foregroundColor(.white)
-                    }
-                    .accessibilityLabel(Text("닫기"))
-                }
-            }
+            .toolbar { CloseToolbarButton() }
         }
+    }
+
+    /// 지금 특별 주접을 보이는 업적: 고른 것, 없으면 가장 최근에 받은 것.
+    private var selected: Achievement? {
+        let unlocked = preferencesManager.achievements.filter(\.isUnlocked)
+        return unlocked.first { $0.id == selectedID }
+            ?? unlocked.max { ($0.unlockedDate ?? .distantPast) < ($1.unlockedDate ?? .distantPast) }
     }
 
     /// 7일 연속 기록 업적이 **오늘** 열렸고, 꾸밈이 잠겨 있으면 작은 카드 하나.
@@ -62,25 +63,21 @@ struct AchievementsView: View {
     /// 매일 챙겨 보는 습관이 된 날 — 오래 둘 위젯이니 한 번에 꾸며 두자는 작은 카드. 누르면 평생이 먼저 고른 페이월.
     private var StreakProCard: some View {
         HStack(alignment: .top, spacing: 12) {
-            Image(systemName: "trophy.fill")
-                .font(.title2)
-                .foregroundColor(.orange)
-                .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 8) {
                 Text("7일 연속으로 주접을 받았어요")
                     .font(.body.weight(.semibold))
-                    .foregroundColor(.white)
                 Text("오래 둘 위젯이니 내 홈 화면에 어울리게 꾸며 보세요.")
                     .font(.body)
-                    .foregroundColor(.gray)
+                    .foregroundStyle(JujobTheme.cardSub)
                     .fixedSize(horizontal: false, vertical: true)
                 Button {
                     streakCardDismissed = true
                     pro.present(.streak)
                 } label: {
-                    Text("오늘의 주접 Pro 보기").font(.body.weight(.semibold))
+                    Text("오늘의 주접 Pro 보기").font(.body.weight(.semibold)).underline()
+                        .frame(minHeight: 44)
+                        .contentShape(Rectangle())
                 }
-                .tint(.orange)
             }
             Spacer(minLength: 0)
             Button {
@@ -88,151 +85,135 @@ struct AchievementsView: View {
             } label: {
                 Image(systemName: "xmark")
                     .font(.body)
-                    .foregroundColor(.gray)
+                    .frame(width: 44, height: 44)
+                    .contentShape(Rectangle())
             }
             .accessibilityLabel(Text("닫기"))
         }
+        .buttonStyle(.plain)
         .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 15)
-                .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-        )
+        .jujobCard()
     }
 
+    /// 큰 숫자 하나와 한 줄.
     private var StreakSection: some View {
-        VStack(spacing: 15) {
-            Text("연속 기록")
-                .font(.system(.title2, weight: .bold))
-                .accessibilityAddTraits(.isHeader)
-                .foregroundColor(.white)
-                .frame(maxWidth: .infinity, alignment: .leading)
-
-            HStack(spacing: 20) {
-                StreakCard(
-                    title: String(localized: "현재 연속"),
-                    value: "\(preferencesManager.dailyStreak.currentStreak)",
-                    icon: "flame.fill",
-                    color: .orange
-                )
-
-                StreakCard(
-                    title: String(localized: "최고 기록"),
-                    value: "\(preferencesManager.dailyStreak.longestStreak)",
-                    icon: "star.fill",
-                    color: .yellow
-                )
-            }
-
-            StreakCard(
-                title: String(localized: "총 확인 일수"),
-                value: "\(preferencesManager.dailyStreak.totalDaysViewed)",
-                icon: "calendar",
-                color: .blue
-            )
-        }
-        .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 20)
-                .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-        )
-    }
-
-    private var AchievementsSection: some View {
-        VStack(spacing: 15) {
-            Text("업적")
-                .font(.system(.title2, weight: .bold))
-                .accessibilityAddTraits(.isHeader)
-                .foregroundColor(.white)
-                .frame(maxWidth: .infinity, alignment: .leading)
-
-            ForEach(preferencesManager.achievements) { achievement in
-                AchievementCard(achievement: achievement)
-            }
-        }
-    }
-}
-
-struct StreakCard: View {
-    let title: String
-    let value: String
-    let icon: String
-    let color: Color
-
-    var body: some View {
-        VStack(spacing: 10) {
-            Image(systemName: icon)
-                .font(.system(size: 30))
-                .foregroundColor(color)
-                .accessibilityHidden(true)
-
-            Text(value)
-                .font(.system(.title, weight: .bold))
-                .foregroundColor(.white)
-
-            Text(title)
-                .font(.system(.subheadline))
-                .foregroundColor(.gray)
+        let streak = preferencesManager.dailyStreak
+        return VStack(spacing: 6) {
+            Text("\(streak.currentStreak)일째")
+                .font(.system(size: 60, weight: .black, design: .rounded))
+                .minimumScaleFactor(0.5)
+                .lineLimit(1)
+            Text("최고 \(streak.longestStreak)일 · 모두 \(streak.totalDaysViewed)일")
+                .font(.body.weight(.semibold))
+                .foregroundStyle(JujobTheme.inkSub)
+                .multilineTextAlignment(.center)
         }
         .frame(maxWidth: .infinity)
-        .padding(.vertical, 20)
+        .padding(.top, 8)
         .accessibilityElement(children: .combine)
-        .background(
-            RoundedRectangle(cornerRadius: 15)
-                .fill(Color(#colorLiteral(red: 0.1764705926, green: 0.1921568662, blue: 0.2078431398, alpha: 1)))
-        )
+        .accessibilityAddTraits(.isHeader)
+    }
+
+    private var StickerSection: some View {
+        // 큰 글씨에서는 한 줄에 스티커를 덜 놓는다.
+        let minimum: CGFloat = typeSize.isAccessibilitySize ? 150 : 100
+        return VStack(alignment: .leading, spacing: 10) {
+            Text("업적")
+                .font(.callout.weight(.bold))
+                .accessibilityAddTraits(.isHeader)
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 10, alignment: .top)], spacing: 10) {
+                ForEach(preferencesManager.achievements) { achievement in
+                    if achievement.isUnlocked {
+                        Button { selectedID = achievement.id } label: {
+                            AchievementSticker(achievement: achievement, daysLeft: 0,
+                                               isSelected: achievement.id == selected?.id)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(achievement.id == selected?.id ? .isSelected : [])
+                    } else {
+                        AchievementSticker(achievement: achievement, daysLeft: daysLeft(achievement), isSelected: false)
+                    }
+                }
+            }
+        }
+    }
+
+    /// 이 업적까지 남은 날. 연속 업적은 지금 연속 기록에서, 누적 업적은 모두 본 날에서 센다.
+    private func daysLeft(_ achievement: Achievement) -> Int {
+        let streak = preferencesManager.dailyStreak
+        let done = achievement.id.starts(with: "streak_") ? streak.currentStreak : streak.totalDaysViewed
+        return max(achievement.requirement - done, 1)
     }
 }
 
-struct AchievementCard: View {
+/// 업적 스티커. 받은 것은 노랑 + 받은 날, 아직인 것은 흐린 칸 + 자물쇠 + 남은 날. 기울이지 않는다.
+struct AchievementSticker: View {
     let achievement: Achievement
+    let daysLeft: Int
+    let isSelected: Bool
 
-    private var formattedDate: String? {
-        guard let date = achievement.unlockedDate else { return nil }
+    private var formattedDate: String {
+        guard let date = achievement.unlockedDate else { return "" }
         let formatter = DateFormatter()
-        formatter.dateStyle = .medium
+        formatter.setLocalizedDateFormatFromTemplate("MMMd")
         return formatter.string(from: date)
     }
 
     var body: some View {
-        HStack(spacing: 15) {
-            ZStack {
-                Circle()
-                    .fill(achievement.isUnlocked ? Color.yellow.opacity(0.3) : Color.gray.opacity(0.3))
-                    .frame(width: 60, height: 60)
-
-                Image(systemName: achievement.isUnlocked ? "trophy.fill" : "lock.fill")
-                    .font(.system(size: 28))
-                    .foregroundColor(achievement.isUnlocked ? .yellow : .gray)
-            }
-
-            VStack(alignment: .leading, spacing: 5) {
-                Text(achievement.title)
-                    .font(.system(.title3, weight: .bold))
-                    .foregroundColor(achievement.isUnlocked ? .white : .gray)
-
-                Text(achievement.description)
-                    .font(.system(.subheadline))
-                    .foregroundColor(.gray)
-
-                if achievement.isUnlocked, let date = formattedDate {
-                    Text(date)
-                        .font(.system(.caption))
-                        .foregroundColor(.blue)
+        let unlocked = achievement.isUnlocked
+        VStack(spacing: 6) {
+            Image(systemName: unlocked ? "trophy.fill" : "lock.fill")
+                .font(.title2)
+                .accessibilityHidden(true)
+            Text(achievement.title)
+                .font(.footnote.weight(.bold))
+            Group {
+                if unlocked {
+                    Text(verbatim: formattedDate)
+                } else {
+                    Text("\(daysLeft)일 남음")
                 }
             }
-
-            Spacer()
+            .font(.caption)
         }
-        .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 15)
-                .fill(Color(#colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)))
-        )
-        .overlay(
-            RoundedRectangle(cornerRadius: 15)
-                .stroke(achievement.isUnlocked ? Color.yellow.opacity(0.5) : Color.clear, lineWidth: 2)
-        )
+        .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
+        .foregroundStyle(unlocked ? JujobTheme.plum : JujobTheme.ink)
+        .frame(maxWidth: .infinity, minHeight: 96)
+        .padding(.horizontal, 6)
+        .padding(.vertical, 10)
+        .background(unlocked ? JujobTheme.bubble : JujobTheme.chip, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .overlay {
+            if isSelected {
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .strokeBorder(JujobTheme.ink, lineWidth: 3)
+            }
+        }
         .accessibilityElement(children: .combine)
+        .accessibilityHint(Text(achievement.description))
+    }
+}
+
+/// 받은 업적으로 열린 특별 주접.
+struct SpecialQuotesCard: View {
+    let achievement: Achievement
+    @ObservedObject private var preferences = UserPreferencesManager.shared
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            (Text("특별 주접") + Text(verbatim: " · ") + Text(achievement.title))
+                .font(.footnote.weight(.heavy))
+                .foregroundStyle(JujobTheme.cardSub)
+                .accessibilityAddTraits(.isHeader)
+            ForEach(achievement.specialQuotes, id: \.self) { quote in
+                Text(preferences.customizeQuote(quote))
+                    .font(.system(.title3, design: .rounded, weight: .bold))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(18)
+        .jujobCard()
     }
 }
 

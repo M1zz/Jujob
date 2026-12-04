@@ -44,14 +44,12 @@ struct ProPaywallView: View {
                     if pro.hasPro {
                         Label("오늘의 주접 Pro를 쓰고 있어요. 고마워요.", systemImage: "checkmark.seal.fill")
                             .font(.body.weight(.semibold))
-                            .foregroundStyle(.orange)
                     } else {
                         plans
                     }
                     if let message = pro.failureMessage, !pro.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
-                            .font(.body)
-                            .foregroundStyle(.orange)
+                            .font(.body.weight(.semibold))
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     legal
@@ -60,7 +58,7 @@ struct ProPaywallView: View {
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
             }
-            .background(Color(.systemGroupedBackground))
+            .jujobScreen()
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -78,7 +76,7 @@ struct ProPaywallView: View {
             }
             .task { await loadPlans() }
         }
-        .tint(.orange)
+        .tint(JujobTheme.ink)
     }
 
     // MARK: 머리
@@ -88,7 +86,6 @@ struct ProPaywallView: View {
             if let lead = momentLead {
                 Text(lead)
                     .font(.title3.weight(.semibold))
-                    .foregroundStyle(.orange)
                     .fixedSize(horizontal: false, vertical: true)
             }
             ProPreviewCard(moment: moment)
@@ -125,11 +122,11 @@ struct ProPaywallView: View {
                 Text(verbatim: "Pro").gridColumnAlignment(.center)
             }
             .font(.body.weight(.semibold))
-            .foregroundStyle(.secondary)
+            .foregroundStyle(JujobTheme.cardSub)
             .accessibilityHidden(true)
             Divider()
             freeRow("주접 위젯")
-            freeRow("주접 363개 · 기분 선택")
+            freeRow("주접 641개 · 기분 선택")
             freeRow("이름 넣기")
             freeRow("즐겨찾기 · 히스토리")
             freeRow("연속 기록 · 업적")
@@ -140,7 +137,7 @@ struct ProPaywallView: View {
             proRow("행간", gate: .lineSpacing)
         }
         .padding(16)
-        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .jujobCard(cornerRadius: 16)
     }
 
     private func freeRow(_ title: LocalizedStringKey) -> some View {
@@ -162,9 +159,9 @@ struct ProPaywallView: View {
             Text(title).fixedSize(horizontal: false, vertical: true)
             Group {
                 if let free {
-                    free.foregroundStyle(.secondary)
+                    free.foregroundStyle(JujobTheme.cardSub)
                 } else {
-                    Image(systemName: "minus").foregroundStyle(.secondary)
+                    Image(systemName: "minus").foregroundStyle(JujobTheme.cardSub)
                 }
             }
             .frame(minWidth: 44)
@@ -172,7 +169,7 @@ struct ProPaywallView: View {
             .multilineTextAlignment(.center)
             Group {
                 if let pro {
-                    pro.foregroundStyle(.orange)
+                    pro.fontWeight(.bold)
                 } else {
                     check
                 }
@@ -181,8 +178,8 @@ struct ProPaywallView: View {
             .fixedSize(horizontal: false, vertical: true)
             .multilineTextAlignment(.center)
         }
-        .font(.body.weight(highlighted ? .semibold : .regular))
-        .foregroundStyle(highlighted ? Color.orange : .primary)
+        // 막혀서 들어온 줄은 굵게 (색으로만 구분하지 않는다)
+        .font(.body.weight(highlighted ? .heavy : .regular))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(title))
         .accessibilityValue(Text("Pro에서 열려요"))
@@ -191,7 +188,6 @@ struct ProPaywallView: View {
     private var check: some View {
         Image(systemName: "checkmark")
             .font(.body.weight(.bold))
-            .foregroundStyle(.orange)
             .frame(minWidth: 44)
     }
 
@@ -238,10 +234,9 @@ struct ProPaywallView: View {
             shortPlanID = selected ? nil : product.id
         } label: {
             HStack {
-                Text(title).foregroundStyle(.primary)
+                Text(title)
                 Spacer()
                 Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                    .foregroundStyle(selected ? Color.orange : .secondary)
                     .accessibilityHidden(true)
             }
             .frame(minHeight: 44)
@@ -275,15 +270,13 @@ struct ProPaywallView: View {
         } label: {
             Group {
                 if pro.isWorking {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(JujobTheme.onPrimary)
                 } else {
-                    Text(buyTitle).font(.headline)
+                    Text(buyTitle)
                 }
             }
-            .frame(maxWidth: .infinity, minHeight: 32)
         }
-        .buttonStyle(.borderedProminent)
-        .controlSize(.large)
+        .buttonStyle(JujobPrimaryButtonStyle())
         .disabled(pro.isWorking || chosen == nil)
     }
 
@@ -292,14 +285,13 @@ struct ProPaywallView: View {
         if loadingProducts {
             HStack(spacing: 10) {
                 ProgressView()
-                Text("요금제를 불러오는 중…").font(.body).foregroundStyle(.secondary)
+                Text("요금제를 불러오는 중…").font(.body)
             }
         } else {
             // 한 번 실패하면 죽은 단추로 남지 않게, 그 자리에서 다시 청한다.
             VStack(alignment: .leading, spacing: 10) {
                 Text("요금제를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 불러와 주세요.")
                     .font(.body)
-                    .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
                 Button {
                     Task { await loadPlans() }
@@ -328,8 +320,7 @@ struct ProPaywallView: View {
         VStack(alignment: .leading, spacing: 10) {
             if pro.products.contains(where: { $0.subscription != nil }) {
                 Text("구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 요금으로 자동 갱신되며, Apple 계정으로 결제돼요. 처음 연 구독을 시작하면 첫 해는 할인된 값으로 결제되고, 그 뒤에는 정가로 갱신돼요. 해지와 관리는 App Store 계정 설정에서 할 수 있어요. 평생은 구독이 아니라 한 번 결제예요.")
-                    .font(.body)
-                    .foregroundStyle(.secondary)
+                    .font(.footnote)
                     .fixedSize(horizontal: false, vertical: true)
             }
             HStack(spacing: 20) {
@@ -338,7 +329,8 @@ struct ProPaywallView: View {
                 }
                 Button("개인정보 처리방침") { openURL(JujobSpec.legal.privacyURL) }
             }
-            .font(.body)
+            .font(.body.weight(.semibold))
+            .underline()
         }
     }
 }
@@ -377,11 +369,9 @@ private struct ProPreviewCard: View {
             }
             .frame(width: 150, height: 150)
             .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-            .shadow(color: .black.opacity(0.15), radius: 8, y: 2)
             .accessibilityHidden(true)
             Text("글꼴 · 배경 · 색 · 행간을 바꿔 홈 화면의 다른 위젯과 어울리게 꾸며요.")
                 .font(.body)
-                .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }
     }
@@ -404,7 +394,7 @@ struct ProGraduationSheet: View {
 // MARK: - 위젯 꾸미기 아래의 Pro 칸
 
 /// 오늘의 주접 Pro. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 복원은 늘.
-/// 본 화면의 다른 칸처럼 어두운 판에 줄을 세운다.
+/// 위젯 꾸미기의 다른 칸처럼 카드에 줄을 세운다.
 struct ProSettingsSection: View {
     @ObservedObject private var pro = JujobPro.shared
     /// '평생으로 바꾸기' — 본 화면이 구독 졸업 시트를 띄운다.
@@ -416,7 +406,7 @@ struct ProSettingsSection: View {
         VStack(spacing: 20) {
             if !pro.hasPro {
                 Button { pro.present(.settings) } label: {
-                    row(icon: "sparkles", color: .orange) {
+                    row(icon: "sparkles") {
                         Text("글꼴 13종 · 배경 이미지 · 배경 색 · 글자 색 · 행간")
                             .font(.body)
                             .fixedSize(horizontal: false, vertical: true)
@@ -426,37 +416,37 @@ struct ProSettingsSection: View {
                 status("오늘의 주접 Pro 평생 사용 중")
             } else if pro.subscription != nil {
                 status("오늘의 주접 Pro 구독 중")
-                Divider().background(Color.white)
+                Divider()
                 Button { showManage = true } label: {
-                    row(icon: "creditcard", color: .blue) { Text("구독 관리") }
+                    row(icon: "creditcard") { Text("구독 관리") }
                 }
-                Divider().background(Color.white)
+                Divider()
                 Button(action: showGraduation) {
-                    row(icon: "graduationcap", color: .orange) { Text(LeeoLadderText.switchToLifetimeEntry) }
+                    row(icon: "graduationcap") { Text(LeeoLadderText.switchToLifetimeEntry) }
                 }
             } else {
                 // 유료 다운로드로 산 사람 · 가족 공유로 받은 사람.
                 status("오늘의 주접 Pro 사용 중")
             }
-            Divider().background(Color.white)
+            Divider()
             Button {
                 Task {
                     await pro.restore()
                     restoreMessage = pro.hasPro ? nil : pro.failureMessage
                 }
             } label: {
-                row(icon: "arrow.clockwise", color: .green) { Text("구매 복원") }
+                row(icon: "arrow.clockwise") { Text("구매 복원") }
             }
             .disabled(pro.isWorking)
             if let restoreMessage {
                 Text(restoreMessage)
                     .font(.body)
-                    .foregroundColor(.gray)
+                    .foregroundStyle(JujobTheme.cardSub)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .fixedSize(horizontal: false, vertical: true)
             }
         }
-        .foregroundColor(.white)
+        .buttonStyle(.plain)
         .manageSubscriptionsSheet(isPresented: $showManage)
     }
 
@@ -464,7 +454,6 @@ struct ProSettingsSection: View {
         HStack {
             Image(systemName: "checkmark.seal.fill")
                 .font(.system(size: 18))
-                .foregroundColor(.orange)
                 .frame(width: 28)
                 .accessibilityHidden(true)
             Text(title).font(.body.weight(.semibold))
@@ -472,22 +461,21 @@ struct ProSettingsSection: View {
         }
     }
 
-    private func row<Label: View>(icon: String, color: Color, @ViewBuilder label: () -> Label) -> some View {
+    private func row<Label: View>(icon: String, @ViewBuilder label: () -> Label) -> some View {
         HStack {
             Image(systemName: icon)
                 .font(.system(size: 18))
-                .foregroundColor(color)
                 .frame(width: 28)
                 .accessibilityHidden(true)
             label()
-                .foregroundColor(.white)
                 .multilineTextAlignment(.leading)
             Spacer()
             Image(systemName: "chevron.right")
                 .font(.system(size: 13, weight: .semibold))
-                .foregroundColor(.gray)
+                .foregroundStyle(JujobTheme.cardSub)
                 .accessibilityHidden(true)
         }
+        .frame(minHeight: 28)
         .contentShape(Rectangle())
     }
 }
@@ -503,7 +491,6 @@ struct ProBadge: View {
             Image(systemName: "lock.fill")
         }
         .font(.body.weight(.semibold))
-        .foregroundColor(.orange)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("Pro에서 열려요"))
     }

@@ -43,9 +43,12 @@ struct FontsListView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityAddTraits(selected ? .isSelected : [])
+                    .listRowBackground(JujobTheme.card)
                 }
             }
             .environment(\.defaultMinListRowHeight, 50)
+            .scrollContentBackground(.hidden)
+            .jujobScreen()
             .navigationTitle("Select a font")
         }
     }
