@@ -117,6 +117,10 @@ struct LegacyMainContentView: View {
             .font(.largeTitle).bold()
             .accessibilityAddTraits(.isHeader)
             .multilineTextAlignment(.center)
+            // 오른쪽 위 단추 둘(설정 · 안내)과 겹치지 않게 양옆을 비우고, 긴 언어는 한 줄로 줄인다
+            .lineLimit(1)
+            .minimumScaleFactor(0.5)
+            .padding(.horizontal, 64)
     }
     
     /// Editing tools container view
