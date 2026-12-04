@@ -2,7 +2,7 @@
 //  SettingsView.swift
 //  Jujob
 //
-//  설정: 이름 설정, 위젯 올리는 방법, 개발자에게 문의(응원하기 · 백업 및 복원 포함).
+//  설정: 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, 개발자에게 문의(응원하기 · 백업 및 복원 포함).
 //
 
 import SwiftUI
@@ -26,6 +26,16 @@ struct SettingsView: View {
                             TutorialContentView()
                         } label: {
                             SettingsRow(icon: "info.circle", title: Text("Tutorial"))
+                        }
+                        Divider()
+                        // 앞으로 만들 기능 — 새 디자인을 먼저 켜 보는 스위치가 여기 있다 (LeeoKit)
+                        NavigationLink {
+                            // 이 화면의 글자색 · 단추 모양을 물려주지 않는다 (LeeoKit 화면은 제 바탕에 제 색으로)
+                            LeeoRoadmapView<JujobSpec>()
+                                .foregroundStyle(.primary)
+                                .buttonStyle(.automatic)
+                        } label: {
+                            SettingsRow(icon: "map", title: Text(LeeoRoadmapText.entry))
                         }
                     }
                     .padding()

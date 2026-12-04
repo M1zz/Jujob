@@ -54,6 +54,8 @@
 		5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000001 /* JujobTheme.swift */; };
 		5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000003 /* WidgetSetupView.swift */; };
 		5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000005 /* SettingsView.swift */; };
+		5C2B0B0A3000000000000008 /* LegacyMainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */; };
+		5C2B0B0A300000000000000A /* LegacyMoodSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -125,6 +127,8 @@
 		5C2B0B0A3000000000000001 /* JujobTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JujobTheme.swift; sourceTree = "<group>"; };
 		5C2B0B0A3000000000000003 /* WidgetSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSetupView.swift; sourceTree = "<group>"; };
 		5C2B0B0A3000000000000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyMainContentView.swift; sourceTree = "<group>"; };
+		5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyMoodSelectionView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -266,6 +270,8 @@
 				5C2B0B0A3000000000000005 /* SettingsView.swift */,
 				5C2B0B0A3000000000000003 /* WidgetSetupView.swift */,
 				5C2B0B0A3000000000000001 /* JujobTheme.swift */,
+				5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */,
+				5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */,
 			);
 			path = AppContentViews;
 			sourceTree = "<group>";
@@ -433,6 +439,8 @@
 				5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */,
 				5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */,
 				5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */,
+				5C2B0B0A3000000000000008 /* LegacyMainContentView.swift in Sources */,
+				5C2B0B0A300000000000000A /* LegacyMoodSelectionView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -745,7 +753,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.63.1;
+				minimumVersion = 3.65.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

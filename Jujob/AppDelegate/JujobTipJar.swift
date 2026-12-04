@@ -34,6 +34,11 @@ enum JujobSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(proOnly: Set(ProGate.allCases.map(\.rawValue))),
             cacheSuiteName: "group.com.leeo.JuJob"))
 
+    /// 앞으로 만들 기능 (설정 ▸ 앞으로 만들 기능).
+    /// 새 디자인(노란 말풍선 홈) — 한 번에 바꾸지 않고 먼저 켜 볼 수 있게 둔다.
+    /// 모두에게 낼 때 `.shipped` 로 옮기고 옛 홈(`Legacy…` 파일)을 지운다.
+    static var roadmap: [LeeoRoadmapItem] { [.newDesign()] }
+
     /// 백업 금고가 함께 떠 두는 공유 저장소 (위젯과 나누는 설정 · 기록).
     static let appGroups = ["group.com.leeo.JuJob"]
     /// 고마운 사람이 조금 더 내고 싶을 때 내는 곳. 소모성 상품 셋, 작은 것부터.
