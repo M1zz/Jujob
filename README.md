@@ -21,7 +21,7 @@ iPhone
 ## 소개
 
 칭찬을 과하게, 아주 과하게 퍼부어 주는 위젯 앱이에요. 하루에도 몇 번씩 홈 화면에서 주접 한마디가 나를 반겨 줘요.  
-나를 깎아먹는 자존감을 막아 줄 응원의 메시지를 받아보세요. 281개의 주접이 아침, 출근길, 면접 전, 힘들 때까지 기분과 상황에 맞춰 기다리고 있어요.
+나를 깎아먹는 자존감을 막아 줄 응원의 메시지를 받아보세요. 363개의 주접이 아침, 출근길, 면접 전, 힘들 때까지 기분과 상황에 맞춰 기다리고 있어요.
 
 #### 주요 기능
 
@@ -34,7 +34,7 @@ iPhone
 - 개인정보는 수집하지 않아요. 이름과 즐겨찾기 같은 정보는 내 기기 안에만 저장돼요.
 - 버그 제보와 기능 제안은 설정 화면에서 이메일이나 인스타그램으로 보내 주세요.
 
-무료로 받아 주접 281개와 위젯, 이름 넣기, 즐겨찾기, 연속 기록을 모두 써요. 글꼴 13종 전부, 배경 이미지, 배경 색과 글자 색 고르기, 행간 조절은 오늘의 주접 Pro(주 · 월 · 연 구독 또는 평생)예요. 무료로 바뀌기 전에 앱을 사신 분은 그대로 Pro예요.
+무료로 받아 주접 363개와 위젯, 이름 넣기, 즐겨찾기, 연속 기록을 모두 써요. 글꼴 13종 전부, 배경 이미지, 배경 색과 글자 색 고르기, 행간 조절은 오늘의 주접 Pro(주 · 월 · 연 구독 또는 평생)예요. 무료로 바뀌기 전에 앱을 사신 분은 그대로 Pro예요.
 
 #### 구독 안내
 
@@ -48,7 +48,7 @@ iPhone
 <summary><b>Daily Hype: Affirmation Widget</b> — Over-the-top praise every day</summary>
 
 Daily Hype is a widget app that piles on the compliments, and then piles on a few more. Every time you glance at your Home Screen, a fresh over-the-top cheer is waiting for you.  
-When your confidence needs a boost, pick a line from 281 hype lines made for mornings, commutes, interviews, tests, rough days, and more.
+When your confidence needs a boost, pick a line from 363 hype lines made for mornings, commutes, interviews, tests, rough days, and more.
 
 #### What you get
 
@@ -61,7 +61,7 @@ When your confidence needs a boost, pick a line from 281 hype lines made for mor
 - Your privacy matters. The app collects no personal information, and things like your name and favorites stay on your device only.
 - Bug reports and feature ideas are welcome from the settings screen, by email or Instagram.
 
-Download for free and get all 281 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Hype Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
+Download for free and get all 363 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Hype Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
 
 #### Subscriptions
 

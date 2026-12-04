@@ -129,7 +129,7 @@ struct ProPaywallView: View {
             .accessibilityHidden(true)
             Divider()
             freeRow("주접 위젯")
-            freeRow("주접 281개 · 기분 선택")
+            freeRow("주접 363개 · 기분 선택")
             freeRow("이름 넣기")
             freeRow("즐겨찾기 · 히스토리")
             freeRow("연속 기록 · 업적")

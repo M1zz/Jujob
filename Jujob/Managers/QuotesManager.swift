@@ -30,6 +30,7 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
     case motivation = "동기부여"
     case confidence = "자신감"
     case healing = "힐링"
+    case fandom = "덕질"
     case random = "랜덤"
 
     var id: Int { hashValue }
@@ -51,6 +52,7 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
         case .motivation: return String(localized: "동기부여")
         case .confidence: return String(localized: "자신감")
         case .healing: return String(localized: "힐링")
+        case .fandom: return String(localized: "덕질")
         case .random: return String(localized: "랜덤")
         }
     }
@@ -71,6 +73,7 @@ enum QuoteCategory: String, CaseIterable, Identifiable {
         case .motivation: return "🔥"
         case .confidence: return "✨"
         case .healing: return "🌿"
+        case .fandom: return "🎤"
         case .random: return "🎲"
         }
     }
@@ -400,5 +403,119 @@ class QuotesManager {
         Quote(text: String(localized: "quote.279", defaultValue: "당신은 내 눈의\n올타임 레전드예요.", table: "Quotes"), category: .random),
         Quote(text: String(localized: "quote.280", defaultValue: "당신만 보면\n세상이 슬로우 비디오 같아요.", table: "Quotes"), category: .random),
         Quote(text: String(localized: "quote.281", defaultValue: "당신은 내 인생의\n프리미엄 패스예요.", table: "Quotes"), category: .random),
+
+        // ── 2026-12 보강: 팬덤 주접과 상황별 팬덤 감성 ──
+
+        // 덕질 (팬덤 주접)
+        Quote(text: String(localized: "quote.282", defaultValue: "엔딩요정 당신,\n카메라가 퇴근을 못 해요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.283", defaultValue: "알고리즘이 일 제대로 했네요.\n당신이 피드에 떴으니까요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.284", defaultValue: "당신 직캠 무한재생 중.\n조회수 절반은 제 거예요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.285", defaultValue: "숨만 쉬어도 떡밥이에요.\n당신은 존재가 콘텐츠예요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.286", defaultValue: "입덕 부정기 3초 만에 끝.\n당신 앞에선 소용없어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.287", defaultValue: "탈덕이요? 그게 뭐예요?\n당신은 출구 없는 매력.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.288", defaultValue: "소속사 일해라 했는데\n당신 얼굴이 다 일했네요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.289", defaultValue: "포카 랜덤인데 다 당첨.\n당신은 모든 버전이 최애.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.290", defaultValue: "생카 열어야겠어요.\n오늘 당신 생일 아니어도요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.291", defaultValue: "응원봉 들고 기다렸어요.\n당신이 제 빛이니까요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.292", defaultValue: "당신 서사 맛집이네요.\n오늘도 한 숟갈 떠 갑니다.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.293", defaultValue: "세계관 최강자 등장.\n당신이 이 우주의 센터.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.294", defaultValue: "인간 비타민 당신,\n하루 권장량 초과했어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.295", defaultValue: "얼굴 천재 당신 때문에\n수능에 얼굴 과목 생겼대요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.296", defaultValue: "이 각도 무슨 일이에요?\n당신은 사각지대가 없어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.297", defaultValue: "사진이 당신을 못 담아요.\n실물이 화질을 이겨요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.298", defaultValue: "킬링파트가 따로 없네요.\n당신은 전 구간이 킬링파트.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.299", defaultValue: "갓기 당신,\n오늘도 귀여움 납품 중.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.300", defaultValue: "햄찌처럼 오물오물,\n당신 먹방도 직캠감이에요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.301", defaultValue: "스밍 돌리듯이\n당신 사진 하루 종일 돌려요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.302", defaultValue: "총공 갑니다.\n당신 귀여움 트렌드 1위 가자.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.303", defaultValue: "선공개만 봐도 1위예요.\n본편 당신은 감당 불가.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.304", defaultValue: "당신 팬서비스 과다예요.\n심장 보험 들어야겠어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.305", defaultValue: "역조공 받은 기분이에요.\n당신이 웃어 줬으니까.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.306", defaultValue: "당신 대기실 셀카 떴다.\n오늘 할 일 끝났어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.307", defaultValue: "데뷔 언제 했냐고요?\n당신은 태어난 게 데뷔예요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.308", defaultValue: "직캠 보다 심장 멈췄어요.\n사인은 당신 윙크예요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.309", defaultValue: "고트 인정합니다.\n당신은 그냥 원탑이에요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.310", defaultValue: "당신 보다가 눈부셔서\n화면 밝기 낮췄어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.311", defaultValue: "맑은 눈의 당신,\n보는 사람 마음까지 정화돼요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.312", defaultValue: "떡밥 가뭄 끝났다!\n당신이 오늘 나타났으니까.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.313", defaultValue: "엄마, 나 오늘 입덕했어.\n당신이라는 장르에.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.314", defaultValue: "n회차 관람 확정이에요.\n당신은 볼 때마다 새로워요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.315", defaultValue: "당신 보는 자리라면\n티켓팅이 아니라 피켓팅.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.316", defaultValue: "당신 얼굴은 차트로 치면\n장기 집권 1위예요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.317", defaultValue: "오늘도 박제합니다.\n당신의 모든 프레임을.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.318", defaultValue: "자컨 하나 올려 주세요.\n당신 일상이 제 도파민.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.319", defaultValue: "팬들끼리 싸울 일 없어요.\n당신 좋은 건 만장일치.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.320", defaultValue: "공방 출석 완료.\n당신 보러 새벽부터 왔어요.", table: "Quotes"), category: .fandom),
+        Quote(text: String(localized: "quote.321", defaultValue: "이 영상 성지 될 거예요.\n당신 떡상 전 미리 왔어요.", table: "Quotes"), category: .fandom),
+
+        // 아침용
+        Quote(text: String(localized: "quote.322", defaultValue: "기상 직캠 떴어요.\n부은 얼굴도 당신이라 레전드.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.323", defaultValue: "당신의 굿모닝 한마디,\n오늘 아침 최고의 떡밥.", table: "Quotes"), category: .morning),
+        Quote(text: String(localized: "quote.324", defaultValue: "모닝 셀카 올려 주세요.\n당신 팬들 기다리고 있어요.", table: "Quotes"), category: .morning),
+
+        // 저녁용
+        Quote(text: String(localized: "quote.325", defaultValue: "밤 라이브 켜 주세요.\n당신 목소리로 하루 닫을래요.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.326", defaultValue: "오늘의 당신 하이라이트,\n머릿속에서 무한 재생 중.", table: "Quotes"), category: .evening),
+        Quote(text: String(localized: "quote.327", defaultValue: "자기 전에 당신 생각,\n이게 제 수면 루틴이에요.", table: "Quotes"), category: .evening),
+
+        // 기분 다운됐을 때
+        Quote(text: String(localized: "quote.328", defaultValue: "오늘 처져도 괜찮아요.\n당신 팬은 어디 안 가요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.329", defaultValue: "울적한 날의 당신도\n제 최애인 건 그대로예요.", table: "Quotes"), category: .feelingDown),
+        Quote(text: String(localized: "quote.330", defaultValue: "기분이 바닥이어도\n당신 응원봉은 안 꺼져요.", table: "Quotes"), category: .feelingDown),
+
+        // 힘들 때
+        Quote(text: String(localized: "quote.331", defaultValue: "힘든 날도 당신 서사예요.\n이겨 낸 장면은 명장면 돼요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.332", defaultValue: "오늘을 버틴 당신,\n무대 완주한 거예요.", table: "Quotes"), category: .tough),
+        Quote(text: String(localized: "quote.333", defaultValue: "지금은 비하인드 구간이에요.\n당신 본무대는 아직이에요.", table: "Quotes"), category: .tough),
+
+        // 일 시작 전
+        Quote(text: String(localized: "quote.334", defaultValue: "업무 직캠 시작합니다.\n오늘 센터는 당신이에요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.335", defaultValue: "회의실이 곧 무대예요.\n당신 파트에서 다 집중해요.", table: "Quotes"), category: .beforeWork),
+        Quote(text: String(localized: "quote.336", defaultValue: "모니터 앞 당신 옆모습,\n이 각도 포카로 내 주세요.", table: "Quotes"), category: .beforeWork),
+
+        // 운동 전
+        Quote(text: String(localized: "quote.337", defaultValue: "운동 직캠 각이에요.\n당신 땀방울도 하이라이트.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.338", defaultValue: "스쿼트 한 번에 함성 한 번.\n당신 응원석 만석이에요.", table: "Quotes"), category: .beforeExercise),
+        Quote(text: String(localized: "quote.339", defaultValue: "체력 키우는 당신,\n월드투어 준비 완벽해요.", table: "Quotes"), category: .beforeExercise),
+
+        // 출근길
+        Quote(text: String(localized: "quote.340", defaultValue: "출근길 직캠 떴다!\n오늘 당신 사복 미쳤다.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.341", defaultValue: "만원 지하철도\n당신 타면 팬미팅 현장.", table: "Quotes"), category: .commute),
+        Quote(text: String(localized: "quote.342", defaultValue: "출근길 포토존 오픈.\n당신 지나가면 셔터 폭발.", table: "Quotes"), category: .commute),
+
+        // 퇴근길
+        Quote(text: String(localized: "quote.343", defaultValue: "오늘 활동 끝! 수고했어요.\n당신 퇴근길도 직캠감.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.344", defaultValue: "퇴근하는 당신에게\n응원봉 파도 보내요.", table: "Quotes"), category: .afterWork),
+        Quote(text: String(localized: "quote.345", defaultValue: "무대 완주한 당신,\n이제 무대 뒤에서 푹 쉬어요.", table: "Quotes"), category: .afterWork),
+
+        // 시험 전
+        Quote(text: String(localized: "quote.346", defaultValue: "시험장 들어가는 당신,\n팬들이 슬로건 들고 있어요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.347", defaultValue: "차트 올킬하듯이\n당신은 시험도 올킬할 거예요.", table: "Quotes"), category: .beforeExam),
+        Quote(text: String(localized: "quote.348", defaultValue: "답안지 이름 칸은\n당신 사인처럼 당당하게.", table: "Quotes"), category: .beforeExam),
+
+        // 면접 전
+        Quote(text: String(localized: "quote.349", defaultValue: "오디션 프리패스 상이에요.\n당신은 면접도 합격 각.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.350", defaultValue: "면접관 입덕 주의보.\n당신 보면 팬 될 거예요.", table: "Quotes"), category: .beforeInterview),
+        Quote(text: String(localized: "quote.351", defaultValue: "자기소개는 데뷔 쇼케이스처럼.\n당신이 주인공이에요.", table: "Quotes"), category: .beforeInterview),
+
+        // 데이트 전
+        Quote(text: String(localized: "quote.352", defaultValue: "오늘 데이트 상대는\n당신 팬싸 당첨자예요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.353", defaultValue: "데이트 룩 티저 공개.\n당신 본편이 더 기대돼요.", table: "Quotes"), category: .beforeDate),
+        Quote(text: String(localized: "quote.354", defaultValue: "상대방 오늘 입덕 확정.\n당신 웃음 한 번이면 끝.", table: "Quotes"), category: .beforeDate),
+
+        // 동기부여
+        Quote(text: String(localized: "quote.355", defaultValue: "지금은 연습생 시절이에요.\n당신 데뷔 날 꼭 와요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.356", defaultValue: "당신의 성장 서사,\n팬들이 다 지켜보고 있어요.", table: "Quotes"), category: .motivation),
+        Quote(text: String(localized: "quote.357", defaultValue: "역주행은 반드시 와요.\n당신 노력은 사라지지 않아요.", table: "Quotes"), category: .motivation),
+
+        // 자신감
+        Quote(text: String(localized: "quote.358", defaultValue: "당신은 원래 센터 체질.\n어깨 펴고 나가요.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.359", defaultValue: "보정 필요 없어요.\n당신은 원본이 레전드.", table: "Quotes"), category: .confidence),
+        Quote(text: String(localized: "quote.360", defaultValue: "이번 주 MVP 발표.\n이번에도 당신 독주예요.", table: "Quotes"), category: .confidence),
+
+        // 힐링
+        Quote(text: String(localized: "quote.361", defaultValue: "오늘은 휴방해도 돼요.\n당신 팬은 기다릴 줄 알아요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.362", defaultValue: "누워만 있어도 귀여워요.\n당신 쉬는 모습도 자컨이에요.", table: "Quotes"), category: .healing),
+        Quote(text: String(localized: "quote.363", defaultValue: "공백기도 괜찮아요.\n당신이 편하면 팬도 편해요.", table: "Quotes"), category: .healing),
     ]
 }

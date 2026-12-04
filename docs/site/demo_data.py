@@ -4,7 +4,7 @@ import json, re, sys, glob, os
 repo = sys.argv[1]
 src = open(f"{repo}/Jujob/Managers/QuotesManager.swift").read()
 pairs = re.findall(r'String\(localized: "(quote\.\d+)", defaultValue: "((?:[^"\\]|\\.)*)", table: "Quotes"\), category: \.(\w+)', src)
-assert len(pairs) == 281, len(pairs)
+assert len(pairs) == 363, len(pairs)
 Q = json.load(open(f"{repo}/Jujob/Quotes.xcstrings"))["strings"]
 L = json.load(open(f"{repo}/Jujob/Localizable.xcstrings"))["strings"]
 moods = [("morning", "아침", "🌅"), ("commute", "출근길", "🚶"), ("tough", "힘들때", "💪"),

@@ -1,5 +1,175 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+팬심 가득한 새 기분 덕질이 생겼어요
+최애에게 하듯 칭찬하는 주접 82개를 더했어요
+모든 언어에서 그 나라 말맛으로 칭찬해요
+아이콘 표정이 한층 귀여워졌어요
+
+### 앱스토어 (English)
+
+New Stan Mode mood for fan-level hype
+82 new lines that gush like a true fan
+Each language hypes in its own slang
+A cuter wink on the app icon
+
+### 앱스토어 (en-GB)
+
+New Superfan mood for proper fan praise
+82 new lines gushing like a superfan
+Each language praises in its own slang
+A cheekier wink on the app icon
+
+### 앱스토어 (简体中文)
+
+新增心情 追星
+新增82句饭圈风彩虹屁
+每种语言都用当地的夸法
+图标的表情更可爱了
+
+### 앱스토어 (繁體中文)
+
+新增心情 追星
+新增82句粉絲風彩虹屁
+每種語言都用在地的誇法
+圖示的表情更可愛了
+
+### 앱스토어 (日本語)
+
+新しい気分 推し活 が登場
+推しをほめるような82の新フレーズ
+どの言語も現地らしい言い回しに
+アイコンの表情がもっとかわいく
+
+### 앱스토어 (Русский)
+
+Новое настроение Фанатство
+82 новые оды в духе настоящего фаната
+На каждом языке хвалим по местному
+Подмигивание на иконке стало милее
+
+### 앱스토어 (Español)
+
+Nuevo estado de ánimo Modo fan
+82 piropos nuevos dignos de un fan
+Cada idioma halaga con su propia jerga
+Un guiño más tierno en el icono
+
+### 앱스토어 (Deutsch)
+
+Neue Stimmung Fan-Modus
+82 neue Sprüche wie von echten Fans
+Jede Sprache feiert dich auf ihre Art
+Ein süßeres Zwinkern im App-Symbol
+
+### 앱스토어 (Français)
+
+Nouvelle humeur Mode fan
+82 nouveaux compliments de vrai fan
+Chaque langue complimente à sa façon
+Un clin d'œil plus mignon sur l'icône
+
+### 앱스토어 (Italiano)
+
+Nuovo umore Modalità fan
+82 nuove frasi da vero fan
+Ogni lingua ti esalta con il suo slang
+Un occhiolino più tenero sull'icona
+
+### 앱스토어 (pt-BR)
+
+Novo humor Modo fã
+82 elogios novos dignos de fã de verdade
+Cada idioma elogia com a gíria local
+Uma piscadinha mais fofa no ícone
+
+### 앱스토어 (ไทย)
+
+มีอารมณ์ใหม่ โหมดติ่ง
+เพิ่มคำชมสไตล์ติ่งอีก 82 ประโยค
+ทุกภาษาชมด้วยสำนวนของตัวเอง
+ไอคอนขยิบตาน่ารักขึ้น
+
+### 앱스토어 (Tiếng Việt)
+
+Thêm tâm trạng mới Đu idol
+Thêm 82 câu khen chuẩn fan cứng
+Mỗi ngôn ngữ khen theo kiểu bản địa
+Biểu tượng nháy mắt dễ thương hơn
+
+### 앱스토어 (Čeština)
+
+Nová nálada Fandění
+82 nových hlášek jako od fanouška
+Každý jazyk chválí po svém
+Roztomilejší mrknutí na ikoně
+
+### 앱스토어 (Dansk)
+
+Nyt humør Superfan
+82 nye roser som fra en ægte fan
+Hvert sprog roser på sin egen måde
+Et sødere blink på app-ikonet
+
+### 앱스토어 (Ελληνικά)
+
+Νέα διάθεση Λατρεία
+82 νέα παινέματα σαν από αληθινό fan
+Κάθε γλώσσα παινεύει με τον τρόπο της
+Πιο γλυκό κλείσιμο ματιού στο εικονίδιο
+
+### 앱스토어 (Suomi)
+
+Uusi fiilis Fanitus
+82 uutta kehua kuin oikealta fanilta
+Jokainen kieli kehuu omalla tavallaan
+Söpömpi silmänisku kuvakkeessa
+
+### 앱스토어 (Indonesia)
+
+Mood baru Ngefans
+82 pujian baru ala fans sejati
+Setiap bahasa memuji dengan gaya lokal
+Kedipan di ikon makin gemas
+
+### 앱스토어 (Norsk bokmål)
+
+Nytt humør Superfan
+82 nye skryt som fra en ekte fan
+Hvert språk skryter på sin egen måte
+Et søtere blunk på appikonet
+
+### 앱스토어 (Nederlands)
+
+Nieuwe stemming Fangirlen
+82 nieuwe hypes zoals een echte fan
+Elke taal hypet in eigen slang
+Een schattiger knipoog op het icoon
+
+### 앱스토어 (Polski)
+
+Nowy nastrój Stanowanie
+82 nowe peany jak od prawdziwego fana
+Każdy język chwali po swojemu
+Słodsze mrugnięcie na ikonie
+
+### 앱스토어 (Svenska)
+
+Nytt humör Superfan
+82 nya peppar som från ett riktigt fan
+Varje språk peppar på sitt eget sätt
+En gulligare blinkning på appikonen
+
+### 앱스토어 (Türkçe)
+
+Yeni ruh hali Stan Modu
+Gerçek bir hayran gibi 82 yeni pohpoh
+Her dil kendi argosuyla övüyor
+Simgede daha tatlı bir göz kırpma
+
 ## 1.0.6
 
 ### 앱스토어 (한국어)

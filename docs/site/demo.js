@@ -1,6 +1,6 @@
 // 오늘의 주접 웹 데모: 기분을 고르면 위젯에 그 기분의 주접이 뜨고, 다음 주접은 전체에서 무작위로 나온다.
 // 규칙은 앱과 같다: 기분 선택은 그 기분의 첫 주접 (WidgetManager.updateCurrentQuote),
-// 다음 주접은 281개 전체에서 무작위 (WidgetManager.loadNextQuote). 문구는 앱의 Quotes.xcstrings 그대로.
+// 다음 주접은 363개 전체에서 무작위 (WidgetManager.loadNextQuote). 문구는 앱의 Quotes.xcstrings 그대로.
 (() => {
   const root = document.getElementById("demo");
   if (!root) return;
