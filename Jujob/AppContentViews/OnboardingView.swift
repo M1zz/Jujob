@@ -175,6 +175,13 @@ extension OnboardingView {
     /// 백업 금고가 되살린 뒤, 위젯 설정을 읽기(`WidgetManager`) 전에 부른다.
     static func markSeenForExistingUsers() {
         let defaults = UserDefaults.standard
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") {
+            defaults.set(false, forKey: seenKey)
+            return
+        }
+        #endif
         guard defaults.object(forKey: seenKey) == nil,
               let shared = UserDefaults(suiteName: AppConfig.appGroupId) else { return }
         let usedKeys = ["quoteHistory", "userName", "favoriteQuotes", WidgetManager.styleOpenKey]
