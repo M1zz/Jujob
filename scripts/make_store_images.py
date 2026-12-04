@@ -225,8 +225,8 @@ COPY = {
         search=("İltifat widget'ı", "Gün boyu<br>pohpohlan", "Ana ekranında abartılı moral")),
 }
 
-# 앱 아이콘(빨강 · 노랑)과 앱 안의 어두운 판을 따른다. 헤더 · 검색 결과도 같은 색을 쓴다.
-CREAM, INK, SUB, RED, DARK = "#FFF3D1", "#1d1d1f", "#8c7646", "#F2385A", "#232323"
+# 앱 아이콘(빨강 · 노랑)과 앱의 색(Assets: Plum 자두 · BubbleYellow 노랑 · SunsetBottom 분홍)을 따른다. 헤더 · 검색 결과도 같은 색을 쓴다.
+CREAM, INK, SUB, RED, DARK = "#FFF3D1", "#3A1830", "#8c7646", "#F2385A", "#3A1830"
 
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -298,8 +298,8 @@ def shot_body(lang, i):
     headline, sub = COPY[lang]["shots"][i]
     img = (RAW / lang / f"{SCREENS[i]}.png").as_uri()
     layout = LAYOUTS[i]
-    blobs = ('<div class="blob" style="left:-300px;top:-200px;width:1100px;height:900px;background:rgba(255,200,40,.55)"></div>'
-             '<div class="blob" style="left:700px;top:1700px;width:1000px;height:1000px;background:rgba(242,56,90,.22)"></div>')
+    blobs = ('<div class="blob" style="left:-300px;top:-200px;width:1100px;height:900px;background:rgba(255,217,59,.55)"></div>'
+             '<div class="blob" style="left:700px;top:1700px;width:1000px;height:1000px;background:rgba(255,94,126,.22)"></div>')
     if layout == "hero":
         return blobs + text_box(70, 170, 1102, 640, headline, sub, 120, 64, 50) + phone(img, 161, 900, 920)
     if layout == "left":
@@ -312,8 +312,8 @@ def shot_body(lang, i):
     if layout == "rotate":
         return blobs + text_box(70, 170, 1102, 640, headline, sub, 116, 64, 48) + phone(img, 120, 960, 960, -6)
     # dark: 마지막 장
-    return ('<div class="blob" style="left:200px;top:1100px;width:900px;height:900px;background:rgba(242,56,90,.30)"></div>'
-            '<div class="blob" style="left:-200px;top:-200px;width:900px;height:700px;background:rgba(255,200,40,.18)"></div>'
+    return ('<div class="blob" style="left:200px;top:1100px;width:900px;height:900px;background:rgba(255,94,126,.30)"></div>'
+            '<div class="blob" style="left:-200px;top:-200px;width:900px;height:700px;background:rgba(255,217,59,.18)"></div>'
             + text_box(70, 170, 1102, 640, headline, sub, 116, 64, 48) + phone(img, 186, 900, 870))
 
 
@@ -330,7 +330,7 @@ def header_body(lang):
     left_img = (RAW / lang / "02-mood.png").as_uri()
     right_img = (RAW / lang / "01-main.png").as_uri()
     icon = ICON.as_uri()
-    return (f'<div class="blob" style="left:{l}px;top:{t - 300}px;width:{r - l}px;height:{b - t + 600}px;background:rgba(255,200,40,.45)"></div>'
+    return (f'<div class="blob" style="left:{l}px;top:{t - 300}px;width:{r - l}px;height:{b - t + 600}px;background:rgba(255,217,59,.45)"></div>'
             f'<img class="icon" src="{icon}" style="left:80px;top:1180px;width:260px;transform:rotate(-12deg)">'
             f'<img class="icon" src="{icon}" style="left:3520px;top:90px;width:240px;transform:rotate(14deg)">'
             + phone(left_img, 380, 300, 600, -8) + phone(right_img, 2860, 300, 600, 8)
@@ -343,8 +343,8 @@ def search_body(lang):
     col = int((r - l) * 0.58)
     img = (RAW / lang / "01-main.png").as_uri()
     ph_left = l + col + 120
-    return (f'<div class="blob" style="left:{ph_left - 300}px;top:400px;width:1600px;height:1600px;background:rgba(255,200,40,.5)"></div>'
-            f'<div class="blob" style="left:{l - 600}px;top:{b - 200}px;width:1400px;height:900px;background:rgba(242,56,90,.18)"></div>'
+    return (f'<div class="blob" style="left:{ph_left - 300}px;top:400px;width:1600px;height:1600px;background:rgba(255,217,59,.5)"></div>'
+            f'<div class="blob" style="left:{l - 600}px;top:{b - 200}px;width:1400px;height:900px;background:rgba(255,94,126,.18)"></div>'
             + phone(img, ph_left, t - 420, 1000, 0)
             + text_box(l, t, col, b - t, headline, sub, 240, 130, 80, align="left", eyebrow=eyebrow, esize=96))
 
