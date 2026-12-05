@@ -34,7 +34,7 @@ COPY = {
     "ko": dict(
         shots=[("오늘도 과하게<br>칭찬받는 하루", "홈 화면 위젯이 하루 종일 주접을 떨어 줘요"),
                ("기분 따라<br>골라 받는 주접", "아침, 면접 전, 힘들 때까지 15가지 상황"),
-               ("마음에 든 주접은<br>별 하나로", "즐겨찾기에 모아 두고 언제든 다시"),
+               ("마음에 든 주접은<br>하트 하나로", "즐겨찾기에 모아 두고 언제든 다시"),
                ("지나간 주접도<br>다시 보기", "본 주접은 히스토리에 저절로 남아요"),
                ("매일 오면<br>특별한 주접이", "7일, 30일, 100일 연속 기록과 업적")],
         header=("오늘의 주접", "칭찬은<br>과할수록 좋으니까"),
@@ -42,7 +42,7 @@ COPY = {
     "en": dict(
         shots=[("Get hyped up<br>all day long", "A Home Screen widget that gushes over you"),
                ("Pick a mood,<br>get the right hype", "15 moments, from mornings to interviews"),
-               ("Star the lines<br>you love", "Keep favorites close and reuse them anytime"),
+               ("Heart the lines<br>you love", "Keep favorites close and reuse them anytime"),
                ("Never lose<br>a good one", "Every line you've seen is saved in History"),
                ("Show up daily,<br>unlock more", "7, 30 and 100-day streaks and achievements")],
         header=("Daily Hype", "You deserve<br>way too much praise"),
@@ -50,7 +50,7 @@ COPY = {
     "en-GB": dict(
         shots=[("Proper praise,<br>all day long", "A Home Screen widget that gushes over you"),
                ("Pick a mood,<br>get the right gush", "15 moments, from mornings to interviews"),
-               ("Star the ones<br>you love", "Keep favourites close and use them again"),
+               ("Heart the ones<br>you love", "Keep favourites close and use them again"),
                ("Never lose<br>a good one", "Every gush you've seen is kept in History"),
                ("Pop in daily,<br>unlock more", "7, 30 and 100-day streaks and achievements")],
         header=("Daily Gush", "You deserve<br>a bit too much praise"),
@@ -58,7 +58,7 @@ COPY = {
     "zh-Hans": dict(
         shots=[("每天被夸<br>夸到飞起来", "主屏幕小组件，全天候彩虹屁"),
                ("看心情<br>挑一句彩虹屁", "早晨、面试前、难过时，15 种场景"),
-               ("喜欢的句子<br>一键收藏", "存进收藏，随时再看"),
+               ("喜欢的句子<br>点亮爱心收藏", "存进收藏，随时再看"),
                ("看过的彩虹屁<br>都不会丢", "历史记录自动帮你保存"),
                ("天天打卡<br>解锁专属彩虹屁", "连续 7 天、30 天、100 天成就")],
         header=("今日彩虹屁", "你值得<br>被夸得再夸张一点"),
@@ -66,7 +66,7 @@ COPY = {
     "zh-Hant": dict(
         shots=[("每天被誇<br>誇到飛上天", "主畫面小工具，整天幫你打氣"),
                ("看心情<br>挑一句彩虹屁", "早上、面試前、難過時，15 種情境"),
-               ("喜歡的句子<br>一鍵收藏", "存進我的最愛，隨時再看"),
+               ("喜歡的句子<br>按個愛心收藏", "存進我的最愛，隨時再看"),
                ("看過的彩虹屁<br>都不會不見", "歷史紀錄自動幫你保存"),
                ("天天報到<br>解鎖專屬彩虹屁", "連續 7 天、30 天、100 天成就")],
         header=("今日彩虹屁", "你值得<br>被誇得更誇張一點"),
@@ -74,7 +74,7 @@ COPY = {
     "ja": dict(
         shots=[("一日中<br>ほめちぎられる", "ホーム画面のウィジェットが全力で応援"),
                ("気分に合わせて<br>ほめ言葉を", "朝、面接前、つらい時まで15のシーン"),
-               ("気に入った言葉は<br>星ひとつで保存", "お気に入りにためて、いつでも見返せる"),
+               ("気に入った言葉は<br>ハートで保存", "お気に入りにためて、いつでも見返せる"),
                ("見た言葉も<br>あとから見返せる", "履歴に自動で残ります"),
                ("毎日開くと<br>特別なほめ言葉が", "7日・30日・100日の連続記録と実績")],
         header=("今日のほめちぎり", "ほめ言葉は<br>大げさなくらいがいい"),
@@ -82,7 +82,7 @@ COPY = {
     "ru": dict(
         shots=[("Тебя хвалят<br>весь день", "Виджет на экране «Домой» не жалеет похвал"),
                ("Оды<br>под настроение", "15 ситуаций: утро, собеседование, грусть"),
-               ("Любимые оды —<br>в одно касание", "Сохраняй в избранное и возвращайся"),
+               ("Любимые оды —<br>в одно касание", "Ставь сердечко и возвращайся к ним"),
                ("Ни одна ода<br>не потеряется", "Всё прочитанное хранится в истории"),
                ("Заходи каждый день,<br>открывай новое", "Серии 7, 30 и 100 дней и достижения")],
         header=("Ода дня", "Хвалить —<br>так с размахом"),
@@ -90,7 +90,7 @@ COPY = {
     "es": dict(
         shots=[("Piropos para ti<br>todo el día", "Un widget en tu pantalla de inicio que te sube el ánimo"),
                ("Elige tu ánimo,<br>recibe tu piropo", "15 momentos: mañanas, entrevistas, días duros"),
-               ("Guarda tus<br>favoritos", "Márcalos con una estrella y vuelve cuando quieras"),
+               ("Guarda tus<br>favoritos", "Dales un corazón y vuelve cuando quieras"),
                ("No pierdas<br>ni uno", "Todo lo que has visto queda en el historial"),
                ("Vuelve cada día<br>y desbloquea más", "Rachas de 7, 30 y 100 días y logros")],
         header=("Piropo del Día", "Mereces que te halaguen<br>a lo grande"),
@@ -98,7 +98,7 @@ COPY = {
     "de": dict(
         shots=[("Den ganzen Tag<br>gefeiert werden", "Ein Widget auf dem Home-Bildschirm, das dich anhimmelt"),
                ("Der Spruch<br>zur Stimmung", "15 Momente: morgens, vorm Bewerbungsgespräch, an miesen Tagen"),
-               ("Lieblingssprüche<br>mit einem Stern", "In den Favoriten sammeln und jederzeit wieder nutzen"),
+               ("Lieblingssprüche<br>mit einem Herz", "In den Favoriten sammeln und jederzeit wieder nutzen"),
                ("Kein Spruch<br>geht verloren", "Alles, was du gesehen hast, steht im Verlauf"),
                ("Täglich dabei,<br>mehr freischalten", "Serien über 7, 30 und 100 Tage und Erfolge")],
         header=("Hype des Tages", "Lob darf ruhig<br>ein bisschen zu viel sein"),
@@ -106,7 +106,7 @@ COPY = {
     "fr": dict(
         shots=[("Des compliments<br>toute la journée", "Un widget sur l'écran d'accueil qui t'encense"),
                ("Choisis ton humeur,<br>reçois ton compliment", "15 moments : matin, entretien, coup de mou"),
-               ("Garde tes<br>préférés", "Une étoile et ils sont dans tes favoris"),
+               ("Garde tes<br>préférés", "Un cœur et ils sont dans tes favoris"),
                ("Ne perds<br>aucune pépite", "Tout ce que tu as vu reste dans l'historique"),
                ("Reviens chaque jour,<br>débloque plus", "Séries de 7, 30 et 100 jours et succès")],
         header=("Trop Fan de Toi", "On n'est jamais<br>trop complimenté"),
@@ -114,7 +114,7 @@ COPY = {
     "it": dict(
         shots=[("Complimenti<br>tutto il giorno", "Un widget nella schermata Home che ti esalta"),
                ("Scegli l'umore,<br>arriva il complimento", "15 momenti: mattina, colloquio, giornate no"),
-               ("Salva i tuoi<br>preferiti", "Una stella e li ritrovi quando vuoi"),
+               ("Salva i tuoi<br>preferiti", "Un cuore e li ritrovi quando vuoi"),
                ("Non perderne<br>neanche uno", "Tutto ciò che hai letto resta in cronologia"),
                ("Torna ogni giorno,<br>sblocca di più", "Serie di 7, 30 e 100 giorni e traguardi")],
         header=("Overdose di Complimenti", "Un complimento in più<br>non guasta mai"),
@@ -122,7 +122,7 @@ COPY = {
     "pt-BR": dict(
         shots=[("Elogios pra você<br>o dia todo", "Um widget na Tela de Início que baba por você"),
                ("Escolha o humor,<br>ganhe o elogio", "15 momentos: manhã, entrevista, dia difícil"),
-               ("Salve seus<br>favoritos", "Uma estrela e é só voltar quando quiser"),
+               ("Salve seus<br>favoritos", "Um coração e é só voltar quando quiser"),
                ("Não perca<br>nenhum", "Tudo o que você viu fica no Histórico"),
                ("Volte todo dia<br>e desbloqueie mais", "Sequências de 7, 30 e 100 dias e conquistas")],
         header=("Elogio Exagerado", "Elogio bom<br>é elogio exagerado"),
@@ -130,7 +130,7 @@ COPY = {
     "th": dict(
         shots=[("ได้รับคำชม<br>ทั้งวัน", "วิดเจ็ตบนหน้าจอโฮมที่ชมคุณแบบสุดๆ"),
                ("เลือกตามอารมณ์<br>รับคำชมที่ใช่", "15 สถานการณ์ ตั้งแต่ตอนเช้าถึงก่อนสัมภาษณ์"),
-               ("คำชมที่ชอบ<br>กดดาวเก็บไว้", "เก็บไว้ในรายการโปรด ดูซ้ำได้ทุกเมื่อ"),
+               ("คำชมที่ชอบ<br>กดหัวใจเก็บไว้", "เก็บไว้ในรายการโปรด ดูซ้ำได้ทุกเมื่อ"),
                ("คำชมที่เคยเห็น<br>ไม่หายไปไหน", "บันทึกไว้ในประวัติให้อัตโนมัติ"),
                ("เข้ามาทุกวัน<br>ปลดล็อกคำชมพิเศษ", "สถิติต่อเนื่อง 7, 30, 100 วัน และความสำเร็จ")],
         header=("ชมเว่อร์ทุกวัน", "คำชมน่ะ<br>ยิ่งเว่อร์ยิ่งดี"),
@@ -138,7 +138,7 @@ COPY = {
     "vi": dict(
         shots=[("Được khen lố<br>cả ngày", "Tiện ích trên Màn hình chính khen bạn hết cỡ"),
                ("Chọn tâm trạng,<br>nhận lời khen", "15 tình huống: buổi sáng, trước phỏng vấn, lúc buồn"),
-               ("Câu nào thích<br>thì gắn sao", "Lưu vào Yêu thích, xem lại bất cứ lúc nào"),
+               ("Câu nào thích<br>thì thả tim", "Lưu vào Yêu thích, xem lại bất cứ lúc nào"),
                ("Không bỏ lỡ<br>câu nào", "Mọi câu đã xem đều lưu trong Lịch sử"),
                ("Ghé mỗi ngày,<br>mở khóa thêm", "Chuỗi 7, 30, 100 ngày và thành tích")],
         header=("Khen Lố Mỗi Ngày", "Bạn xứng đáng<br>được khen thật lố"),
@@ -146,7 +146,7 @@ COPY = {
     "cs": dict(
         shots=[("Pochvaly<br>celý den", "Widget na ploše, který tě nešetří chválou"),
                ("Vyber náladu,<br>dostaneš hlášku", "15 chvil: ráno, před pohovorem, v horších dnech"),
-               ("Oblíbené hlášky<br>pod hvězdičkou", "Ulož si je do oblíbených a vracej se k nim"),
+               ("Oblíbené hlášky<br>pod srdíčkem", "Ulož si je do oblíbených a vracej se k nim"),
                ("Žádná hláška<br>se neztratí", "Vše přečtené najdeš v historii"),
                ("Choď každý den<br>a odemykej další", "Série 7, 30 a 100 dní a úspěchy")],
         header=("Pochvala dne", "Chvály<br>není nikdy dost"),
@@ -154,7 +154,7 @@ COPY = {
     "da": dict(
         shots=[("Roser til dig<br>hele dagen", "En widget på hjemmeskærmen, der hylder dig"),
                ("Vælg dit humør,<br>få din ros", "15 øjeblikke: morgen, jobsamtale, tunge dage"),
-               ("Gem dine<br>favoritter", "Én stjerne, og du finder dem igen"),
+               ("Gem dine<br>favoritter", "Ét hjerte, og du finder dem igen"),
                ("Gå ikke glip<br>af nogen", "Alt, du har set, gemmes i historikken"),
                ("Kig forbi hver dag<br>og lås op for mere", "Striber på 7, 30 og 100 dage og præstationer")],
         header=("Dagens Ros", "Man kan aldrig få<br>for mange roser"),
@@ -162,7 +162,7 @@ COPY = {
     "el": dict(
         shots=[("Παινέματα<br>όλη τη μέρα", "Ένα widget στην αρχική οθόνη που σε αποθεώνει"),
                ("Διάλεξε διάθεση,<br>πάρε παίνεμα", "15 στιγμές: πρωί, πριν από συνέντευξη, δύσκολες μέρες"),
-               ("Κράτα τα<br>αγαπημένα σου", "Ένα αστεράκι και τα βρίσκεις όποτε θες"),
+               ("Κράτα τα<br>αγαπημένα σου", "Μια καρδούλα και τα βρίσκεις όποτε θες"),
                ("Κανένα παίνεμα<br>δεν χάνεται", "Ό,τι έχεις δει μένει στο ιστορικό"),
                ("Έλα κάθε μέρα,<br>ξεκλείδωσε κι άλλα", "Σερί 7, 30 και 100 ημερών και επιτεύγματα")],
         header=("Το Παίνεμα της Ημέρας", "Τα καλά λόγια<br>ποτέ δεν φτάνουν"),
@@ -170,7 +170,7 @@ COPY = {
     "fi": dict(
         shots=[("Kehuja<br>koko päivän", "Koti-valikon widget, joka hehkuttaa sinua"),
                ("Valitse fiilis,<br>saat kehun", "15 hetkeä: aamu, työhaastattelu, raskas päivä"),
-               ("Tallenna<br>suosikit", "Tähti, ja kehu löytyy aina uudestaan"),
+               ("Tallenna<br>suosikit", "Sydän, ja kehu löytyy aina uudestaan"),
                ("Yksikään kehu<br>ei katoa", "Kaikki näkemäsi tallentuu historiaan"),
                ("Käy joka päivä,<br>avaa lisää", "7, 30 ja 100 päivän putket ja saavutukset")],
         header=("Päivän hehkutus", "Kehuja ei voi<br>saada liikaa"),
@@ -178,7 +178,7 @@ COPY = {
     "id": dict(
         shots=[("Dipuji lebay<br>seharian", "Widget di Layar Utama yang memujimu habis-habisan"),
                ("Pilih mood,<br>dapat pujian", "15 momen: pagi, sebelum wawancara, saat sedih"),
-               ("Simpan yang<br>kamu suka", "Tandai bintang, buka lagi kapan saja"),
+               ("Simpan yang<br>kamu suka", "Ketuk hati, buka lagi kapan saja"),
                ("Tak ada pujian<br>yang hilang", "Semua yang sudah kamu lihat tersimpan di Riwayat"),
                ("Mampir tiap hari,<br>buka lebih banyak", "Rekor 7, 30, dan 100 hari beruntun serta pencapaian")],
         header=("Pujian Lebay Harian", "Kamu pantas dipuji<br>selebay mungkin"),
@@ -186,7 +186,7 @@ COPY = {
     "nb": dict(
         shots=[("Skryt<br>hele dagen", "En widget på Hjem-skjermen som hyller deg"),
                ("Velg humør,<br>få skryt", "15 øyeblikk: morgen, jobbintervju, tunge dager"),
-               ("Ta vare på<br>favorittene", "Én stjerne, så finner du dem igjen"),
+               ("Ta vare på<br>favorittene", "Ett hjerte, så finner du dem igjen"),
                ("Ikke gå glipp<br>av noe", "Alt du har sett, lagres i historikken"),
                ("Kom innom hver dag<br>og lås opp mer", "Dagsrekker på 7, 30 og 100 dager og prestasjoner")],
         header=("Dagens skryt", "Man kan aldri få<br>for mye skryt"),
@@ -194,7 +194,7 @@ COPY = {
     "nl": dict(
         shots=[("De hele dag<br>complimenten", "Een widget op je beginscherm die je ophemelt"),
                ("Kies je stemming,<br>krijg je hype", "15 momenten: ochtend, sollicitatie, baaldag"),
-               ("Bewaar je<br>favorieten", "Eén sterretje en je vindt ze altijd terug"),
+               ("Bewaar je<br>favorieten", "Eén hartje en je vindt ze altijd terug"),
                ("Mis er<br>geen één", "Alles wat je hebt gezien staat in je geschiedenis"),
                ("Kom elke dag terug,<br>ontgrendel meer", "Reeksen van 7, 30 en 100 dagen en prestaties")],
         header=("Dagelijkse Hypeman", "Complimenten mogen<br>best overdreven zijn"),
@@ -202,7 +202,7 @@ COPY = {
     "pl": dict(
         shots=[("Peany na twoją cześć<br>przez cały dzień", "Widżet na ekranie początkowym, który cię wychwala"),
                ("Wybierz nastrój,<br>dostań pean", "15 chwil: poranek, rozmowa o pracę, gorszy dzień"),
-               ("Zapisz<br>ulubione", "Jedna gwiazdka i zawsze do nich wrócisz"),
+               ("Zapisz<br>ulubione", "Jedno serduszko i zawsze do nich wrócisz"),
                ("Żaden pean<br>nie przepadnie", "Wszystko, co widzisz, trafia do historii"),
                ("Wpadaj codziennie,<br>odblokuj więcej", "Serie 7, 30 i 100 dni oraz osiągnięcia")],
         header=("Dzienna Dawka Peanów", "Komplementów<br>nigdy za wiele"),
@@ -210,7 +210,7 @@ COPY = {
     "sv": dict(
         shots=[("Pepp<br>hela dagen", "En widget på hemskärmen som hyllar dig"),
                ("Välj humör,<br>få pepp", "15 lägen: morgon, jobbintervju, tunga dagar"),
-               ("Spara dina<br>favoriter", "En stjärna så hittar du dem igen"),
+               ("Spara dina<br>favoriter", "Ett hjärta så hittar du dem igen"),
                ("Missa inte<br>en enda", "Allt du har sett sparas i historiken"),
                ("Kika in varje dag<br>och lås upp mer", "Streaks på 7, 30 och 100 dagar och utmärkelser")],
         header=("Dagens Pepp", "Man kan aldrig få<br>för mycket beröm"),
@@ -218,7 +218,7 @@ COPY = {
     "tr": dict(
         shots=[("Gün boyu<br>pohpohlan", "Ana ekranında seni göklere çıkaran bir widget"),
                ("Ruh halini seç,<br>pohpohunu al", "15 an: sabah, mülakat öncesi, zor günler"),
-               ("Sevdiklerini<br>kaydet", "Bir yıldız, istediğin zaman yeniden aç"),
+               ("Sevdiklerini<br>kaydet", "Bir kalp, istediğin zaman yeniden aç"),
                ("Hiçbir pohpoh<br>kaybolmaz", "Gördüğün her şey Geçmiş'te durur"),
                ("Her gün uğra,<br>daha fazlasını aç", "7, 30 ve 100 günlük seriler ve başarımlar")],
         header=("Günün Pohpohu", "Övgünün fazlası<br>zarar vermez"),
