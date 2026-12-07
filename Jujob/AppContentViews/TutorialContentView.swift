@@ -31,14 +31,23 @@ enum TutorialStep: String, CaseIterable, Identifiable {
 struct TutorialContentView: View {
     var body: some View {
         ScrollView {
-            ForEach(TutorialStep.allCases) { step in
-                TutorialStepView(step: step)
-            }
-            .padding(.top)
+            TutorialSteps()
+                .padding(.top)
         }
         .jujobScreen()
         .navigationTitle(Text("Tutorial"))
         .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// 위젯을 홈 화면에 더하는 세 단계. 튜토리얼 화면과 첫 실행 안내(`OnboardingView`)가 함께 쓴다.
+struct TutorialSteps: View {
+    var body: some View {
+        VStack(spacing: 0) {
+            ForEach(TutorialStep.allCases) { step in
+                TutorialStepView(step: step)
+            }
+        }
     }
     
     private func TutorialStepView(step: TutorialStep) -> some View {
