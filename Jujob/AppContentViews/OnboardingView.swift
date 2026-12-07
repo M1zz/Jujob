@@ -125,9 +125,9 @@ struct OnboardingView: View {
             header(title: "앱 밖에서도 주접을 만나요", message: "앱을 열지 않아도 주접이 먼저 찾아와요.")
                 .padding(.horizontal)
 
-            // 홈 화면 위젯 · Siri · 검색
+            // 위젯(홈 화면 · 잠금화면) · Siri · 검색
             VStack(alignment: .leading, spacing: 18) {
-                placeRow(icon: "square.grid.2x2.fill", title: Text("홈 화면에 두면 매일 와요"),
+                placeRow(icon: "square.grid.2x2.fill", title: Text("홈 화면이나 잠금화면에 두면 매일 와요"),
                          detail: Text("앱을 열지 않아도 위젯이 새 주접을 보여 줘요"))
                 placeRow(icon: "mic.fill", title: Text("Siri에게 말해요"),
                          detail: Text(verbatim: "“\(Self.siriPhrase)”"))
