@@ -2,7 +2,7 @@
 //  SettingsView.swift
 //  Jujob
 //
-//  설정: 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, 개발자에게 문의(응원하기 · 백업 및 복원 포함).
+//  설정: 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, Siri와 단축어, 개발자에게 문의(응원하기 · 백업 및 복원 포함).
 //
 
 import SwiftUI
@@ -36,6 +36,15 @@ struct SettingsView: View {
                                 .buttonStyle(.automatic)
                         } label: {
                             SettingsRow(icon: "map", title: Text(LeeoRoadmapText.entry))
+                        }
+                        Divider()
+                        // Siri와 단축어 — 무엇을 말하면 되는지 (LeeoKit, 문구 원본은 CheerIntents.swift)
+                        NavigationLink {
+                            LeeoShortcutsView(appName: JujobSpec.displayName)
+                                .foregroundStyle(.primary)
+                                .buttonStyle(.automatic)
+                        } label: {
+                            SettingsRow(icon: "square.2.layers.3d", title: Text(LeeoShortcutsText.entry))
                         }
                     }
                     .padding()
