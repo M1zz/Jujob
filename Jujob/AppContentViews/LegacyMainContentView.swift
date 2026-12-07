@@ -43,10 +43,6 @@ struct LegacyMainContentView: View {
             }
             VStack(alignment: .center, spacing: 0) {
                 if !fold.isUnfolded {
-                    HeaderView
-                        .padding(.horizontal)
-                        .padding(.top)
-
                     Spacer()
 
                     // 프리뷰를 가운데 배치
@@ -71,13 +67,12 @@ struct LegacyMainContentView: View {
         ZStack {
             TutorialButton
             VStack(alignment: .center, spacing: 0) {
-                HeaderView
-                    .padding(.horizontal)
-                    .padding(.top)
                 GeometryReader { proxy in
                     WidgetSizePreview(manager: manager, fitting: proxy.size)
                         .frame(maxHeight: .infinity)
                 }
+                // 오른쪽 위 단추 둘(설정 · 안내)과 겹치지 않게
+                .padding(.top, 56)
             }
         }
     }
@@ -109,18 +104,6 @@ struct LegacyMainContentView: View {
             .padding()
             Spacer()
         }
-    }
-    
-    /// Main header text view
-    private var HeaderView: some View {
-        Text("오늘의 주접")
-            .font(.largeTitle).bold()
-            .accessibilityAddTraits(.isHeader)
-            .multilineTextAlignment(.center)
-            // 오른쪽 위 단추 둘(설정 · 안내)과 겹치지 않게 양옆을 비우고, 긴 언어는 한 줄로 줄인다
-            .lineLimit(1)
-            .minimumScaleFactor(0.4)
-            .padding(.horizontal, 80)
     }
     
     /// Editing tools container view
