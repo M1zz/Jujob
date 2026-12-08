@@ -1,5 +1,199 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+월요일과 야근, 생일 주접이 새로 생겼어요
+잠금화면 위젯으로 주접을 바로 볼 수 있어요
+Siri에게 상황에 맞는 주접을 부탁해 보세요
+처음 쓰는 분을 위한 안내가 더 친절해졌어요
+설정에서 새 디자인을 미리 써 볼 수 있어요
+
+### 앱스토어 (English)
+
+New praise for Mondays and birthdays
+Lock Screen widgets show your daily hype
+Ask Siri for praise that fits the moment
+A friendlier guide for first-time users
+Try the new design early in Settings
+
+### 앱스토어 (en-GB)
+
+New praise for Mondays and birthdays
+Lock Screen widgets show your daily gush
+Ask Siri for praise that fits the moment
+A friendlier guide for first-time users
+Try the new design early in Settings
+
+### 앱스토어 (简体中文)
+
+新增周一、加班和生日的彩虹屁
+锁屏小组件随时看到今日彩虹屁
+让 Siri 送上适合当下的彩虹屁
+新手引导更贴心
+可在设置中抢先体验新设计
+
+### 앱스토어 (繁體中文)
+
+新增週一、加班和生日的彩虹屁
+鎖定畫面小工具隨時看到今日彩虹屁
+請 Siri 送上適合當下的彩虹屁
+新手導覽更貼心
+可在設定中搶先體驗新設計
+
+### 앱스토어 (日本語)
+
+月曜日や残業、誕生日のほめ言葉を追加しました
+ロック画面ウィジェットですぐ見られます
+Siriにその場に合うほめ言葉を頼めます
+はじめての方への案内が親切になりました
+設定で新しいデザインを先に試せます
+
+### 앱스토어 (Русский)
+
+Похвалы для понедельника и дня рождения
+Виджеты для экрана блокировки
+Попросите Siri похвалить вас к случаю
+Знакомство с приложением стало понятнее
+Новый дизайн можно включить в Настройках
+
+### 앱스토어 (Español)
+
+Nuevos piropos para lunes y cumpleaños
+Widgets para la pantalla de bloqueo
+Pide a Siri un piropo para cada momento
+Una guía inicial más clara y amable
+Prueba el nuevo diseño desde Ajustes
+
+### 앱스토어 (Deutsch)
+
+Neues Lob für Montage und Geburtstage
+Widgets für den Sperrbildschirm
+Bitte Siri um Lob, das zum Moment passt
+Freundlichere Einführung für Neulinge
+Neues Design in Einstellungen testen
+
+### 앱스토어 (Français)
+
+Nouveaux compliments pour le lundi
+Des widgets pour l’écran verrouillé
+Demandez à Siri un compliment adapté
+Un accueil plus clair pour débuter
+Testez le nouveau design dans Réglages
+
+### 앱스토어 (Italiano)
+
+Nuovi complimenti per il lunedì
+Widget per la schermata di blocco
+Chiedi a Siri un complimento su misura
+Una guida iniziale più chiara
+Prova il nuovo design dalle Impostazioni
+
+### 앱스토어 (pt-BR)
+
+Novos elogios para segunda e aniversário
+Widgets para a Tela Bloqueada
+Peça à Siri um elogio para cada momento
+Um guia inicial mais claro e simpático
+Teste o novo visual nos Ajustes
+
+### 앱스토어 (ไทย)
+
+เพิ่มคำชมสำหรับวันจันทร์ โอที และวันเกิด
+วิดเจ็ตหน้าจอล็อกให้เห็นคำชมได้ทันที
+ขอคำชมที่เข้ากับสถานการณ์จาก Siri
+คำแนะนำสำหรับผู้ใช้ใหม่เป็นมิตรขึ้น
+ลองดีไซน์ใหม่ก่อนใครได้ในการตั้งค่า
+
+### 앱스토어 (Tiếng Việt)
+
+Thêm lời khen cho thứ Hai và sinh nhật
+Widget màn hình khóa xem lời khen ngay
+Nhờ Siri khen đúng lúc bạn cần
+Hướng dẫn cho người mới thân thiện hơn
+Dùng thử thiết kế mới trong Cài đặt
+
+### 앱스토어 (Čeština)
+
+Nové pochvaly na pondělí i narozeniny
+Widgety na zamčenou obrazovku
+Požádejte Siri o pochvalu na míru
+Přívětivější úvod pro nové uživatele
+Nový vzhled si vyzkoušejte v Nastavení
+
+### 앱스토어 (Dansk)
+
+Ny ros til mandage og fødselsdage
+Widgets til låseskærmen
+Bed Siri om ros til netop din situation
+En venligere guide til nye brugere
+Prøv det nye design i Indstillinger
+
+### 앱스토어 (Ελληνικά)
+
+Νέοι έπαινοι για Δευτέρες και γενέθλια
+Widget για την οθόνη κλειδώματος
+Ζητήστε έπαινο από το Siri
+Πιο φιλική εισαγωγή για νέους χρήστες
+Δοκιμάστε τη νέα σχεδίαση στις Ρυθμίσεις
+
+### 앱스토어 (Suomi)
+
+Uusia kehuja maanantaihin
+Widgetit lukitulle näytölle
+Pyydä Siriltä tilanteeseen sopivat kehut
+Ystävällisempi opastus uusille
+Kokeile uutta ulkoasua Asetuksissa
+
+### 앱스토어 (Indonesia)
+
+Pujian baru untuk Senin dan ulang tahun
+Widget Layar Terkunci untuk pujianmu
+Minta pujian yang pas lewat Siri
+Panduan awal yang lebih ramah
+Coba desain baru lewat Pengaturan
+
+### 앱스토어 (Norsk bokmål)
+
+Ny ros for mandager og bursdager
+Widgeter for låst skjerm
+Be Siri om ros som passer øyeblikket
+En vennligere guide for nye brukere
+Prøv det nye designet i Innstillinger
+
+### 앱스토어 (Nederlands)
+
+Complimenten voor maandag en verjaardag
+Widgets voor het toegangsscherm
+Vraag Siri om een compliment op maat
+Vriendelijkere uitleg voor nieuwkomers
+Test het nieuwe ontwerp in Instellingen
+
+### 앱스토어 (Polski)
+
+Nowe pochwały na poniedziałek i urodziny
+Widżety na zablokowany ekran
+Poproś Siri o pochwałę na każdą okazję
+Przyjaźniejsze wprowadzenie dla nowych
+Wypróbuj nowy wygląd w Ustawieniach
+
+### 앱스토어 (Svenska)
+
+Nytt beröm för måndagar och födelsedagar
+Widgetar för låsskärmen
+Be Siri om beröm som passar stunden
+En vänligare guide för nya användare
+Testa den nya designen i Inställningar
+
+### 앱스토어 (Türkçe)
+
+Pazartesi için yeni övgüler
+Kilit ekranı araç takımları
+Siri’den ana uygun bir övgü isteyin
+Yeni başlayanlar için daha sıcak rehber
+Yeni tasarımı Ayarlar’dan deneyin
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
