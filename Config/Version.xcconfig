@@ -3,8 +3,8 @@
 // (위젯 확장 버전은 앱과 같아야 한다 — 예전엔 위젯만 1.0.2 로 남아 있었다)
 
 // 마케팅 버전 (App Store 에 표시되는 버전)
-MARKETING_VERSION = 2026.49.1
+MARKETING_VERSION = 2026.50.1
 
 // 빌드 번호
 // ⚠️ 6 이상이어야 한다 — 5 까지는 유료 다운로드 빌드로 쳐서 Pro 평생을 준다 (JujobPro.lastPaidBuild)
-CURRENT_PROJECT_VERSION = 9
+CURRENT_PROJECT_VERSION = 10
