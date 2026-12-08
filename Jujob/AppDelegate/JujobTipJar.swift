@@ -8,8 +8,8 @@
 import SwiftUI
 import LeeoKit
 
-/// ⚠️ 여기서 bootstrap · 피드백 · 분석을 켜지 않는다 — 계약을 채우는 값일 뿐이다.
-/// 도는 것은 백업 금고(`LeeoVault.start`), 팁, Pro(`JujobPro`) 셋이다 (→ JujobApp).
+/// 켜는 것은 앱 시작의 `LeeoKit.bootstrap` 한 줄(→ JujobApp): 백업 금고 · 실행 횟수(리뷰 요청의 근거) ·
+/// 크래시 진단 · 사용 통계. 그 밖에 팁, Pro(`JujobPro`), 설정의 의견 보내기가 이 계약을 쓴다.
 enum JujobSpec: LeeoAppSpec {
     static let appName = "오늘의 주접"
     static let developerEmail = "leeo@kakao.com"
@@ -43,6 +43,9 @@ enum JujobSpec: LeeoAppSpec {
               title: NSLocalizedString("잠금화면 위젯", comment: "Roadmap item"),
               detail: NSLocalizedString("잠금화면에서도 오늘의 주접을 볼 수 있어요", comment: "Roadmap item detail")),
     ]}
+
+    /// 익명 사용 통계 — 하루 한 번 연 날 · 사용현황 · 페이월 퍼널을 피드백 허브로 (→ LeeoKit.bootstrap)
+    static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: JujobSpec.self)
 
     /// 백업 금고가 함께 떠 두는 공유 저장소 (위젯과 나누는 설정 · 기록).
     static let appGroups = ["group.com.leeo.JuJob"]

@@ -94,6 +94,10 @@ struct MainContentView: View {
             JujobRouter.shared.showFavorites = false
             actionSheet = .saved(.favorites)
         }
+        // 주접을 즐겨찾기에 새로 담은 순간(홈 · 저장함 어디서든) — 리뷰를 물어도 되는 때의 근거 (LeeoKit)
+        .onChange(of: preferences.favoriteQuotes.count) { old, new in
+            if new > old { LeeoEngagement.shared.registerSignificantEvent() }
+        }
         // 페이월은 한 번에 한 곳에서만 뜬다. 위젯 꾸미기가 떠 있으면 그 화면이 제 위에 띄우고, 아니면 여기서 띄운다.
         .onReceive(pro.paywallRequests) { if actionSheet != .widgetSetup { actionSheet = .paywall($0) } }
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 Pro 요금제를 연다 (LeeoKit).

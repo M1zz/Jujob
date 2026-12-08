@@ -15,8 +15,8 @@ struct JujobApp: App {
     @AppStorage(OnboardingView.seenKey) private var hasSeenOnboarding = false
 
     init() {
-        // 백업 금고 — 예약된 복원 적용 · 매일/업데이트 직전 백업. 저장소를 읽기 전에 먼저.
-        LeeoVault.start(JujobSpec.self)
+        // 저장소를 읽기 전에 먼저: 백업 금고(예약된 복원 · 매일/업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
+        LeeoKit.bootstrap(JujobSpec.self)
         // 쓰던 사람은 첫 실행 안내를 건너뛴다. 되살린 저장소를 보고, 위젯 설정을 읽기 전에.
         OnboardingView.markSeenForExistingUsers()
     }
@@ -31,6 +31,8 @@ struct JujobApp: App {
                         .leeoFeedbackReplyNotice(JujobSpec.self)
                         // 유료가 되면 축하, 모든 사용자가 한 번은 감사를 받는다 (LeeoKit).
                         .leeoCelebrations(appName: JujobSpec.displayName)
+                        // 주접을 즐겨찾기에 담은 뒤 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견, LeeoKit).
+                        .leeoSatisfactionCheck(JujobSpec.self)
                 } else {
                     // 처음 연 사람: 오늘의 주접 받아 보기 → 홈 화면에 두기 (→ OnboardingView)
                     OnboardingView(manager: manager) { hasSeenOnboarding = true }

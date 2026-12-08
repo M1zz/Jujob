@@ -2,7 +2,7 @@
 //  SettingsView.swift
 //  Jujob
 //
-//  설정: 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, Siri와 단축어, 개발자에게 문의(응원하기 · 백업 및 복원 포함).
+//  설정: 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, Siri와 단축어, 개발자에게 문의(피드백 보내기 · 응원하기 · 백업 및 복원 포함).
 //
 
 import SwiftUI
@@ -55,6 +55,15 @@ struct SettingsView: View {
                             .font(.callout.weight(.bold))
                             .accessibilityAddTraits(.isHeader)
                         VStack(spacing: 18) {
+                            // 앱 안에서 의견 · 버그 신고 보내기 (LeeoKit, 답장은 홈에서 시트로 뜬다)
+                            NavigationLink {
+                                LeeoFeedbackView<JujobSpec>()
+                                    .foregroundStyle(.primary)
+                                    .buttonStyle(.automatic)
+                            } label: {
+                                SettingsRow(icon: "envelope.badge", title: Text("피드백 보내기"))
+                            }
+                            Divider()
                             Link(destination: URL(string: "mailto:leeo@kakao.com")!) {
                                 SettingsRow(icon: "envelope", title: Text("이메일로 문의하기"))
                             }
