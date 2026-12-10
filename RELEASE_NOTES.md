@@ -1,5 +1,151 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+앱 안에서 바로 의견을 보낼 수 있어요
+업데이트하면 새로 좋아진 점을 바로 보여 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en, en)
+
+Send us feedback right from the app
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Send us feedback right from the app
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+可以直接在应用内发送意见
+每次更新后，立即看到新的改进
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+可以直接在 App 內傳送意見
+每次更新後，立刻看到新的改進
+整體更穩定、更流暢
+
+### App Store (ja, ja)
+
+アプリから直接ご意見を送れます
+アップデート後に新しくなった点をすぐ確認できます
+全体の安定性と動きを改善しました
+
+### App Store (Russian, ru)
+
+Отзыв можно отправить прямо из приложения
+После обновления сразу видно, что нового
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish, es)
+
+Envíanos tu opinión desde la app
+Descubre las novedades justo al actualizar
+Más estable y fluida en general
+
+### App Store (German, de)
+
+Feedback direkt aus der App senden
+Neuerungen siehst du direkt nach dem Update
+Insgesamt stabiler und flüssiger
+
+### App Store (French, fr)
+
+Envoyez vos remarques depuis l'app
+Découvrez les nouveautés dès la mise à jour
+Plus stable et plus fluide
+
+### App Store (Italian, it)
+
+Inviaci un parere direttamente dall'app
+Scopri le novità subito dopo l'aggiornamento
+Più stabile e fluida in generale
+
+### App Store (pt-BR, pt-BR)
+
+Envie sua opinião direto pelo app
+Veja as novidades logo depois de atualizar
+Mais estável e fluido no geral
+
+### App Store (Thai, th)
+
+ส่งความคิดเห็นได้จากในแอปเลย
+ดูสิ่งใหม่ได้ทันทีหลังอัปเดต
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese, vi)
+
+Gửi góp ý ngay trong ứng dụng
+Xem ngay điểm mới sau mỗi lần cập nhật
+Ổn định và mượt mà hơn
+
+### App Store (Czech, cs)
+
+Zpětnou vazbu pošlete přímo z aplikace
+Novinky uvidíte hned po aktualizaci
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Send feedback direkte fra appen
+Se nyhederne lige efter opdateringen
+Generelt mere stabil og smidig
+
+### App Store (Greek, el)
+
+Στείλτε σχόλια απευθείας από την εφαρμογή
+Δείτε τι νέο υπάρχει μόλις ενημερώσετε
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish, fi)
+
+Lähetä palautetta suoraan sovelluksesta
+Näet uudistukset heti päivityksen jälkeen
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian, id)
+
+Kirim masukan langsung dari aplikasi
+Lihat yang baru langsung setelah memperbarui
+Lebih stabil dan lancar
+
+### App Store (Norwegian, nb)
+
+Send tilbakemelding rett fra appen
+Se nyhetene rett etter oppdateringen
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch, nl)
+
+Stuur feedback direct vanuit de app
+Zie direct na de update wat er nieuw is
+Stabieler en soepeler in gebruik
+
+### App Store (Polish, pl)
+
+Opinię wyślesz prosto z aplikacji
+Nowości zobaczysz zaraz po aktualizacji
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish, sv)
+
+Skicka feedback direkt från appen
+Se nyheterna direkt efter uppdateringen
+Stabilare och smidigare överlag
+
+### App Store (Turkish, tr)
+
+Görüşlerinizi uygulamadan hemen iletin
+Güncellemeden hemen sonra yenilikleri görün
+Daha kararlı ve akıcı çalışma
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
