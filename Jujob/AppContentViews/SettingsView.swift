@@ -73,6 +73,10 @@ struct SettingsView: View {
                             }
                             // 개발자 응원하기 — 판매 중인 팁이 있어야 선다
                             JujobTipJarRow()
+                            // Pro 선물하기 — 선물 상품이 App Store 에서 와야 선다
+                            if let first = JujobPro.shared.store.gifts.first, let last = JujobPro.shared.store.gifts.last {
+                                JujobGiftRow(first: first, last: last, gifts: JujobPro.shared.store.gifts)
+                            }
                             // 백업 및 복원 — 매일 · 업데이트 직전 떠 둔 백업에서 되살린다
                             JujobVaultRow()
                         }
@@ -125,5 +129,44 @@ struct SettingsRow: View {
 struct SettingsView_Previews: PreviewProvider {
     static var previews: some View {
         SettingsView()
+    }
+}
+
+/// '개발자에게 문의' 묶음에 서는 Pro 선물하기 줄. 들어가면 기간(1개월 · 1년)을 고르고 선물한다(LeeoKit `LeeoGiftPickerView`).
+/// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 이미 보냈거나 결제만 되고 코드를 못 받은 선물이 있으면 늘 선다.
+/// ⚠️ 선물 엔진은 따로 지켜본다 — 상품은 앱이 뜬 뒤에 온다. 적힌 순서대로 불러오므로 마지막이 오면 다 온 것이다.
+/// ⚠️ 문구는 모두 LeeoKit 카탈로그(`LeeoGiftText`)에 있다.
+private struct JujobGiftRow: View {
+    @ObservedObject var first: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
+    @State private var showSupport = false
+
+    private var senders: [LeeoGiftStore] {
+        gifts.filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+    }
+
+    var body: some View {
+        let senders = self.senders
+        if !senders.isEmpty {
+            VStack(spacing: 20) {
+                Divider()
+                NavigationLink {
+                    LeeoGiftPickerView<JujobSpec>(gifts: senders, showsRedeemLink: false,
+                                                  onContactSupport: { showSupport = true })
+                        .foregroundStyle(.primary)
+                        .buttonStyle(.automatic)
+                        .sheet(isPresented: $showSupport) {
+                            NavigationStack {
+                                LeeoFeedbackView<JujobSpec>(initialType: .bug,
+                                                            extraInfo: gifts.flatMap(\.supportLines),
+                                                            initialCategory: .purchase)
+                            }
+                        }
+                } label: {
+                    SettingsRow(icon: "gift", title: Text(LeeoGiftText.sendEntry))
+                }
+            }
+        }
     }
 }

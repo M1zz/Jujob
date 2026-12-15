@@ -101,6 +101,46 @@
       "productID": "com.leeo.JuJob.tip.large",
       "referenceName": "Tip large",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "1.49",
+      "familyShareable": false,
+      "internalID": "gift_pro_month",
+      "localizations": [
+        {
+          "description": "A gift of 오늘의 주접 Pro 1 month for someone else.",
+          "displayName": "Gift Pro 1 Month",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 오늘의 주접 Pro 1개월 선물",
+          "displayName": "Pro 1개월 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.JuJob.gift.pro.monthly",
+      "referenceName": "Gift pro.monthly",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "gift_pro_year",
+      "localizations": [
+        {
+          "description": "A gift of 오늘의 주접 Pro 1 year for someone else.",
+          "displayName": "Gift Pro 1 Year",
+          "locale": "en_US"
+        },
+        {
+          "description": "다른 사람에게 보내는 오늘의 주접 Pro 1년 선물",
+          "displayName": "Pro 1년 선물",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.leeo.JuJob.gift.pro.yearly",
+      "referenceName": "Gift pro.yearly",
+      "type": "Consumable"
     }
   ],
   "settings": {
