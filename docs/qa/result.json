@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-16",
+  "commit": "cd84f4a",
+  "verdict": "fail",
+  "passed": 19,
+  "failed": 3,
+  "bugs": [
+    {
+      "id": "BUG-1",
+      "title": "이름을 저장해도 앱 화면의 주접에 이름이 들어가지 않는다",
+      "severity": "high",
+      "locale": "ko",
+      "test": "JujobUITests/QACoreFeatureTests/testNameInsertion"
+    },
+    {
+      "id": "BUG-2",
+      "title": "첫 화면 톱니(설정) 버튼이 반응하지 않는다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "JujobUITests/QAButtonTests/testTopBarSettingsButton"
+    },
+    {
+      "id": "BUG-3",
+      "title": "첫 화면 ⓘ(튜토리얼) 버튼이 반응하지 않는다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "JujobUITests/QAButtonTests/testTopBarTutorialButton"
+    }
+  ],
+  "notChecked": [
+    "홈 화면 위젯(꾸미기 · 이름 반영)",
+    "실제 결제 · 구매 복원 · 개발자 응원 결제",
+    "배경 이미지 사진 선택",
+    "연속 7 · 30 · 100일 업적 열림",
+    "iCloud 백업 · 파일 내보내기 · 가져오기",
+    "이메일 · 인스타그램 링크",
+    "업데이트 뒤 새 기능 안내 · 앱 안 의견 보내기",
+    "ko · en-US 외 22개 언어",
+    "아이패드 · 다른 화면 크기"
+  ],
+  "suspects": [
+    {
+      "id": "SUS-1",
+      "title": "히스토리 · 즐겨찾기 주접이 본 언어 그대로 남는다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "JujobUITests/QALocalizationTests/testKorean"
+    },
+    {
+      "id": "SUS-2",
+      "title": "첫 실행 안내를 끝까지 안 봐도 다시 안 나온다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "SUS-3",
+      "title": "첫 화면 카드를 눌러도 다른 주접이 안 나온다(안내 문구와 다름)",
+      "severity": "low",
+      "locale": "ko",
+      "test": "JujobUITests/QAButtonTests/testCardTapGivesNewHype"
+    },
+    {
+      "id": "SUS-4",
+      "title": "기분 표시가 버튼처럼 보이지만 반응이 없다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "JujobUITests/QAButtonTests/testMoodChipOnHome"
+    },
+    {
+      "id": "SUS-5",
+      "title": "즐겨찾기 버튼이 하트인데 스토어 설명은 별",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    }
+  ],
+  "device": "iPhone 16 Plus (실기기, POS-KJ29XWKT6H)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
+  "failures": [
+    {
+      "feature": "이름 넣기",
+      "what": "이름 '큐에이'를 저장하고 다시 켠 뒤 주접 12개를 넘겼는데 '당신'이 든 9개 모두 이름으로 안 바뀌었다",
+      "test": "JujobUITests/QACoreFeatureTests/testNameInsertion",
+      "locale": "ko"
+    },
+    {
+      "feature": "상단 설정(톱니)",
+      "what": "첫 화면 톱니를 눌렀는데 화면에 아무 변화가 없었다",
+      "test": "JujobUITests/QAButtonTests/testTopBarSettingsButton",
+      "locale": "ko"
+    },
+    {
+      "feature": "상단 튜토리얼(ⓘ)",
+      "what": "첫 화면 ⓘ를 눌렀는데 튜토리얼이 뜨지 않고 그대로였다",
+      "test": "JujobUITests/QAButtonTests/testTopBarTutorialButton",
+      "locale": "ko"
+    }
+  ],
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "다음 주접 보기",
+      "what": "다음 주접을 3번 눌러 카드 문장이 바뀌는 것을 봤다",
+      "result": "pass",
+      "test": "JujobUITests/QACoreFeatureTests/testNextHypeChangesCard"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "기분 고르기",
+      "what": "기분 선택에서 '면접전'을 고르자 첫 화면 표시와 히스토리에 면접전이 나왔다",
+      "result": "pass",
+      "test": "JujobUITests/QACoreFeatureTests/testMoodSelectionApplies"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "이름 넣기",
+      "what": "이름 '큐에이'를 저장하고 다시 켠 뒤 주접 12개를 넘겼는데 '당신'이 든 9개 모두 이름으로 안 바뀌었다",
+      "result": "fail",
+      "test": "JujobUITests/QACoreFeatureTests/testNameInsertion"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "히스토리",
+      "what": "다음 주접으로 본 문장이 히스토리 목록에 있었다",
+      "result": "pass",
+      "test": "JujobUITests/QACoreFeatureTests/testHistoryRecordsSeen"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "연속 기록과 업적",
+      "what": "나의 기록에 '1일째'와 업적 목록이 보였다",
+      "result": "pass",
+      "test": "JujobUITests/QACoreFeatureTests/testStreakShown"
+    },
+    {
+      "area": "저장",
+      "feature": "즐겨찾기 넣고 빼기",
+      "what": "히스토리에서 하트를 눌러 즐겨찾기에 넣고 다시 켜도 남았고, 뺀 뒤 다시 켜도 빠져 있었다",
+      "result": "pass",
+      "test": "JujobUITests/QAPersistenceTests/testFavoriteAddRemoveSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "고른 기분",
+      "what": "'힐링'을 고르고 다시 켜도 첫 화면에 힐링이 남았다",
+      "result": "pass",
+      "test": "JujobUITests/QAPersistenceTests/testMoodSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "위젯 설정",
+      "what": "정렬 왼쪽 · 새로고침 15분 · 제안한 사람 스위치를 바꾸고 다시 켜도 그대로였다",
+      "result": "pass",
+      "test": "JujobUITests/QAPersistenceTests/testWidgetSettingsSurviveRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "저장한 이름",
+      "what": "이름을 저장하고 강제로 끈 뒤 다시 켜도 이름 칸에 '큐에이'가 남았다",
+      "result": "pass",
+      "test": "JujobUITests/QACoreFeatureTests/testNameInsertion"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 화면",
+      "what": "en-US 로 켜서 첫 화면 · 설정 · 기분 · 즐겨찾기 · 히스토리 · 기록 · 이름 · Pro 안내를 돌았고 한글 · 키 노출 · 잘림이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "JujobUITests/QALocalizationTests/testEnglishUS"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 화면",
+      "what": "ko 로 같은 화면을 돌았고 키 노출 · 잘림 · 죽음이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "JujobUITests/QALocalizationTests/testKorean"
+    },
+    {
+      "area": "버튼",
+      "feature": "상단 설정(톱니)",
+      "what": "첫 화면 톱니를 눌렀는데 화면에 아무 변화가 없었다",
+      "result": "fail",
+      "test": "JujobUITests/QAButtonTests/testTopBarSettingsButton"
+    },
+    {
+      "area": "버튼",
+      "feature": "상단 튜토리얼(ⓘ)",
+      "what": "첫 화면 ⓘ를 눌렀는데 튜토리얼이 뜨지 않고 그대로였다",
+      "result": "fail",
+      "test": "JujobUITests/QAButtonTests/testTopBarTutorialButton"
+    },
+    {
+      "area": "버튼",
+      "feature": "카드 누르기",
+      "what": "첫 화면 카드를 눌러도 앱이 죽지 않았다(문장은 그대로 — 모를 것에 적음)",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testCardTapGivesNewHype"
+    },
+    {
+      "area": "버튼",
+      "feature": "기분 표시 누르기",
+      "what": "'내 주접 관리' 옆 기분 표시를 눌러도 앱이 죽지 않았다(반응 없음 — 모를 것에 적음)",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testMoodChipOnHome"
+    },
+    {
+      "area": "버튼",
+      "feature": "기분 19개 모두 고르기",
+      "what": "기분 19개를 하나씩 골라 매번 첫 화면 표시가 그 기분으로 바뀌었다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testMoodSheetEveryMoodSelectable"
+    },
+    {
+      "area": "버튼",
+      "feature": "히스토리 공유 · 이 주접 사용",
+      "what": "공유를 누르자 공유 시트가 떴고, 이 주접 사용을 눌러도 문제가 없었다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testHistoryRowButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "폰트 고르기",
+      "what": "폰트(Arial)를 누르자 폰트 선택 화면이 열렸고 끌어내려 닫혔다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testFontButtonOpensPicker"
+    },
+    {
+      "area": "버튼",
+      "feature": "Pro 잠금 칸",
+      "what": "그라데이션 색 · 행간 · 글자 색을 누르자 Pro 안내가 열렸고 '나중에'로 닫혔다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testProLockedRowsOpenPaywall"
+    },
+    {
+      "area": "버튼",
+      "feature": "배경 이미지",
+      "what": "배경이미지 버튼은 Pro 안내를 열었고 닫혔으며, 삭제 버튼을 눌러도 죽지 않았다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testBackgroundImageButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "Pro 배너 · 개발자 응원 · 백업",
+      "what": "세 화면 모두 열리고 닫기로 첫 화면에 돌아왔다",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testProBannerSupportBackup"
+    },
+    {
+      "area": "버튼",
+      "feature": "구매 복원",
+      "what": "구매 복원 버튼이 보이는 것까지 확인했다(누르지 않음)",
+      "result": "pass",
+      "test": "JujobUITests/QAButtonTests/testRestorePurchasesExists"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "홈 화면 위젯",
+      "what": "XCUITest 로 홈 화면 위젯을 다룰 수 없어 보지 못했다",
+      "result": "skip"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "Pro 결제 뒤 잠금 풀림",
+      "what": "실제 결제가 필요해 보지 못했다",
+      "result": "skip"
+    }
+  ]
+}
