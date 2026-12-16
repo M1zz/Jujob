@@ -46,10 +46,9 @@ enum JujobSpec: LeeoAppSpec {
             }))
 
     /// 앞으로 만들 기능 (설정 ▸ 앞으로 만들 기능).
-    /// 새 디자인(노란 말풍선 홈) — 한 번에 바꾸지 않고 먼저 켜 볼 수 있게 둔다.
-    /// 모두에게 낼 때 `.shipped` 로 옮기고 옛 홈(`Legacy…` 파일)을 지운다.
+    /// 새 디자인(노란 말풍선 홈) — 미리 써 보기로 먼저 열었다가 2026.51.1 에 모두에게 냈다.
     static var roadmap: [LeeoRoadmapItem] {[
-        .newDesign(),
+        .newDesign(status: .shipped("2026.51.1")),
         .init(id: "widget.lockscreen", status: .shipped("2026.50.1"),
               title: NSLocalizedString("잠금화면 위젯", comment: "Roadmap item"),
               detail: NSLocalizedString("잠금화면에서도 오늘의 주접을 볼 수 있어요", comment: "Roadmap item detail")),

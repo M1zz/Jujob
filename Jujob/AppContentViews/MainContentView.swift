@@ -22,8 +22,6 @@ enum PresentationType: Identifiable, Hashable {
     case userNameSetting
     case paywall(ProMoment)
     case graduation
-    // 지금 홈(LegacyMainContentView)만 띄우는 것 — 새 디자인을 모두에게 낼 때 함께 지운다
-    case moodSelection
     case tutorial
     case photoPicker
     case fontPicker
@@ -39,25 +37,17 @@ struct MainContentView: View {
     @State private var actionSheet: PresentationType?
     // 아이폰 듀오: 펴면 한쪽에 말풍선, 다른 쪽에 순간 고르기와 단추 (LeeoKit Fold)
     @Environment(\.foldLayout) private var fold
-    /// 설정 ▸ 앞으로 만들 기능의 "새 디자인" 스위치. 꺼져 있으면(기본) 지금 홈을 그린다.
-    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
-        Group {
-            if newDesign {
-                // 접혀 있거나 보통 아이폰이면 한 화면에 다 그린다.
-                FoldSplitView {
-                    VStack(spacing: 0) {
-                        if !fold.isUnfolded { bubblePane }
-                        controls
-                    }
-                    .jujobScreen()
-                } result: {
-                    bubblePane.jujobScreen()
-                }
-            } else {
-                LegacyMainContentView(manager: manager, actionSheet: $actionSheet)
+        // 접혀 있거나 보통 아이폰이면 한 화면에 다 그린다.
+        FoldSplitView {
+            VStack(spacing: 0) {
+                if !fold.isUnfolded { bubblePane }
+                controls
             }
+            .jujobScreen()
+        } result: {
+            bubblePane.jujobScreen()
         }
         .sheet(item: $actionSheet) { item in
             switch item {
@@ -77,8 +67,6 @@ struct MainContentView: View {
                 ProPaywallView(moment: moment)
             case .graduation:
                 ProGraduationSheet().onAppear { pro.markGraduationOffered() }
-            case .moodSelection:
-                LegacyMoodSelectionView(manager: manager)
             case .tutorial:
                 NavigationStack {
                     TutorialContentView().toolbar { CloseToolbarButton() }
@@ -131,7 +119,7 @@ struct MainContentView: View {
         let sheets: [String: PresentationType] = [
             "favorites": .saved(.favorites), "history": .saved(.history),
             "achievements": .achievements, "name": .userNameSetting,
-            "widget": .widgetSetup, "settings": .settings, "mood": .moodSelection,
+            "widget": .widgetSetup, "settings": .settings,
             "paywall": .paywall(.font("Marker Felt")), "paywallStreak": .paywall(.streak)
         ]
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { actionSheet = sheets[screen] }

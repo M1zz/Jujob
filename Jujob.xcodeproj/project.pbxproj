@@ -53,8 +53,6 @@
 		5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000001 /* JujobTheme.swift */; };
 		5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000003 /* WidgetSetupView.swift */; };
 		5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000005 /* SettingsView.swift */; };
-		5C2B0B0A3000000000000008 /* LegacyMainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */; };
-		5C2B0B0A300000000000000A /* LegacyMoodSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */; };
 		5F0B0A1D2E3C4B5A69788702 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */; };
 		8B0ABFB40B6246F2A6ED03E8 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8663D8EF93B74BDA848B7162 /* LeeoKit */; };
 		9345D1355DE512F8B5BCF2A4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */; };
@@ -137,8 +135,6 @@
 		5C2B0B0A3000000000000001 /* JujobTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JujobTheme.swift; sourceTree = "<group>"; };
 		5C2B0B0A3000000000000003 /* WidgetSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSetupView.swift; sourceTree = "<group>"; };
 		5C2B0B0A3000000000000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyMainContentView.swift; sourceTree = "<group>"; };
-		5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyMoodSelectionView.swift; sourceTree = "<group>"; };
 		5E129743ECA5FE243C7ED926 /* JujobUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -318,8 +314,6 @@
 				5C2B0B0A3000000000000005 /* SettingsView.swift */,
 				5C2B0B0A3000000000000003 /* WidgetSetupView.swift */,
 				5C2B0B0A3000000000000001 /* JujobTheme.swift */,
-				5C2B0B0A3000000000000007 /* LegacyMainContentView.swift */,
-				5C2B0B0A3000000000000009 /* LegacyMoodSelectionView.swift */,
 			);
 			path = AppContentViews;
 			sourceTree = "<group>";
@@ -519,8 +513,6 @@
 				5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */,
 				5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */,
 				5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */,
-				5C2B0B0A3000000000000008 /* LegacyMainContentView.swift in Sources */,
-				5C2B0B0A300000000000000A /* LegacyMoodSelectionView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

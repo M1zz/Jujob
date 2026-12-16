@@ -28,7 +28,7 @@ struct SettingsView: View {
                             SettingsRow(icon: "info.circle", title: Text("Tutorial"))
                         }
                         Divider()
-                        // 앞으로 만들 기능 — 새 디자인을 먼저 켜 보는 스위치가 여기 있다 (LeeoKit)
+                        // 앞으로 만들 기능 (LeeoKit)
                         NavigationLink {
                             // 이 화면의 글자색 · 단추 모양을 물려주지 않는다 (LeeoKit 화면은 제 바탕에 제 색으로)
                             LeeoRoadmapView<JujobSpec>()
