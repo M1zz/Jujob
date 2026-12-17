@@ -46,6 +46,15 @@ struct SettingsView: View {
                         } label: {
                             SettingsRow(icon: "square.2.layers.3d", title: Text(LeeoShortcutsText.entry))
                         }
+                        Divider()
+                        // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
+                        NavigationLink {
+                            LeeoFamilyView<JujobSpec>()
+                                .foregroundStyle(.primary)
+                                .buttonStyle(.automatic)
+                        } label: {
+                            SettingsRow(icon: "square.grid.2x2", title: Text(LeeoFamilyText.entry))
+                        }
                     }
                     .padding()
                     .jujobCard()
