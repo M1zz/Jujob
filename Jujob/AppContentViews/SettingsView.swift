@@ -62,6 +62,12 @@ struct SettingsView: View {
                         } label: {
                             SettingsRow(icon: "square.grid.2x2", title: Text(LeeoFamilyText.entry))
                         }
+                        if let url = LeeoShareText.appStoreURL(appStoreID: JujobSpec.appStoreID) {
+                            Divider()
+                            ShareLink(item: url, message: Text(LeeoShareText.message(appName: JujobSpec.displayName))) {
+                                SettingsRow(icon: "square.and.arrow.up", title: Text(LeeoShareText.entry))
+                            }
+                        }
                     }
                     .padding()
                     .jujobCard()
