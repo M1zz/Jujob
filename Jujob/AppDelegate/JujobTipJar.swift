@@ -84,16 +84,22 @@ enum JujobTipMoments {
     }
 }
 
-/// '개발자에게 문의' 묶음에 서는 응원하기 줄. 이 화면에는 내비게이션이 없어 시트로 연다.
+/// 설정 '요금제와 응원' 묶음에 서는 응원하기 줄. 시트로 연다.
 /// 판매 중인 팁이 있어야 선다.
 struct JujobTipJarRow: View {
     @ObservedObject private var tipJar = JujobSpec.tipJar
     @State private var showTipJar = false
+    /// 묶음의 첫 줄이면 위 구분선을 긋지 않는다.
+    private let leadingDivider: Bool
+
+    init(leadingDivider: Bool = true) {
+        self.leadingDivider = leadingDivider
+    }
 
     var body: some View {
         if tipJar.isAvailable {
             VStack(spacing: 20) {
-                Divider()
+                if leadingDivider { Divider() }
                 Button {
                     showTipJar = true
                 } label: {
