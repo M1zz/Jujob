@@ -62,6 +62,15 @@ struct SettingsView: View {
                         } label: {
                             SettingsRow(icon: "square.grid.2x2", title: Text(LeeoFamilyText.entry))
                         }
+                        Divider()
+                        // 내 데이터는 어디에 — 무엇이 어디에 있는지, 개발자에게 보내는 것을 끄는 스위치 (LeeoKit)
+                        NavigationLink {
+                            LeeoDataPromiseView<JujobSpec>()
+                                .foregroundStyle(.primary)
+                                .buttonStyle(.automatic)
+                        } label: {
+                            SettingsRow(icon: "lock.shield", title: Text(LeeoDataPromiseText.entry))
+                        }
                         if let url = LeeoShareText.appStoreURL(appStoreID: JujobSpec.appStoreID) {
                             Divider()
                             ShareLink(item: url, message: Text(LeeoShareText.message(appName: JujobSpec.displayName))) {
