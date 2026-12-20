@@ -29,6 +29,9 @@ struct SettingsView: View {
                             SettingsRow(icon: "person.circle", title: Text("이름 설정"), value: preferences.userName)
                         }
                         Divider()
+                        // 아침마다 주접 한마디 알림 (→ MorningCheer.swift)
+                        MorningCheerRow()
+                        Divider()
                         NavigationLink {
                             TutorialContentView()
                         } label: {

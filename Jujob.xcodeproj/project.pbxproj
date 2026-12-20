@@ -58,6 +58,7 @@
 		9345D1355DE512F8B5BCF2A4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */; };
 		B1140315717828E1DDBF0FC8 /* CheerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */; };
 		E8F725C1805E75ED9E48914B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CABDEAD7C0BA2ED9535C97C7 /* Foundation.framework */; };
+		FA406B64CCC1C1A245FFA6E2 /* MorningCheer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E105D0F819992164C9FF6A0 /* MorningCheer.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -146,6 +147,7 @@
 		5E129743ECA5FE243C7ED926 /* JujobUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		8E105D0F819992164C9FF6A0 /* MorningCheer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MorningCheer.swift; sourceTree = "<group>"; };
 		CABDEAD7C0BA2ED9535C97C7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		CFBDA55839619C4D18B89DAA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CheerIntents.swift; sourceTree = "<group>"; };
@@ -292,6 +294,7 @@
 				581A09BC2A53238E004F2DBA /* WidgetManager.swift */,
 				581A09FF2B6F3400004F2DBA /* UserPreferencesManager.swift */,
 				D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */,
+				8E105D0F819992164C9FF6A0 /* MorningCheer.swift */,
 			);
 			path = Managers;
 			sourceTree = "<group>";
@@ -571,6 +574,7 @@
 				5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */,
 				5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */,
 				5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */,
+				FA406B64CCC1C1A245FFA6E2 /* MorningCheer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -51,6 +51,9 @@ enum JujobSpec: LeeoAppSpec {
     /// 새 디자인(노란 말풍선 홈) — 미리 써 보기로 먼저 열었다가 2026.51.1 에 모두에게 냈다.
     static var roadmap: [LeeoRoadmapItem] {[
         .newDesign(status: .shipped("2026.51.1")),
+        .init(id: "morning.cheer", status: .building,
+              title: NSLocalizedString("아침마다 주접 한마디", comment: "Roadmap item: daily morning compliment notification"),
+              detail: NSLocalizedString("고른 시각에 주접 한마디를 알림으로 보내 드려요", comment: "Roadmap item detail: daily morning compliment notification")),
         .init(id: "widget.lockscreen", status: .shipped("2026.50.1"),
               title: NSLocalizedString("잠금화면 위젯", comment: "Roadmap item"),
               detail: NSLocalizedString("잠금화면에서도 오늘의 주접을 볼 수 있어요", comment: "Roadmap item detail")),
