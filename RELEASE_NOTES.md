@@ -38,31 +38,31 @@ Tell a friend about the app from Settings
 つらい日のための言葉を35個追加しました
 設定から友だちにアプリを紹介できます
 
-### App Store (ru)
+### App Store (Russian)
 
 Каждое утро начинается с тёплого комплимента
 35 новых фраз поддержки для трудных дней
 Расскажите другу о приложении в настройках
 
-### App Store (es)
+### App Store (Spanish)
 
 Empieza la mañana con un cumplido alegre
 35 frases nuevas de consuelo para días duros
 Recomienda la app a un amigo desde Ajustes
 
-### App Store (de)
+### App Store (German)
 
 Jeden Morgen ein aufmunterndes Kompliment
 35 neue tröstende Sätze für schwere Tage
 Empfiehl die App in den Einstellungen weiter
 
-### App Store (fr)
+### App Store (French)
 
 Un compliment joyeux chaque matin
 35 nouvelles phrases réconfortantes
 Recommandez l'app à un ami depuis les réglages
 
-### App Store (it)
+### App Store (Italian)
 
 Ogni mattina un complimento allegro
 35 nuove frasi di conforto per i giorni duri
@@ -74,73 +74,73 @@ Comece a manhã com um elogio animado
 35 novas frases de carinho para dias difíceis
 Indique o app a um amigo nos Ajustes
 
-### App Store (th)
+### App Store (Thai)
 
 เริ่มเช้าด้วยคำชมที่สดใส
 เพิ่มคำปลอบใจ 35 ประโยคสำหรับวันที่เหนื่อย
 แนะนำแอปให้เพื่อนได้จากการตั้งค่า
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Bắt đầu buổi sáng bằng một lời khen vui
 Thêm 35 câu an ủi cho những ngày khó khăn
 Giới thiệu ứng dụng cho bạn bè trong Cài đặt
 
-### App Store (cs)
+### App Store (Czech)
 
 Začněte ráno veselou poklonou
 35 nových povzbudivých vět na těžké dny
 Doporučte aplikaci příteli v nastavení
 
-### App Store (da)
+### App Store (Danish)
 
 Start morgenen med et muntert kompliment
 35 nye trøstende linjer til svære dage
 Anbefal appen til en ven i indstillingerne
 
-### App Store (el)
+### App Store (Greek)
 
 Ξεκινήστε το πρωί με ένα χαρούμενο κομπλιμέντο
 35 νέες φράσεις παρηγοριάς για δύσκολες μέρες
 Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
 
-### App Store (fi)
+### App Store (Finnish)
 
 Aloita aamu iloisella kehulla
 35 uutta lohduttavaa lausetta raskaisiin päiviin
 Suosittele sovellusta ystävälle asetuksista
 
-### App Store (id)
+### App Store (Indonesian)
 
 Awali pagi dengan pujian yang ceria
 35 kalimat penghibur baru untuk hari berat
 Kenalkan aplikasi ke teman lewat Pengaturan
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Start morgenen med et muntert kompliment
 35 nye trøstende linjer for tunge dager
 Tips en venn om appen i innstillingene
 
-### App Store (nl)
+### App Store (Dutch)
 
 Begin je ochtend met een vrolijk compliment
 35 nieuwe troostende zinnen voor zware dagen
 Raad de app aan bij een vriend via Instellingen
 
-### App Store (pl)
+### App Store (Polish)
 
 Zacznij poranek od miłego komplementu
 35 nowych słów otuchy na trudne dni
 Poleć aplikację znajomemu w ustawieniach
 
-### App Store (sv)
+### App Store (Swedish)
 
 Börja morgonen med en glad komplimang
 35 nya tröstande rader för tunga dagar
 Tipsa en vän om appen i inställningarna
 
-### App Store (tr)
+### App Store (Turkish)
 
 Güne neşeli bir iltifatla başlayın
 Zor günler için 35 yeni teselli cümlesi
