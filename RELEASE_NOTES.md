@@ -1,5 +1,151 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+아침마다 주접 한마디로 응원해 드려요
+힘든 날을 위한 위로 문구 35개를 더했어요
+설정에서 친구에게 앱을 소개할 수 있어요
+
+### App Store (en)
+
+Start your morning with a cheerful compliment
+35 new comforting lines for hard days
+Tell a friend about the app from Settings
+
+### App Store (en-GB)
+
+Start your morning with a cheerful compliment
+35 new comforting lines for hard days
+Tell a friend about the app from Settings
+
+### App Store (zh-Hans)
+
+每天早上用一句夸奖为你打气
+新增 35 句安慰话，陪你度过难熬的日子
+可以在设置里把应用推荐给朋友
+
+### App Store (zh-Hant)
+
+每天早上用一句誇獎為你打氣
+新增 35 句安慰話，陪你度過難熬的日子
+可以在設定裡把 App 推薦給朋友
+
+### App Store (ja)
+
+毎朝ほめ言葉ひとつで応援します
+つらい日のための言葉を35個追加しました
+設定から友だちにアプリを紹介できます
+
+### App Store (ru)
+
+Каждое утро начинается с тёплого комплимента
+35 новых фраз поддержки для трудных дней
+Расскажите другу о приложении в настройках
+
+### App Store (es)
+
+Empieza la mañana con un cumplido alegre
+35 frases nuevas de consuelo para días duros
+Recomienda la app a un amigo desde Ajustes
+
+### App Store (de)
+
+Jeden Morgen ein aufmunterndes Kompliment
+35 neue tröstende Sätze für schwere Tage
+Empfiehl die App in den Einstellungen weiter
+
+### App Store (fr)
+
+Un compliment joyeux chaque matin
+35 nouvelles phrases réconfortantes
+Recommandez l'app à un ami depuis les réglages
+
+### App Store (it)
+
+Ogni mattina un complimento allegro
+35 nuove frasi di conforto per i giorni duri
+Consiglia l'app a un amico dalle impostazioni
+
+### App Store (pt-BR)
+
+Comece a manhã com um elogio animado
+35 novas frases de carinho para dias difíceis
+Indique o app a um amigo nos Ajustes
+
+### App Store (th)
+
+เริ่มเช้าด้วยคำชมที่สดใส
+เพิ่มคำปลอบใจ 35 ประโยคสำหรับวันที่เหนื่อย
+แนะนำแอปให้เพื่อนได้จากการตั้งค่า
+
+### App Store (vi)
+
+Bắt đầu buổi sáng bằng một lời khen vui
+Thêm 35 câu an ủi cho những ngày khó khăn
+Giới thiệu ứng dụng cho bạn bè trong Cài đặt
+
+### App Store (cs)
+
+Začněte ráno veselou poklonou
+35 nových povzbudivých vět na těžké dny
+Doporučte aplikaci příteli v nastavení
+
+### App Store (da)
+
+Start morgenen med et muntert kompliment
+35 nye trøstende linjer til svære dage
+Anbefal appen til en ven i indstillingerne
+
+### App Store (el)
+
+Ξεκινήστε το πρωί με ένα χαρούμενο κομπλιμέντο
+35 νέες φράσεις παρηγοριάς για δύσκολες μέρες
+Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
+
+### App Store (fi)
+
+Aloita aamu iloisella kehulla
+35 uutta lohduttavaa lausetta raskaisiin päiviin
+Suosittele sovellusta ystävälle asetuksista
+
+### App Store (id)
+
+Awali pagi dengan pujian yang ceria
+35 kalimat penghibur baru untuk hari berat
+Kenalkan aplikasi ke teman lewat Pengaturan
+
+### App Store (nb)
+
+Start morgenen med et muntert kompliment
+35 nye trøstende linjer for tunge dager
+Tips en venn om appen i innstillingene
+
+### App Store (nl)
+
+Begin je ochtend met een vrolijk compliment
+35 nieuwe troostende zinnen voor zware dagen
+Raad de app aan bij een vriend via Instellingen
+
+### App Store (pl)
+
+Zacznij poranek od miłego komplementu
+35 nowych słów otuchy na trudne dni
+Poleć aplikację znajomemu w ustawieniach
+
+### App Store (sv)
+
+Börja morgonen med en glad komplimang
+35 nya tröstande rader för tunga dagar
+Tipsa en vän om appen i inställningarna
+
+### App Store (tr)
+
+Güne neşeli bir iltifatla başlayın
+Zor günler için 35 yeni teselli cümlesi
+Ayarlardan uygulamayı bir arkadaşınıza önerin
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
