@@ -13,6 +13,8 @@ import LeeoKit
 enum JujobSpec: LeeoAppSpec {
     static let appName = "오늘의 주접"
     static let developerEmail = "leeo@kakao.com"
+    /// App Store 숫자 ID — 친구에게 소개하기 링크 · 리뷰 남기기가 쓴다. 없으면 두 줄이 설정에 서지 않는다.
+    static let appStoreID: String? = "6450839961"
     static let feedback = LeeoFeedbackConfig(
         containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
         appIdentifier: "com.leeo.JuJob"

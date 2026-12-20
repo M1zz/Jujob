@@ -45,7 +45,7 @@ COPY = {
                ("Heart the lines<br>you love", "Keep favorites close and reuse them anytime"),
                ("Never lose<br>a good one", "Every line you've seen is saved in History"),
                ("Show up daily,<br>unlock more", "7, 30 and 100-day streaks and achievements")],
-        header=("Daily Hype", "You deserve<br>way too much praise"),
+        header=("Daily Gush", "You deserve<br>way too much praise"),
         search=("Compliment widget", "Get hyped up<br>all day long", "Over-the-top praise on your Home Screen")),
     "en-GB": dict(
         shots=[("Proper praise,<br>all day long", "A Home Screen widget that gushes over you"),

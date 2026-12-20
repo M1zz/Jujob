@@ -94,6 +94,17 @@ struct SettingsView: View {
                             } label: {
                                 SettingsRow(icon: "envelope.badge", title: Text("피드백 보내기"))
                             }
+                            // 보낸 의견과 개발자의 답장 (LeeoKit) — 보낸 적이 없으면 줄이 없다
+                            if !LeeoFeedbackService(spec: JujobSpec.self).sentFeedback.isEmpty {
+                                Divider()
+                                LeeoSentFeedbackRow<JujobSpec>()
+                            }
+                            if let id = JujobSpec.appStoreID, let url = LeeoReviewRequest.writeReviewURL(appStoreID: id) {
+                                Divider()
+                                Link(destination: url) {
+                                    SettingsRow(icon: "star.bubble", title: Text("리뷰 남기기"))
+                                }
+                            }
                             Divider()
                             Link(destination: URL(string: "mailto:leeo@kakao.com")!) {
                                 SettingsRow(icon: "envelope", title: Text("이메일로 문의하기"))
@@ -139,6 +150,7 @@ struct SettingsRow: View {
                 Text(verbatim: value)
                     .foregroundStyle(JujobTheme.cardSub)
                     .lineLimit(1)
+                    .allowsTightening(true)
             }
             Image(systemName: "chevron.right")
                 .font(.system(size: 13, weight: .semibold))

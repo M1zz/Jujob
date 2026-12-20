@@ -68,7 +68,7 @@ https://m1zz.github.io/Jujob/en/index.html
 
 ### 이름
 
-Daily Hype: Affirmation Widget
+Daily Gush: Affirmation Widget
 
 ### 부제
 
@@ -84,7 +84,7 @@ A friendly voice that cheers you on, way over the top. Put a hype line on your H
 
 ### 설명
 
-Daily Hype is a widget app that piles on the compliments, and then piles on a few more. Every time you glance at your Home Screen, a fresh over-the-top cheer is waiting for you.
+Daily Gush is a widget app that piles on the compliments, and then piles on a few more. Every time you glance at your Home Screen, a fresh over-the-top cheer is waiting for you.
 When your confidence needs a boost, pick a line from 641 hype lines made for mornings, commutes, interviews, tests, rough days, and more.
 
 What you get
@@ -97,10 +97,10 @@ What you get
 Your privacy matters. The app collects no personal information, and things like your name and favorites stay on your device only.
 Bug reports and feature ideas are welcome from the settings screen, by email or Instagram.
 
-Download for free and get all 641 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Hype Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
+Download for free and get all 641 lines, the widget, your name, favorites and streaks. All 13 fonts, background images, your own background and text colors, and line spacing come with Daily Gush Pro (weekly, monthly, yearly or lifetime). If you bought the app before it went free, Pro is already yours.
 
 Subscriptions
-Daily Hype Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings.
+Daily Gush Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://m1zz.github.io/Jujob/en/privacy.html
 

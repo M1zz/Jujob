@@ -61,6 +61,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		7A11C0DE0000000000000006 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 581A098D2A53227A004F2DBA;
+			remoteInfo = Jujob;
+		};
 		120EAA874EB96E62A6F5CE4C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
@@ -92,6 +99,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		7A11C0DE0000000000000001 /* JujobTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0295B9D599EF781A948EE072 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		581A098E2A53227A004F2DBA /* Jujob.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jujob.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		581A09912A53227A004F2DBA /* JujobApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JujobApp.swift; sourceTree = "<group>"; };
@@ -144,6 +152,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		7A11C0DE0000000000000002 /* JujobTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JujobTests;
+			sourceTree = "<group>";
+		};
 		382ABE090645E270DE66580C /* JujobUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -154,6 +167,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		7A11C0DE0000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		025A3FEA6F048F072D7072CE /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -199,6 +219,7 @@
 				581A09A52A5322EB004F2DBA /* Frameworks */,
 				581A098F2A53227A004F2DBA /* Products */,
 				382ABE090645E270DE66580C /* JujobUITests */,
+				7A11C0DE0000000000000002 /* JujobTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -208,6 +229,7 @@
 				581A098E2A53227A004F2DBA /* Jujob.app */,
 				581A09A42A5322EB004F2DBA /* JujobWidgetExtension.appex */,
 				5E129743ECA5FE243C7ED926 /* JujobUITests.xctest */,
+				7A11C0DE0000000000000001 /* JujobTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -321,6 +343,27 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		7A11C0DE0000000000000008 /* JujobTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */;
+			buildPhases = (
+				7A11C0DE0000000000000004 /* Sources */,
+				7A11C0DE0000000000000003 /* Frameworks */,
+				7A11C0DE0000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7A11C0DE0000000000000007 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7A11C0DE0000000000000002 /* JujobTests */,
+			);
+			name = JujobTests;
+			productName = JujobTests;
+			productReference = 7A11C0DE0000000000000001 /* JujobTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		0BE6629E1E8046E115B8482B /* JujobUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6F89103DEFC6482A27DC7D16 /* Build configuration list for PBXNativeTarget "JujobUITests" */;
@@ -441,11 +484,19 @@
 				581A098D2A53227A004F2DBA /* Jujob */,
 				581A09A32A5322EB004F2DBA /* JujobWidgetExtension */,
 				0BE6629E1E8046E115B8482B /* JujobUITests */,
+				7A11C0DE0000000000000008 /* JujobTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		7A11C0DE0000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		581A098C2A53227A004F2DBA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -483,6 +534,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		7A11C0DE0000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		581A098A2A53227A004F2DBA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -540,6 +598,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		7A11C0DE0000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 581A098D2A53227A004F2DBA /* Jujob */;
+			targetProxy = 7A11C0DE0000000000000006 /* PBXContainerItemProxy */;
+		};
 		581A09B32A5322EC004F2DBA /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 581A09A32A5322EB004F2DBA /* JujobWidgetExtension */;
@@ -554,6 +617,40 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		7A11C0DE0000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
+			};
+			name = Debug;
+		};
+		7A11C0DE000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
+			};
+			name = Release;
+		};
 		581A099A2A53227B004F2DBA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 5C1000000000000000000004 /* Version.xcconfig */;
@@ -838,6 +935,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A11C0DE0000000000000009 /* Debug */,
+				7A11C0DE000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		581A09892A53227A004F2DBA /* Build configuration list for PBXProject "Jujob" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -882,7 +988,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.90.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

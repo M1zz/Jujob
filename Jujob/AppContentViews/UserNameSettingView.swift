@@ -23,6 +23,7 @@ struct UserNameSettingView: View {
             }
             .padding()
         }
+        .scrollDismissesKeyboard(.interactively)
         .safeAreaInset(edge: .bottom) {
             SaveButton.padding()
         }
@@ -43,6 +44,9 @@ struct UserNameSettingView: View {
     private var InputSection: some View {
         TextField("이름을 입력하세요", text: $tempName)
             .accessibilityLabel(Text("이름"))
+            // 키보드의 완료로 바로 저장한다
+            .submitLabel(.done)
+            .onSubmit(save)
             .font(.system(.title3))
             .padding()
             .jujobCard(cornerRadius: 12)
@@ -70,11 +74,13 @@ struct UserNameSettingView: View {
         }
     }
 
+    private func save() {
+        preferencesManager.saveUserName(tempName)
+        dismiss()
+    }
+
     private var SaveButton: some View {
-        Button(action: {
-            preferencesManager.saveUserName(tempName)
-            dismiss()
-        }) {
+        Button(action: save) {
             Text("저장하기")
         }
         .buttonStyle(JujobPrimaryButtonStyle())

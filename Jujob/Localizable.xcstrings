@@ -3270,30 +3270,30 @@
         }
       }
     },
-    "100개의 주접을 모두 경험한 당신,\n이제 진정한 마스터예요!" : {
+    "주접을 100개나 경험한 당신,\n이제 진정한 마스터예요!" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You've seen all 100 hype lines,\nso you're a true master now!"
+            "value" : "You've seen 100 hype lines,\nso you're a true master now!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You have seen all 100 gushes,\nso you are a proper master now!"
+            "value" : "You have seen 100 gushes,\nso you are a proper master now!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "100句彩虹屁全看完的你，\n已是货真价实的大师啦！"
+            "value" : "看了100句彩虹屁的你，\n已是货真价实的大师啦！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "100 則彩虹屁全都看過的你，\n已經是貨真價實的大師了！"
+            "value" : "看過 100 則彩虹屁的你，\n已經是貨真價實的大師了！"
           }
         },
         "ja" : {
@@ -3353,49 +3353,49 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všech 100 hlášek máš za sebou,\nty jsi opravdový mistr!"
+            "value" : "Už 100 hlášek máš za sebou,\nty jsi opravdový mistr!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 100 roser er set,\nog nu er du en sand mester!"
+            "value" : "Du har set 100 roser,\nog nu er du en sand mester!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έζησες και τα 100 παινέματα·\nπλέον κατέχεις την τέχνη!"
+            "value" : "Έζησες 100 παινέματα·\nπλέον κατέχεις την τέχνη!"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olet nähnyt kaikki 100 kehua.\nNyt olet oikea mestari!"
+            "value" : "Olet nähnyt jo 100 kehua.\nNyt olet oikea mestari!"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udah 100 pujian lebay kamu lahap habis,\nsekarang kamu resmi jadi master!"
+            "value" : "Udah 100 pujian lebay kamu lahap,\nsekarang kamu resmi jadi master!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 100 skryt er sett,\nså nå er du en ekte mester!"
+            "value" : "Du har sett 100 skryt,\nså nå er du en ekte mester!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 100 hypes gezien, jij\nbent nu een echte meester!"
+            "value" : "Al 100 hypes gezien, jij\nbent nu een echte meester!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystkie 100 peanów za tobą,\nty to już prawdziwy mistrz!"
+            "value" : "Już 100 peanów za tobą,\nty to już prawdziwy mistrz!"
           }
         },
         "sv" : {
@@ -3407,7 +3407,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "100 pohpohu da görmüş sen,\nartık gerçek bir usta!"
+            "value" : "100 pohpoh görmüşsün,\nartık gerçek bir ustasın!"
           }
         }
       }
@@ -4406,12 +4406,12 @@
         }
       }
     },
-    "50개의 주접을 모두 확인한 당신,\n정말 열정적이에요!" : {
+    "주접을 50개나 확인한 당신,\n정말 열정적이에요!" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You've seen all 50 hype lines.\nTalk about dedication!"
+            "value" : "You've already seen 50 hype lines.\nTalk about dedication!"
           }
         },
         "en-GB" : {
@@ -4423,13 +4423,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "50句彩虹屁全部看完，\n你的热情太让人感动啦！"
+            "value" : "已经看了50句彩虹屁，\n你的热情太让人感动啦！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "50 則彩虹屁全都看完的你，\n熱情根本爆表！"
+            "value" : "已經看了 50 則彩虹屁的你，\n熱情根本爆表！"
           }
         },
         "ja" : {
@@ -4453,7 +4453,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 50 Sprüche entdeckt –\ndu bist richtig begeistert dabei!"
+            "value" : "Schon 50 Sprüche entdeckt –\ndu bist richtig begeistert dabei!"
           }
         },
         "fr" : {
@@ -4489,19 +4489,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všech 50 hlášek máš za sebou,\nty to bereš opravdu s chutí!"
+            "value" : "Už 50 hlášek máš za sebou,\nty to bereš opravdu s chutí!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 50 roser er set,\nhvor er du bare dedikeret!"
+            "value" : "Du har allerede set 50 roser,\nhvor er du bare dedikeret!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Είδες και τα 50 παινέματα·\nεσύ έχεις αληθινό πάθος!"
+            "value" : "Είδες ήδη 50 παινέματα·\nεσύ έχεις αληθινό πάθος!"
           }
         },
         "fi" : {
@@ -4513,13 +4513,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udah 50 pujian kamu baca semua,\nsemangat banget kamu!"
+            "value" : "Udah 50 pujian kamu baca,\nsemangat banget kamu!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle 50 skryt er sett,\nså engasjert du er!"
+            "value" : "Du har alt sett 50 skryt,\nså engasjert du er!"
           }
         },
         "nl" : {
@@ -4543,7 +4543,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "50 pohpohu da görmüş sen,\nçok hevesli birisin!"
+            "value" : "50 pohpoh görmüşsün bile,\nçok hevesli birisin!"
           }
         }
       }
@@ -8853,7 +8853,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scroll until you see the app name.\n\"Daily Hype\""
+            "value" : "Scroll until you see the app name.\n\"Daily Gush\""
           }
         },
         "en-GB" : {
@@ -17198,7 +17198,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Daily Hype Pro"
+            "value" : "Daily Gush Pro"
           }
         },
         "en-GB" : {
@@ -17340,7 +17340,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You're using Daily Hype Pro. Thank you!"
+            "value" : "You're using Daily Gush Pro. Thank you!"
           }
         },
         "en-GB" : {
@@ -22601,7 +22601,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Daily Hype Pro for life"
+            "value" : "Daily Gush Pro for life"
           }
         },
         "en-GB" : {
@@ -22743,7 +22743,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscribed to Daily Hype Pro"
+            "value" : "Subscribed to Daily Gush Pro"
           }
         },
         "en-GB" : {
@@ -22885,7 +22885,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Using Daily Hype Pro"
+            "value" : "Using Daily Gush Pro"
           }
         },
         "en-GB" : {
@@ -23879,7 +23879,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See Daily Hype Pro"
+            "value" : "See Daily Gush Pro"
           }
         },
         "en-GB" : {
@@ -24301,144 +24301,144 @@
         }
       }
     },
-    "🔥 %lld일째 주접 중" : {
+    "%lld일째 주접 중" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Day %lld of hype"
+            "value" : "Day %lld of hype"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Day %lld of gushing"
+            "value" : "Day %lld of gushing"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 彩虹屁第 %lld 天"
+            "value" : "彩虹屁第 %lld 天"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 彩虹屁第 %lld 天"
+            "value" : "彩虹屁第 %lld 天"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 ほめちぎり%lld日目"
+            "value" : "ほめちぎり%lld日目"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 День %lld с одами"
+            "value" : "День %lld с одами"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Día %lld de piropos"
+            "value" : "Día %lld de piropos"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Tag %lld im Hype"
+            "value" : "Tag %lld im Hype"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Jour %lld de compliments"
+            "value" : "Jour %lld de compliments"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Giorno %lld di complimenti"
+            "value" : "Giorno %lld di complimenti"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dia %lld de elogios"
+            "value" : "Dia %lld de elogios"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 ชมเว่อร์วันที่ %lld"
+            "value" : "ชมเว่อร์วันที่ %lld"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Ngày %lld được khen"
+            "value" : "Ngày %lld được khen"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 %lld. den s pochvalou"
+            "value" : "%lld. den s pochvalou"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dag %lld med ros"
+            "value" : "Dag %lld med ros"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Μέρα %lld με παινέματα"
+            "value" : "Μέρα %lld με παινέματα"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 %lld. päivä hehkutusta"
+            "value" : "%lld. päivä hehkutusta"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Hari ke-%lld dipuji"
+            "value" : "Hari ke-%lld dipuji"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dag %lld med skryt"
+            "value" : "Dag %lld med skryt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dag %lld vol hype"
+            "value" : "Dag %lld vol hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dzień %lld z peanami"
+            "value" : "Dzień %lld z peanami"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Dag %lld med pepp"
+            "value" : "Dag %lld med pepp"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "🔥 Pohpohta %lld. gün"
+            "value" : "Pohpohta %lld. gün"
           }
         }
       }
@@ -28132,6 +28132,578 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "發送意見回饋"
+          }
+        }
+      }
+    },
+    "리뷰 남기기" : {
+      "comment" : "Settings row: opens the App Store page to write a review",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napsat recenzi"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriv en anmeldelse"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewertung schreiben"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γράψτε κριτική"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write a Review"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write a Review"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escribir una reseña"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirjoita arvio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écrire un avis"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tulis Ulasan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrivi una recensione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レビューを書く"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriv en vurdering"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schrijf een recensie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napisz recenzję"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escrever uma avaliação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Написать отзыв"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriv en recension"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เขียนรีวิว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Değerlendirme Yaz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viết đánh giá"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写评价"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "寫評價"
+          }
+        }
+      }
+    },
+    "복사" : {
+      "comment" : "VoiceOver action on the compliment bubble: copy the compliment",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopírovat"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiér"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αντιγραφή"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopioi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopier"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiuj"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอก"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyala"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sao chép"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷貝"
+          }
+        }
+      }
+    },
+    "하트" : {
+      "comment" : "Voice Control alternative name for the favorite (heart) button",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Srdce"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hjerte"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herz"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Καρδιά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heart"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heart"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corazón"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sydän"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cœur"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hati"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハート"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hjerte"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hartje"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serce"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coração"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сердечко"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hjärta"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หัวใจ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalp"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trái tim"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "爱心"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "愛心"
+          }
+        }
+      }
+    },
+    "공유" : {
+      "comment" : "Voice Control alternative name for the share button",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sdílet"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Del"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teilen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κοινοποίηση"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jaa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bagikan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Condividi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Del"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deel"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udostępnij"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartilhar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paylaş"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chia sẻ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分享"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分享"
           }
         }
       }

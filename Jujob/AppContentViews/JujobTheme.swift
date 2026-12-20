@@ -121,15 +121,20 @@ struct QuoteBubble: View {
     /// 큰 것부터 대 본다. 줄을 쓴 그대로(줄바꿈 한 번) 담을 수 있는 가장 큰 글씨를 고른다.
     var styles: [Font.TextStyle] = [.largeTitle, .title, .title2, .title3]
     private let shape = SpeechBubbleShape()
+    /// 글씨를 키워 쓰는 사람에게는 줄을 지키려 글씨를 줄이지 않는다 — 큰 글씨 그대로 줄을 접는다.
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
+        let keepsSize = typeSize > .large
         ViewThatFits {
-            ForEach(styles, id: \.self) { style in
-                label(style).fixedSize()
+            if !keepsSize {
+                ForEach(styles, id: \.self) { style in
+                    label(style).fixedSize()
+                }
             }
             // 한 줄에 안 들어가는 긴 문구나 큰 글씨 설정이면 줄을 접는다. 그래도 넘치면 말풍선 안에서 스크롤한다.
             ViewThatFits(in: .vertical) {
-                ForEach(styles.suffix(2), id: \.self) { style in
+                ForEach(keepsSize ? styles : Array(styles.suffix(2)), id: \.self) { style in
                     wrapped(style)
                 }
                 ScrollView { wrapped(styles.last ?? .title3) }
@@ -142,6 +147,11 @@ struct QuoteBubble: View {
         .background(JujobTheme.bubble, in: shape)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: text.replacingOccurrences(of: "\n", with: " ")))
+        // 길게 눌러 복사해 메시지로 보낼 수 있게. VoiceOver 에서는 같은 일을 동작으로.
+        .contextMenu {
+            Button { UIPasteboard.general.string = text } label: { Label("복사", systemImage: "doc.on.doc") }
+        }
+        .accessibilityAction(named: Text("복사")) { UIPasteboard.general.string = text }
     }
 
     private func wrapped(_ style: Font.TextStyle) -> some View {

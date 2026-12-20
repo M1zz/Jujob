@@ -74,6 +74,7 @@ struct SavedQuoteCard<Header: View>: View {
                 .font(.system(.title3, design: .rounded, weight: .bold))
                 .foregroundStyle(JujobTheme.plum)
                 .multilineTextAlignment(.leading)
+                .textSelection(.enabled)
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
@@ -126,18 +127,11 @@ struct SavedEmptyState: View {
     let message: LocalizedStringKey
 
     var body: some View {
-        VStack(spacing: 16) {
-            Image(systemName: icon)
-                .font(.system(size: 52))
-                .accessibilityHidden(true)
-            Text(title)
-                .font(.title2.weight(.bold))
+        ContentUnavailableView {
+            Label(title, systemImage: icon)
+        } description: {
             Text(message)
-                .font(.body)
-                .multilineTextAlignment(.center)
         }
         .foregroundStyle(JujobTheme.ink)
-        .padding()
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 }

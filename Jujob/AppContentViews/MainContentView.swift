@@ -37,13 +37,23 @@ struct MainContentView: View {
     @State private var actionSheet: PresentationType?
     // 아이폰 듀오: 펴면 한쪽에 말풍선, 다른 쪽에 순간 고르기와 단추 (LeeoKit Fold)
     @Environment(\.foldLayout) private var fold
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
 
     var body: some View {
         // 접혀 있거나 보통 아이폰이면 한 화면에 다 그린다.
         FoldSplitView {
-            VStack(spacing: 0) {
-                if !fold.isUnfolded { bubblePane }
-                controls
+            // 보통은 한 화면에 꼭 맞고, 글씨를 크게 써서 넘치면 그때만 스크롤한다 (글자가 잘리지 않게).
+            GeometryReader { geometry in
+                ScrollView {
+                    VStack(spacing: 0) {
+                        if !fold.isUnfolded { bubblePane }
+                        controls
+                    }
+                    .frame(minHeight: geometry.size.height)
+                }
+                .scrollBounceBehavior(.basedOnSize)
             }
             .jujobScreen()
         } result: {
@@ -77,6 +87,7 @@ struct MainContentView: View {
                 FontsListView(manager: manager)
             }
         }
+        .presentationDragIndicator(.visible)
         // Spotlight 에서 즐겨찾는 주접을 누르면 즐겨찾기를 연다 (→ CheerIntents.swift)
         .onReceive(JujobRouter.shared.$showFavorites.filter { $0 }) { _ in
             JujobRouter.shared.showFavorites = false
@@ -85,6 +96,10 @@ struct MainContentView: View {
         // 주접을 즐겨찾기에 새로 담은 순간(홈 · 저장함 어디서든) — 리뷰를 물어도 되는 때의 근거 (LeeoKit)
         .onChange(of: preferences.favoriteQuotes.count) { old, new in
             if new > old { LeeoEngagement.shared.registerSignificantEvent() }
+        }
+        // 주접이 바뀌면 VoiceOver 가 새 한마디를 읽어 준다 (말풍선은 그대로 있고 글만 바뀌어 저절로는 안 읽는다).
+        .onChange(of: manager.currentQuote.text) {
+            AccessibilityNotification.Announcement(manager.getCustomizedQuoteText()).post()
         }
         // 페이월은 한 번에 한 곳에서만 뜬다. 위젯 꾸미기가 떠 있으면 그 화면이 제 위에 띄우고, 아니면 여기서 띄운다.
         .onReceive(pro.paywallRequests) { if actionSheet != .widgetSetup { actionSheet = .paywall($0) } }
@@ -134,6 +149,11 @@ struct MainContentView: View {
             topBar
             Spacer(minLength: 8)
             QuoteBubble(text: manager.getCustomizedQuoteText())
+                // VoiceOver 로 말풍선에 머문 채 다음 주접 · 즐겨찾기를 한다 (위아래로 쓸어 고른다).
+                .accessibilityAction(named: Text("주접 한 번 더")) { manager.showAnotherQuote() }
+                .accessibilityAction(named: Text("즐겨찾기")) {
+                    preferences.toggleFavorite(quoteText: manager.currentQuote.text)
+                }
                 .padding(.horizontal, 20)
                 .layoutPriority(1)
             bubbleActions
@@ -143,9 +163,17 @@ struct MainContentView: View {
 
     private var topBar: some View {
         HStack(spacing: 12) {
+            // 불꽃은 꾸밈이라 단추 밖에 둔다 — 단추 글자와 겹치면 대비 점검에서 주황 그림이 글자로 잡힌다.
+            Text(verbatim: "🔥")
+                .font(.headline)
+                .accessibilityHidden(true)
+                .onTapGesture { actionSheet = .achievements }
+                .padding(.trailing, -6)
             Button { actionSheet = .achievements } label: {
                 streakLine
                     .font(.headline)
+                    .contentTransition(.numericText())
+                    .animation(reduceMotion ? nil : .default, value: preferences.dailyStreak.currentStreak)
                     .multilineTextAlignment(.leading)
                     .frame(minHeight: 44)
                     .contentShape(Rectangle())
@@ -167,10 +195,10 @@ struct MainContentView: View {
         .padding(.top, 4)
     }
 
-    /// "🔥 12일째 주접 중". 아직 하루도 쌓이지 않았으면 들어갈 곳의 이름만.
+    /// "12일째 주접 중". 아직 하루도 쌓이지 않았으면 들어갈 곳의 이름만.
     private var streakLine: Text {
         let days = preferences.dailyStreak.currentStreak
-        return days > 0 ? Text("🔥 \(days)일째 주접 중") : Text(verbatim: "🔥 ") + Text("나의 기록")
+        return days > 0 ? Text("\(days)일째 주접 중") : Text("나의 기록")
     }
 
     private var bubbleActions: some View {
@@ -185,7 +213,9 @@ struct MainContentView: View {
                     .contentShape(Rectangle())
             }
             .accessibilityLabel(Text("즐겨찾기"))
+            .accessibilityInputLabels([Text("즐겨찾기"), Text("하트")])
             .accessibilityAddTraits(isFavorite ? .isSelected : [])
+            .sensoryFeedback(.selection, trigger: isFavorite)
             // 이 한마디만 내보내기. 공유 시트에서 클립키보드를 고르면 새 문구로 담긴다.
             ShareLink(item: manager.getCustomizedQuoteText()) {
                 Image(systemName: "square.and.arrow.up")
@@ -194,6 +224,7 @@ struct MainContentView: View {
                     .contentShape(Rectangle())
             }
             .accessibilityLabel(Text("이 주접 공유"))
+            .accessibilityInputLabels([Text("이 주접 공유"), Text("공유")])
         }
         .buttonStyle(.plain)
         .padding(.horizontal, 20)
@@ -210,15 +241,24 @@ struct MainContentView: View {
             VStack(spacing: 8) {
                 Button("주접 한 번 더") { manager.showAnotherQuote() }
                     .buttonStyle(JujobPrimaryButtonStyle())
-                HStack(spacing: 8) {
-                    Button("모아 둔 주접") { actionSheet = .saved(.favorites) }
-                    Button("위젯 꾸미기") { actionSheet = .widgetSetup }
-                }
+                    .accessibilityInputLabels([Text("주접 한 번 더"), Text("다음")])
+                    .sensoryFeedback(.impact(weight: .light), trigger: manager.currentQuote.text)
+                // 큰 글씨면 위아래로 쌓는다.
+                smallButtonLayout { smallButtons }
                 .buttonStyle(JujobSmallButtonStyle())
             }
             .padding(.horizontal, 20)
         }
         .padding(.bottom, 12)
+    }
+
+    private var smallButtonLayout: AnyLayout {
+        typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 8))
+    }
+
+    @ViewBuilder private var smallButtons: some View {
+        Button("모아 둔 주접") { actionSheet = .saved(.favorites) }
+        Button("위젯 꾸미기") { actionSheet = .widgetSetup }
     }
 
     private var momentPicker: some View {
@@ -250,7 +290,13 @@ struct MainContentView: View {
             manager.currentQuoteCategory = category
             manager.showAnotherQuote()
         } label: {
-            Text(verbatim: "\(category.emoji) \(category.displayName)")
+            // 고른 칸은 색으로만 다르다 — 색 없이 구별을 켜면 체크 표시를 붙인다.
+            HStack(spacing: 4) {
+                if selected && differentiateWithoutColor {
+                    Image(systemName: "checkmark").accessibilityHidden(true)
+                }
+                Text(verbatim: "\(category.emoji) \(category.displayName)")
+            }
                 .font(.subheadline.weight(.bold))
                 .foregroundStyle(selected ? JujobTheme.plum : JujobTheme.ink)
                 .padding(.horizontal, 14)

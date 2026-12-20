@@ -7,6 +7,7 @@
 
 import SwiftUI
 import WidgetKit
+import OSLog
 
 /// Main widget view UI
 struct WidgetView: View {
@@ -108,6 +109,8 @@ struct WidgetView_Previews: PreviewProvider {
 
 // MARK: - Timeline entry and provider
 struct Provider: TimelineProvider {
+    private let log = Logger(subsystem: "com.leeo.JuJob", category: "WidgetTimeline")
+
     func placeholder(in context: Context) -> QuoteEntry {
         QuoteEntry(date: Date(), quote: nil)
     }
@@ -121,7 +124,7 @@ struct Provider: TimelineProvider {
         let widgetManager = WidgetManager()
         
         guard let offset = widgetManager.timelineOffset else {
-            print("No Timeline Offset found\n\n")
+            log.error("새로고침 주기가 없어 기본 칸 하나로 그린다")
             completion(Timeline(entries: [QuoteEntry(date: Date(), quote: nil)], policy: .atEnd))
             return
         }
@@ -136,7 +139,7 @@ struct Provider: TimelineProvider {
             entries.append(QuoteEntry(date: currentDate, quote: quote))
             widgetManager.loadNextQuote()
             if AppConfig.showScheduledQuotesLogs {
-                print("==========\nScheduled Quote:\n\(quote.text)\n\nAt Time:\n\(currentDate)\n==========\n\n\n")
+                log.debug("예약된 주접 \(currentDate, privacy: .public): \(quote.text, privacy: .private)")
             }
         }
         

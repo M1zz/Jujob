@@ -101,7 +101,7 @@ struct Achievement: Codable, Identifiable {
             isUnlocked: false,
             unlockedDate: nil,
             specialQuotes: [
-                String(localized: "50개의 주접을 모두 확인한 당신,\n정말 열정적이에요!")
+                String(localized: "주접을 50개나 확인한 당신,\n정말 열정적이에요!")
             ]
         ),
         Achievement(
@@ -112,7 +112,7 @@ struct Achievement: Codable, Identifiable {
             isUnlocked: false,
             unlockedDate: nil,
             specialQuotes: [
-                String(localized: "100개의 주접을 모두 경험한 당신,\n이제 진정한 마스터예요!")
+                String(localized: "주접을 100개나 경험한 당신,\n이제 진정한 마스터예요!")
             ]
         )
     ]
