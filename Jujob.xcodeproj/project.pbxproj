@@ -7,7 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		204D4A8A13C583D78D58A033 /* JujobClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = FA3064F0366A9ED754592E78 /* JujobClip.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		23468FA4E418C7DE54346B77 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CFBDA55839619C4D18B89DAA /* PrivacyInfo.xcprivacy */; };
+		46098A5B02E97274D5C81109 /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46C9ADFC9465C7FA19E13D1 /* ClipInvite.swift */; };
+		48C7BD303B141C28293630BE /* Quotes.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 5C1000000000000000000002 /* Quotes.xcstrings */; };
 		4D62F786B0DA73F75D855703 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0295B9D599EF781A948EE072 /* AppShortcuts.xcstrings */; };
 		581A09922A53227A004F2DBA /* JujobApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09912A53227A004F2DBA /* JujobApp.swift */; };
 		581A09962A53227B004F2DBA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 581A09952A53227B004F2DBA /* Assets.xcassets */; };
@@ -53,28 +56,39 @@
 		5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000001 /* JujobTheme.swift */; };
 		5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000003 /* WidgetSetupView.swift */; };
 		5C2B0B0A3000000000000006 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000005 /* SettingsView.swift */; };
+		5D717EE2C54E3873CDBD3A13 /* CheerGiftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342AAEC88E206B975A5D7564 /* CheerGiftView.swift */; };
 		5F0B0A1D2E3C4B5A69788702 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */; };
 		8B0ABFB40B6246F2A6ED03E8 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8663D8EF93B74BDA848B7162 /* LeeoKit */; };
 		9345D1355DE512F8B5BCF2A4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */; };
+		9B44E3DD1A51EE0BEC5F3024 /* JujobClipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3C37E96AD03228C5428AC1C /* JujobClipApp.swift */; };
+		A6E2A50350DB4164EB981C42 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CABDEAD7C0BA2ED9535C97C7 /* Foundation.framework */; };
 		B1140315717828E1DDBF0FC8 /* CheerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */; };
+		BE39494421C3E20AE99A8D92 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5AFD70A02D65DDAC0CD3E05D /* PrivacyInfo.xcprivacy */; };
+		C41CE119CB83F031451972EA /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46C9ADFC9465C7FA19E13D1 /* ClipInvite.swift */; };
+		C70ADB90ACE3176CDC75351A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 75A140D86B647D93923CC1FC /* Localizable.xcstrings */; };
+		C71BB5026779E9415A8809C1 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EE2BE2A3AC739761C96AD874 /* InfoPlist.xcstrings */; };
+		D5D1EFB9E0FE98F588A3EE12 /* CheerGiftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342AAEC88E206B975A5D7564 /* CheerGiftView.swift */; };
+		D965C0ABBF1A851F4AC7ECC3 /* JujobTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2B0B0A3000000000000001 /* JujobTheme.swift */; };
 		E8F725C1805E75ED9E48914B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CABDEAD7C0BA2ED9535C97C7 /* Foundation.framework */; };
 		FA406B64CCC1C1A245FFA6E2 /* MorningCheer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E105D0F819992164C9FF6A0 /* MorningCheer.swift */; };
+		FB142605E0C6D60050553513 /* QuotesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 581A09BB2A53238E004F2DBA /* QuotesManager.swift */; };
+		FE8C9FA30F0093DDCD9037B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 581A09952A53227B004F2DBA /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		7A11C0DE0000000000000006 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 581A098D2A53227A004F2DBA;
-			remoteInfo = Jujob;
-		};
 		120EAA874EB96E62A6F5CE4C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 581A098D2A53227A004F2DBA;
 			remoteInfo = Jujob;
+		};
+		4757F367E37E92F09320B190 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9BED02621920D90F3953156;
+			remoteInfo = JujobClip;
 		};
 		581A09B22A5322EC004F2DBA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -83,9 +97,27 @@
 			remoteGlobalIDString = 581A09A32A5322EB004F2DBA;
 			remoteInfo = JujobWidgetExtension;
 		};
+		7A11C0DE0000000000000006 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 581A09862A53227A004F2DBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 581A098D2A53227A004F2DBA;
+			remoteInfo = Jujob;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		32CC81B9A6FBE16A7CA1A03B /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				204D4A8A13C583D78D58A033 /* JujobClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		581A09B82A5322EC004F2DBA /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -100,8 +132,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		7A11C0DE0000000000000001 /* JujobTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0295B9D599EF781A948EE072 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		342AAEC88E206B975A5D7564 /* CheerGiftView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CheerGiftView.swift; sourceTree = "<group>"; };
 		581A098E2A53227A004F2DBA /* Jujob.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jujob.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		581A09912A53227A004F2DBA /* JujobApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JujobApp.swift; sourceTree = "<group>"; };
 		581A09952A53227B004F2DBA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -133,6 +165,7 @@
 		581A0A052B6F3403004F2DBA /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
 		581A0A072B6F3404004F2DBA /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
 		581A0A092B6F3405004F2DBA /* UserNameSettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNameSettingView.swift; sourceTree = "<group>"; };
+		5AFD70A02D65DDAC0CD3E05D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		5C1000000000000000000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		5C1000000000000000000002 /* Quotes.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Quotes.xcstrings; sourceTree = "<group>"; };
 		5C1000000000000000000003 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
@@ -146,19 +179,22 @@
 		5C2B0B0A3000000000000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		5E129743ECA5FE243C7ED926 /* JujobUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F0B0A1D2E3C4B5A69788701 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		6FB8CB9113B1B3935DB1BCFE /* JujobClip.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = JujobClip.entitlements; sourceTree = "<group>"; };
+		75A140D86B647D93923CC1FC /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7A11C0DE0000000000000001 /* JujobTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JujobTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7CAEEC32759B24E686448021 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		8E105D0F819992164C9FF6A0 /* MorningCheer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MorningCheer.swift; sourceTree = "<group>"; };
+		B46C9ADFC9465C7FA19E13D1 /* ClipInvite.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipInvite.swift; sourceTree = "<group>"; };
 		CABDEAD7C0BA2ED9535C97C7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		CFBDA55839619C4D18B89DAA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CheerIntents.swift; sourceTree = "<group>"; };
+		E3C37E96AD03228C5428AC1C /* JujobClipApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JujobClipApp.swift; sourceTree = "<group>"; };
+		EE2BE2A3AC739761C96AD874 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		F2B088BEBF5DE7629C1030B3 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FA3064F0366A9ED754592E78 /* JujobClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JujobClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7A11C0DE0000000000000002 /* JujobTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = JujobTests;
-			sourceTree = "<group>";
-		};
 		382ABE090645E270DE66580C /* JujobUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -166,16 +202,16 @@
 			path = JujobUITests;
 			sourceTree = "<group>";
 		};
+		7A11C0DE0000000000000002 /* JujobTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = JujobTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		7A11C0DE0000000000000003 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		025A3FEA6F048F072D7072CE /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -201,6 +237,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A11C0DE0000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C53C157AB1464EE7CBD53C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6E2A50350DB4164EB981C42 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -222,6 +273,7 @@
 				581A098F2A53227A004F2DBA /* Products */,
 				382ABE090645E270DE66580C /* JujobUITests */,
 				7A11C0DE0000000000000002 /* JujobTests */,
+				966D8E59837DB97192C7BD33 /* JujobClip */,
 			);
 			sourceTree = "<group>";
 		};
@@ -232,6 +284,7 @@
 				581A09A42A5322EB004F2DBA /* JujobWidgetExtension.appex */,
 				5E129743ECA5FE243C7ED926 /* JujobUITests.xctest */,
 				7A11C0DE0000000000000001 /* JujobTests.xctest */,
+				FA3064F0366A9ED754592E78 /* JujobClip.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -295,6 +348,7 @@
 				581A09FF2B6F3400004F2DBA /* UserPreferencesManager.swift */,
 				D978FD6BE64D25AB5BAA12BC /* CheerIntents.swift */,
 				8E105D0F819992164C9FF6A0 /* MorningCheer.swift */,
+				B46C9ADFC9465C7FA19E13D1 /* ClipInvite.swift */,
 			);
 			path = Managers;
 			sourceTree = "<group>";
@@ -339,34 +393,28 @@
 				5C2B0B0A3000000000000005 /* SettingsView.swift */,
 				5C2B0B0A3000000000000003 /* WidgetSetupView.swift */,
 				5C2B0B0A3000000000000001 /* JujobTheme.swift */,
+				342AAEC88E206B975A5D7564 /* CheerGiftView.swift */,
 			);
 			path = AppContentViews;
+			sourceTree = "<group>";
+		};
+		966D8E59837DB97192C7BD33 /* JujobClip */ = {
+			isa = PBXGroup;
+			children = (
+				E3C37E96AD03228C5428AC1C /* JujobClipApp.swift */,
+				EE2BE2A3AC739761C96AD874 /* InfoPlist.xcstrings */,
+				75A140D86B647D93923CC1FC /* Localizable.xcstrings */,
+				5AFD70A02D65DDAC0CD3E05D /* PrivacyInfo.xcprivacy */,
+				F2B088BEBF5DE7629C1030B3 /* Info.plist */,
+				6FB8CB9113B1B3935DB1BCFE /* JujobClip.entitlements */,
+			);
+			name = JujobClip;
+			path = JujobClip;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7A11C0DE0000000000000008 /* JujobTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */;
-			buildPhases = (
-				7A11C0DE0000000000000004 /* Sources */,
-				7A11C0DE0000000000000003 /* Frameworks */,
-				7A11C0DE0000000000000005 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				7A11C0DE0000000000000007 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				7A11C0DE0000000000000002 /* JujobTests */,
-			);
-			name = JujobTests;
-			productName = JujobTests;
-			productReference = 7A11C0DE0000000000000001 /* JujobTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
 		0BE6629E1E8046E115B8482B /* JujobUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6F89103DEFC6482A27DC7D16 /* Build configuration list for PBXNativeTarget "JujobUITests" */;
@@ -396,11 +444,13 @@
 				581A098B2A53227A004F2DBA /* Frameworks */,
 				581A098C2A53227A004F2DBA /* Resources */,
 				581A09B82A5322EC004F2DBA /* Embed Foundation Extensions */,
+				32CC81B9A6FBE16A7CA1A03B /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				581A09B32A5322EC004F2DBA /* PBXTargetDependency */,
+				7D812B7A3FB26776696B9A90 /* PBXTargetDependency */,
 			);
 			name = Jujob;
 			packageProductDependencies = (
@@ -426,6 +476,44 @@
 			productName = JujobWidgetExtension;
 			productReference = 581A09A42A5322EB004F2DBA /* JujobWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
+		};
+		7A11C0DE0000000000000008 /* JujobTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */;
+			buildPhases = (
+				7A11C0DE0000000000000004 /* Sources */,
+				7A11C0DE0000000000000003 /* Frameworks */,
+				7A11C0DE0000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7A11C0DE0000000000000007 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7A11C0DE0000000000000002 /* JujobTests */,
+			);
+			name = JujobTests;
+			productName = JujobTests;
+			productReference = 7A11C0DE0000000000000001 /* JujobTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F9BED02621920D90F3953156 /* JujobClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A84A4F176587F2EFCC25036 /* Build configuration list for PBXNativeTarget "JujobClip" */;
+			buildPhases = (
+				314DCE3DE9EF388ECE5CD640 /* Sources */,
+				9C53C157AB1464EE7CBD53C6 /* Frameworks */,
+				FD8E977161ABFDC416056D3D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JujobClip;
+			productName = JujobClip;
+			productReference = FA3064F0366A9ED754592E78 /* JujobClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
 		};
 /* End PBXNativeTarget section */
 
@@ -488,18 +576,12 @@
 				581A09A32A5322EB004F2DBA /* JujobWidgetExtension */,
 				0BE6629E1E8046E115B8482B /* JujobUITests */,
 				7A11C0DE0000000000000008 /* JujobTests */,
+				F9BED02621920D90F3953156 /* JujobClip */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		7A11C0DE0000000000000005 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		581A098C2A53227A004F2DBA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -527,6 +609,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A11C0DE0000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		84D4A0D76B008352657D27DD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -534,13 +623,30 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FD8E977161ABFDC416056D3D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C71BB5026779E9415A8809C1 /* InfoPlist.xcstrings in Resources */,
+				C70ADB90ACE3176CDC75351A /* Localizable.xcstrings in Resources */,
+				BE39494421C3E20AE99A8D92 /* PrivacyInfo.xcprivacy in Resources */,
+				FE8C9FA30F0093DDCD9037B6 /* Assets.xcassets in Resources */,
+				48C7BD303B141C28293630BE /* Quotes.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7A11C0DE0000000000000004 /* Sources */ = {
+		314DCE3DE9EF388ECE5CD640 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9B44E3DD1A51EE0BEC5F3024 /* JujobClipApp.swift in Sources */,
+				C41CE119CB83F031451972EA /* ClipInvite.swift in Sources */,
+				D5D1EFB9E0FE98F588A3EE12 /* CheerGiftView.swift in Sources */,
+				FB142605E0C6D60050553513 /* QuotesManager.swift in Sources */,
+				D965C0ABBF1A851F4AC7ECC3 /* JujobTheme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -575,6 +681,8 @@
 				5C2B0B0A3000000000000004 /* WidgetSetupView.swift in Sources */,
 				5C2B0B0A3000000000000002 /* JujobTheme.swift in Sources */,
 				FA406B64CCC1C1A245FFA6E2 /* MorningCheer.swift in Sources */,
+				46098A5B02E97274D5C81109 /* ClipInvite.swift in Sources */,
+				5D717EE2C54E3873CDBD3A13 /* CheerGiftView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -592,6 +700,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A11C0DE0000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A90428578A77A7B12239DF6A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -602,15 +717,22 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		581A09B32A5322EC004F2DBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 581A09A32A5322EB004F2DBA /* JujobWidgetExtension */;
+			targetProxy = 581A09B22A5322EC004F2DBA /* PBXContainerItemProxy */;
+		};
 		7A11C0DE0000000000000007 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 581A098D2A53227A004F2DBA /* Jujob */;
 			targetProxy = 7A11C0DE0000000000000006 /* PBXContainerItemProxy */;
 		};
-		581A09B32A5322EC004F2DBA /* PBXTargetDependency */ = {
+		7D812B7A3FB26776696B9A90 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 581A09A32A5322EB004F2DBA /* JujobWidgetExtension */;
-			targetProxy = 581A09B22A5322EC004F2DBA /* PBXContainerItemProxy */;
+			name = JujobClip;
+			platformFilter = ios;
+			target = F9BED02621920D90F3953156 /* JujobClip */;
+			targetProxy = 4757F367E37E92F09320B190 /* PBXContainerItemProxy */;
 		};
 		BD44E38A5123FA40E804EE09 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -621,40 +743,6 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		7A11C0DE0000000000000009 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
-				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
-			};
-			name = Debug;
-		};
-		7A11C0DE000000000000000A /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
-				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
-			};
-			name = Release;
-		};
 		581A099A2A53227B004F2DBA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 5C1000000000000000000004 /* Version.xcconfig */;
@@ -901,6 +989,40 @@
 			};
 			name = Release;
 		};
+		7A11C0DE0000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
+			};
+			name = Debug;
+		};
+		7A11C0DE000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jujob.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jujob";
+			};
+			name = Release;
+		};
 		9E6C01A3D9940ACC8B2AA558 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -919,6 +1041,41 @@
 			};
 			name = Release;
 		};
+		CE9E3A06784733FCB83ECF38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5C1000000000000000000004 /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = JujobClip/JujobClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JujobClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "오늘의 주접";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 		E1D78D332FBD1E0BD130B4B5 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -936,14 +1093,50 @@
 			};
 			name = Debug;
 		};
+		E92F73E06F6A2D7FE14528E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5C1000000000000000000004 /* Version.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = JujobClip/JujobClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JujobClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "오늘의 주접";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuJob.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */ = {
+		4A84A4F176587F2EFCC25036 /* Build configuration list for PBXNativeTarget "JujobClip" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7A11C0DE0000000000000009 /* Debug */,
-				7A11C0DE000000000000000A /* Release */,
+				E92F73E06F6A2D7FE14528E2 /* Release */,
+				CE9E3A06784733FCB83ECF38 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -984,6 +1177,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		7A11C0DE000000000000000B /* Build configuration list for PBXNativeTarget "JujobTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A11C0DE0000000000000009 /* Debug */,
+				7A11C0DE000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -992,7 +1194,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.94.0;
+				minimumVersion = 3.95.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

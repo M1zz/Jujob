@@ -78,3 +78,39 @@ final class JujobCoreTests: XCTestCase {
         }
     }
 }
+
+// MARK: - 친구에게 주접 보내기 (앱 클립 링크)
+
+final class ClipInviteTests: XCTestCase {
+    /// 고른 주접과 보낸 이름이 링크를 거쳐 그대로 돌아온다.
+    func testInviteLinkCarriesTheQuoteAndName() throws {
+        let quote = QuotesManager.quotes[41]
+        let invite = try XCTUnwrap(ClipInvite(text: quote.text, from: "민지"))
+        XCTAssertEqual(invite.url.host, "appclip.apple.com")
+        XCTAssertTrue(invite.url.absoluteString.contains("p=com.leeo.JuJob.Clip"))
+        let received = try XCTUnwrap(ClipInvite(url: invite.url))
+        XCTAssertEqual(received, invite)
+        XCTAssertEqual(received.text, quote.text)
+        XCTAssertEqual(received.from, "민지")
+        XCTAssertEqual(ClipInvite(url: ClipInvite(number: 7).url)?.from, nil)
+    }
+
+    /// 남의 주소 · 없는 번호 · 숫자 아닌 값은 버리고, 이름은 한 줄 20자로 줄인다.
+    func testInviteRejectsOddLinks() {
+        let base = "https://appclip.apple.com/id?p=com.leeo.JuJob.Clip"
+        XCTAssertNil(ClipInvite(url: URL(string: "https://example.com/id?q=3")))
+        XCTAssertNil(ClipInvite(url: URL(string: base)))
+        XCTAssertNil(ClipInvite(url: URL(string: base + "&q=0")))
+        XCTAssertNil(ClipInvite(url: URL(string: base + "&q=\(QuotesManager.quotes.count + 1)")))
+        XCTAssertNil(ClipInvite(url: URL(string: base + "&q=abc")))
+        XCTAssertNil(ClipInvite(url: URL(string: base + "&q=00001")))
+        let long = ClipInvite(url: URL(string: base + "&q=3&f=" + String(repeating: "가", count: 50) + "%0A"))
+        XCTAssertEqual(long?.from?.count, 20)
+        XCTAssertNil(ClipInvite(url: URL(string: base + "&q=3&f=%20%20"))?.from)
+    }
+
+    /// 직접 쓴 글처럼 목록에 없는 주접은 링크를 만들지 않는다 (공유 단추만 남는다).
+    func testUnknownTextMakesNoInvite() {
+        XCTAssertNil(ClipInvite(text: "목록에 없는 글"))
+    }
+}

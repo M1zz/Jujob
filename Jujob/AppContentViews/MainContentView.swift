@@ -227,6 +227,17 @@ struct MainContentView: View {
             }
             .accessibilityLabel(Text("이 주접 공유"))
             .accessibilityInputLabels([Text("이 주접 공유"), Text("공유")])
+            // 친구에게 보내기 — 앱 없이 열리는 링크로 이 주접이 간다 (→ ClipInvite.swift)
+            if let invite = ClipInvite(text: quote, from: preferences.userName) {
+                ShareLink(item: invite.url, message: Text("주접 한마디 보내요")) {
+                    Image(systemName: "gift")
+                        .font(.title2)
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
+                }
+                .accessibilityLabel(Text("친구에게 이 주접 보내기"))
+                .accessibilityInputLabels([Text("친구에게 이 주접 보내기"), Text("선물")])
+            }
         }
         .buttonStyle(.plain)
         .padding(.horizontal, 20)

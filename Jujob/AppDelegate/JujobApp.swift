@@ -13,6 +13,8 @@ import LeeoKit
 struct JujobApp: App {
     @StateObject private var manager = WidgetManager()
     @AppStorage(OnboardingView.seenKey) private var hasSeenOnboarding = false
+    /// 친구가 링크로 보낸 주접 (→ ClipInvite.swift)
+    @State private var gift: ClipInvite?
 
     init() {
         // 저장소를 읽기 전에 먼저: 백업 금고(예약된 복원 · 매일/업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
@@ -40,6 +42,18 @@ struct JujobApp: App {
             }
             // 아이폰 듀오: 창 크기로 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다 (LeeoKit Fold).
             .foldAware()
+            // 친구가 보낸 주접 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다. 앱 클립에서 받고 앱을 깔았으면 처음 열 때 꺼낸다.
+            .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+                if let invite = ClipInvite(url: activity.webpageURL) { gift = invite }
+            }
+            .task { if gift == nil { gift = ClipInvite.takeFromClip() } }
+            .sheet(item: $gift) { invite in
+                NavigationStack {
+                    CheerGiftView(invite: invite, replyFrom: UserPreferencesManager.shared.userName)
+                        .toolbar { CloseToolbarButton() }
+                }
+                .presentationDragIndicator(.visible)
+            }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.willResignActiveNotification)) { _ in
                 WidgetCenter.shared.reloadAllTimelines()
             }
