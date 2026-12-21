@@ -55,7 +55,7 @@ enum ProGate: String, CaseIterable {
 // MARK: - 페이월을 띄울 순간
 
 /// 어디서 페이월이 떴는가. 머리 한 줄 · 미리보기 · 비교표 강조 · 기본으로 고를 길이 여기서 정해진다.
-enum ProMoment: Hashable {
+enum ProMoment: Hashable, Identifiable {
     /// 글꼴 목록에서 잠긴 글꼴을 눌렀다. 미리보기를 그 글꼴로 그린다.
     case font(String)
     /// 배경 이미지를 눌렀다.
@@ -66,8 +66,10 @@ enum ProMoment: Hashable {
     case lineSpacing
     /// 7일 연속 기록이 열린 날, 나의 기록의 작은 카드에서.
     case streak
-    /// 위젯 꾸미기 아래 '오늘의 주접 Pro' 줄.
+    /// 위젯 꾸미기 아래 · 설정 맨 위의 '오늘의 주접 Pro' 줄.
     case settings
+
+    var id: Self { self }
 
     /// 비교표에서 강조할 줄.
     var gate: ProGate? {

@@ -101,8 +101,10 @@ struct MainContentView: View {
         .onChange(of: manager.currentQuote.text) {
             AccessibilityNotification.Announcement(manager.getCustomizedQuoteText()).post()
         }
-        // 페이월은 한 번에 한 곳에서만 뜬다. 위젯 꾸미기가 떠 있으면 그 화면이 제 위에 띄우고, 아니면 여기서 띄운다.
-        .onReceive(pro.paywallRequests) { if actionSheet != .widgetSetup { actionSheet = .paywall($0) } }
+        // 페이월은 한 번에 한 곳에서만 뜬다. 위젯 꾸미기 · 설정이 떠 있으면 그 화면이 제 위에 띄우고, 아니면 여기서 띄운다.
+        .onReceive(pro.paywallRequests) {
+            if actionSheet != .widgetSetup, actionSheet != .settings { actionSheet = .paywall($0) }
+        }
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 Pro 요금제를 연다 (LeeoKit).
         .leeoSaleBanner { pro.present(.settings) }
         .onReceive(pro.graduationRequests) { if actionSheet == nil { actionSheet = .graduation } }

@@ -2,7 +2,7 @@
 //  SettingsView.swift
 //  Jujob
 //
-//  설정: 맨 위 요금제와 응원(응원하기 · 선물하기), 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, Siri와 단축어,
+//  설정: 맨 위 요금제와 응원(Pro · 내 회원 카드 · 응원하기 · 선물하기), 이름 설정, 위젯 올리는 방법, 앞으로 만들 기능, Siri와 단축어,
 //  개발자에게 문의(피드백 보내기 · 백업 및 복원 포함).
 //
 
@@ -11,6 +11,9 @@ import LeeoKit
 
 struct SettingsView: View {
     @ObservedObject private var preferences = UserPreferencesManager.shared
+    @ObservedObject private var pro = JujobPro.shared
+    /// 이 시트가 떠 있는 동안의 페이월은 여기 위에 띄운다(위젯 꾸미기와 같은 방식).
+    @State private var paywall: ProMoment?
 
     var body: some View {
         NavigationStack {
@@ -131,6 +134,8 @@ struct SettingsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { CloseToolbarButton() }
         }
+        .sheet(item: $paywall) { ProPaywallView(moment: $0) }
+        .onReceive(pro.paywallRequests) { paywall = $0 }
     }
 }
 
@@ -172,9 +177,12 @@ struct SettingsView_Previews: PreviewProvider {
     }
 }
 
-/// 설정 맨 위 '요금제와 응원' 묶음. 이 설정에는 요금제 줄이 없어 응원하기 · 선물하기 두 줄이다.
+/// 설정 맨 위 '요금제와 응원' 묶음: Pro → 내 회원 카드 → 개발자 응원하기 → 선물하기.
+/// Pro 줄은 아직 Pro 가 아닐 때만, 회원 카드는 등급이 있을 때만(무료 · 응원 전에는 없다) 선다.
 /// 팁 · 선물 상품은 앱이 뜬 뒤에 온다. 엔진을 따로 지켜보고, 설 줄이 하나도 없으면 묶음째 그리지 않는다.
 private struct JujobPlanCard: View {
+    @ObservedObject private var pro = JujobPro.shared
+    @ObservedObject private var membership = LeeoMembership.shared
     @ObservedObject private var tipJar = JujobSpec.tipJar
     @ObservedObject var first: LeeoGiftStore
     @ObservedObject var last: LeeoGiftStore
@@ -185,16 +193,36 @@ private struct JujobPlanCard: View {
     }
 
     var body: some View {
-        if tipJar.isAvailable || hasGift {
+        let showsPro = !pro.hasPro
+        let grade = membership.grade
+        if showsPro || grade != nil || tipJar.isAvailable || hasGift {
             VStack(alignment: .leading, spacing: 10) {
                 Text(LeeoTipText.planSection)
                     .font(.callout.weight(.bold))
                     .accessibilityAddTraits(.isHeader)
                 VStack(spacing: 18) {
+                    // Pro 요금제 - 누르면 페이월(설정 시트 위에 뜬다)
+                    if showsPro {
+                        Button { pro.present(.settings) } label: {
+                            SettingsRow(icon: "sparkles", title: Text("오늘의 주접 Pro"))
+                        }
+                    }
+                    // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급 (LeeoKit)
+                    if let grade {
+                        if showsPro { Divider() }
+                        NavigationLink {
+                            LeeoMemberCardView<JujobSpec>()
+                                .foregroundStyle(.primary)
+                                .buttonStyle(.automatic)
+                        } label: {
+                            SettingsRow(icon: "creditcard.fill", title: Text(LeeoMemberCardText.entry), value: grade.title)
+                        }
+                    }
                     // 개발자 응원하기 - 판매 중인 팁이 있어야 선다
-                    JujobTipJarRow(leadingDivider: false)
+                    JujobTipJarRow(leadingDivider: showsPro || grade != nil)
                     // Pro 선물하기 - 선물 상품이 App Store 에서 와야 선다
-                    JujobGiftRow(first: first, last: last, gifts: gifts, leadingDivider: tipJar.isAvailable)
+                    JujobGiftRow(first: first, last: last, gifts: gifts,
+                                 leadingDivider: showsPro || grade != nil || tipJar.isAvailable)
                 }
                 .padding()
                 .jujobCard()
