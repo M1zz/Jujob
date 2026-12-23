@@ -62,6 +62,12 @@ open class WidgetConfigurator: NSObject {
         }
     }
 
+    /// 켜기만 해도 저장되던 "아침" 을 "아무거나" 로 한 번 돌렸는가 (`WidgetManager.startingCategory`).
+    var categoryDefaultFixed: Bool {
+        set { UserDefaults(suiteName: appGroupId())?.set(newValue, forKey: "categoryDefaultFixed") }
+        get { UserDefaults(suiteName: appGroupId())?.bool(forKey: "categoryDefaultFixed") ?? false }
+    }
+
     /// Refresh interval set by the user
     public var interval: String {
         set {

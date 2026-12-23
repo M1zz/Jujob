@@ -68,7 +68,7 @@ struct OnboardingView: View {
         .preferredColorScheme(.dark)
         .onAppear {
             // 처음이면 오늘의 주접 하나를 받아 둔다 — 첫 기록이자 위젯에 걸릴 주접.
-            if UserPreferencesManager.shared.quoteHistory.isEmpty { manager.loadNextQuote() }
+            if UserPreferencesManager.shared.quoteHistory.isEmpty { manager.showAnotherQuote() }
         }
     }
 
@@ -268,7 +268,7 @@ struct OnboardingView: View {
 
     private func drawNext() {
         hasDrawn = true
-        withAnimation(reduceMotion ? nil : .spring(duration: 0.4)) { manager.loadNextQuote() }
+        withAnimation(reduceMotion ? nil : .spring(duration: 0.4)) { manager.showAnotherQuote() }
     }
 
     private func finish(skipped: Bool) {

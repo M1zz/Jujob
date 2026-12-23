@@ -17,6 +17,30 @@ final class JujobCoreTests: XCTestCase {
         }
     }
 
+    /// 위젯도 쓰는 뽑기: 고른 순간의 주접만, 바로 앞과 다른 것으로 나온다.
+    func testNextQuoteStaysInThePickedMoment() {
+        let manager = WidgetManager()
+        let before = manager.currentQuoteCategory
+        defer { manager.currentQuoteCategory = before }
+        manager.currentQuoteCategory = .tough
+        for _ in 0..<30 {
+            let last = manager.currentQuote.text
+            manager.showAnotherQuote()
+            XCTAssertEqual(manager.currentQuote.category, .tough)
+            XCTAssertNotEqual(manager.currentQuote.text, last)
+        }
+        // 위젯은 따로 뜬 관리자로 읽는다 — 앱에서 고른 순간이 그대로 이어져야 한다.
+        XCTAssertEqual(WidgetManager().currentQuoteCategory, .tough)
+    }
+
+    /// 고른 적 없는 사람의 위젯이 아침 주접만 보여 주지 않는다. 직접 고른 아침은 지킨다.
+    func testUnpickedMomentMeansAnything() {
+        XCTAssertEqual(WidgetManager.startingCategory(stored: nil, defaultsFixed: false), .random)
+        XCTAssertEqual(WidgetManager.startingCategory(stored: "아침", defaultsFixed: false), .random)
+        XCTAssertEqual(WidgetManager.startingCategory(stored: "아침", defaultsFixed: true), .morning)
+        XCTAssertEqual(WidgetManager.startingCategory(stored: "힘들때", defaultsFixed: false), .tough)
+    }
+
     /// 이름을 넣으면 '당신' 자리에 이름이 들어가고, 다른 낱말 속 글자는 건드리지 않는다.
     func testInsertNameReplacesOnlyTheSecondPersonWord() {
         let token = UserPreferencesManager.nameToken

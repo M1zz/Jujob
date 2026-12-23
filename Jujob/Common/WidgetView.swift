@@ -137,7 +137,7 @@ struct Provider: TimelineProvider {
             let quote = widgetManager.currentQuote
             currentDate = Calendar.current.date(byAdding: offset.component, value: offset.value, to: currentDate)!
             entries.append(QuoteEntry(date: currentDate, quote: quote))
-            widgetManager.loadNextQuote()
+            widgetManager.showAnotherQuote()
             if AppConfig.showScheduledQuotesLogs {
                 log.debug("예약된 주접 \(currentDate, privacy: .public): \(quote.text, privacy: .private)")
             }

@@ -66,11 +66,20 @@ class WidgetManager: WidgetConfigurator, ObservableObject {
         selectedTextColor = fontColor
         contentAlignment = horizontalAlignment
         showQuoteAuthor = shouldShowQuoteAuthor
-        currentQuoteCategory = QuoteCategory(rawValue: currentCategoryQuote ?? "") ?? QuoteCategory.allCases.first!
+        currentQuoteCategory = Self.startingCategory(stored: currentCategoryQuote, defaultsFixed: categoryDefaultFixed)
+        categoryDefaultFixed = true
         let quotes = QuotesManager.quotes
         currentQuote = quotes.first(where: { $0.text == currentTextQuote ?? "" }) ?? quotes.first!
     }
     
+    /// 저장된 갈래. 고른 적이 없으면 "아무거나".
+    /// 예전 판은 켜기만 해도 첫 갈래(아침)를 고른 것처럼 저장했다 — 위젯도 이 갈래를 따르므로,
+    /// 그때 저장된 "아침" 은 한 번만 "아무거나" 로 돌린다. 그 뒤의 "아침" 은 사람이 고른 것이다.
+    static func startingCategory(stored: String?, defaultsFixed: Bool) -> QuoteCategory {
+        guard let category = QuoteCategory(rawValue: stored ?? "") else { return .random }
+        return category == .morning && !defaultsFixed ? .random : category
+    }
+
     /// Font for the widget text elements
     @Published public var selectedFont: String = "Arial" {
         didSet {
@@ -107,7 +116,7 @@ class WidgetManager: WidgetConfigurator, ObservableObject {
     }
     
     /// Currently selected quote category
-    @Published public var currentQuoteCategory: QuoteCategory = QuoteCategory.allCases.first! {
+    @Published public var currentQuoteCategory: QuoteCategory = .random {
         didSet {
             currentCategoryQuote = currentQuoteCategory.rawValue
         }
@@ -188,28 +197,13 @@ class WidgetManager: WidgetConfigurator, ObservableObject {
         }
     }
     
-    // MARK: - Load next quote for a given category
-    func loadNextQuote() {
-        let categoryQuotes = QuotesManager.quotes//.filter({ $0.category == currentQuoteCategory })
-        if categoryQuotes.count > 0 {
-            currentQuote = categoryQuotes.randomElement() ?? categoryQuotes[0]
-//            if currentIndex + 1 < categoryQuotes.count {
-//                currentQuote = categoryQuotes[currentIndex + 1]
-//            } else {
-//                currentQuote = categoryQuotes[0]
-//            }
-
-            // 히스토리에 추가 및 스트릭 업데이트
-            preferencesManager.addToHistory(quote: currentQuote)
-        }
-    }
-
-    /// 앱의 "주접 한 번 더" · 순간 고르기: 고른 갈래에서 지금과 다른 주접을 뽑는다 ("아무거나"는 전부에서).
-    /// 위젯 타임라인은 위의 `loadNextQuote()` 를 그대로 쓴다.
+    /// 고른 갈래에서 지금과 다른 주접을 뽑는다 ("아무거나"는 전부에서).
+    /// 앱의 "주접 한 번 더" · 순간 고르기와 위젯 타임라인이 함께 쓴다.
     func showAnotherQuote() {
         let pool = QuotesManager.quotes(in: currentQuoteCategory).filter { $0.text != currentQuote.text }
         guard let next = pool.randomElement() else { return }
         currentQuote = next
+        // 히스토리에 추가 및 스트릭 업데이트
         preferencesManager.addToHistory(quote: next)
     }
 
