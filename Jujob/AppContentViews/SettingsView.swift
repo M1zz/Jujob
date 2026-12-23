@@ -178,7 +178,7 @@ struct SettingsView_Previews: PreviewProvider {
 }
 
 /// 설정 맨 위 '요금제와 응원' 묶음: Pro → 내 회원 카드 → 개발자 응원하기 → 선물하기.
-/// Pro 줄은 아직 Pro 가 아닐 때만, 회원 카드는 등급이 있을 때만(무료 · 응원 전에는 없다) 선다.
+/// Pro 줄은 아직 Pro 가 아닐 때만, 회원 카드는 산 사람에게만 선다.
 /// 팁 · 선물 상품은 앱이 뜬 뒤에 온다. 엔진을 따로 지켜보고, 설 줄이 하나도 없으면 묶음째 그리지 않는다.
 private struct JujobPlanCard: View {
     @ObservedObject private var pro = JujobPro.shared
@@ -207,15 +207,15 @@ private struct JujobPlanCard: View {
                             SettingsRow(icon: "sparkles", title: Text("오늘의 주접 Pro"))
                         }
                     }
-                    // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급 (LeeoKit)
-                    if let grade {
+                    // 내 회원 카드 - 요금제를 산 사람에게만 (LeeoKit)
+                    if grade != nil {
                         if showsPro { Divider() }
                         NavigationLink {
                             LeeoMemberCardView<JujobSpec>()
                                 .foregroundStyle(.primary)
                                 .buttonStyle(.automatic)
                         } label: {
-                            SettingsRow(icon: "creditcard.fill", title: Text(LeeoMemberCardText.entry), value: grade.title)
+                            SettingsRow(icon: "creditcard.fill", title: Text(membership.cardTitle), value: LeeoMemberCardText.entry)
                         }
                     }
                     // 개발자 응원하기 - 판매 중인 팁이 있어야 선다
