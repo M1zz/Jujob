@@ -51,7 +51,7 @@ enum JujobSpec: LeeoAppSpec {
     /// 새 디자인(노란 말풍선 홈) — 미리 써 보기로 먼저 열었다가 2026.51.1 에 모두에게 냈다.
     static var roadmap: [LeeoRoadmapItem] {[
         .newDesign(status: .shipped("2026.51.1")),
-        .init(id: "gift.clip", status: .building,
+        .init(id: "gift.clip", status: .shipped("2026.52.2"),
               title: NSLocalizedString("친구에게 링크로 주접 보내기", comment: "Roadmap item: send a compliment to a friend as a link that opens an App Clip"),
               detail: NSLocalizedString("고른 주접을 링크로 보내면 친구는 앱 없이 바로 받아 보고, 한 번 눌러 돌려줄 수 있어요", comment: "Roadmap item detail: compliment link opens an App Clip")),
         .init(id: "morning.cheer", status: .building,

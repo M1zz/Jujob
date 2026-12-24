@@ -1,5 +1,151 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+위젯이 내가 고른 순간의 주접만 보여 줘요
+앱이 없는 친구에게도 링크로 주접을 보내요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+The widget now sticks to the moment you picked
+Send a cheer by link to friends without the app
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+The widget now sticks to the moment you picked
+Send a cheer by link to friends without the app
+Plus and Pro members get a card in Settings
+
+### App Store (zh-Hans)
+
+小组件只显示你所选时刻的夸夸
+没装应用的朋友也能通过链接收到夸夸
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+小工具只顯示你所選時刻的讚美
+沒裝 App 的朋友也能透過連結收到讚美
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (ja)
+
+ウィジェットが選んだ場面のほめ言葉だけを表示
+アプリがない友だちにもリンクでほめ言葉を送れます
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (Russian)
+
+Виджет показывает похвалу только для вашего случая
+Отправьте похвалу по ссылке другу без приложения
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+El widget respeta el momento que elegiste
+Envía un piropo por enlace a quien no tiene la app
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Das Widget bleibt bei dem Moment, den du wählst
+Komplimente per Link an Freunde ohne die App
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Le widget respecte le moment que vous avez choisi
+Envoyez un compliment par lien, même sans l’app
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Il widget rispetta il momento che hai scelto
+Manda un complimento con un link, anche senza app
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+O widget respeita o momento que você escolheu
+Mande um elogio por link a quem não tem o app
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+วิดเจ็ตแสดงเฉพาะคำชมในช่วงที่คุณเลือก
+ส่งคำชมทางลิงก์ให้เพื่อนที่ไม่มีแอปได้
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Tiện ích chỉ hiện lời khen cho dịp bạn chọn
+Gửi lời khen qua liên kết cho bạn chưa có app
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+Widget se drží chvíle, kterou jste si vybrali
+Pošlete pochvalu odkazem i bez aplikace
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Widgetten holder sig til det øjeblik, du valgte
+Send en kompliment via link, også uden appen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Το widget μένει στη στιγμή που διάλεξες
+Στείλε ένα κομπλιμέντο με σύνδεσμο σε φίλους
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Widget pysyy valitsemassasi hetkessä
+Lähetä kehu linkillä myös ilman appia
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Widget hanya menampilkan pujian untuk momen pilihanmu
+Kirim pujian lewat tautan ke teman tanpa app
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Widgeten holder seg til øyeblikket du valgte
+Send et kompliment via lenke, også uten appen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+De widget houdt zich aan het moment dat je koos
+Stuur een compliment via een link, ook zonder app
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+Widżet trzyma się chwili, którą wybierzesz
+Wyślij komplement linkiem, nawet bez aplikacji
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Widgeten håller sig till stunden du valt
+Skicka en komplimang via länk, även utan appen
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Araç takımı yalnızca seçtiğiniz anı gösterir
+Uygulaması olmayana da bağlantıyla iltifat yollayın
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
