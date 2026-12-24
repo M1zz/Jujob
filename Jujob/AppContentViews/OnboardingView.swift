@@ -131,10 +131,8 @@ struct OnboardingView: View {
                          detail: Text("앱을 열지 않아도 위젯이 새 주접을 보여 줘요"))
                 placeRow(icon: "mic.fill", title: Text("Siri에게 말해요"),
                          detail: Text(verbatim: "“\(Self.siriPhrase)”"))
-                if #available(iOS 18.0, *) {
-                    placeRow(icon: "magnifyingglass", title: Text("검색으로 찾아요"),
-                             detail: Text("즐겨찾기한 주접이 검색에 나와요"))
-                }
+                placeRow(icon: "magnifyingglass", title: Text("검색으로 찾아요"),
+                         detail: Text("즐겨찾기한 주접이 검색에 나와요"))
             }
             .padding(20)
             .frame(maxWidth: .infinity, alignment: .leading)
