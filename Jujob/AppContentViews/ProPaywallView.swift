@@ -495,3 +495,17 @@ struct ProBadge: View {
         .accessibilityLabel(Text("Pro에서 열려요"))
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    /// 비교표의 Pro 줄과 같은 말.
+    static var jujobPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: [
+            .init(icon: "textformat", title: String(localized: "글꼴"), detail: String(localized: "13종")),
+            .init(icon: "photo", title: String(localized: "배경 이미지")),
+            .init(icon: "paintpalette", title: String(localized: "배경 색 · 글자 색"), detail: String(localized: "직접 고르기")),
+            .init(icon: "arrow.up.and.down.text.horizontal", title: String(localized: "행간")),
+        ])
+    }
+}

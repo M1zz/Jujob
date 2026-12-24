@@ -182,7 +182,6 @@ struct SettingsView_Previews: PreviewProvider {
 /// 팁 · 선물 상품은 앱이 뜬 뒤에 온다. 엔진을 따로 지켜보고, 설 줄이 하나도 없으면 묶음째 그리지 않는다.
 private struct JujobPlanCard: View {
     @ObservedObject private var pro = JujobPro.shared
-    @ObservedObject private var membership = LeeoMembership.shared
     @ObservedObject private var tipJar = JujobSpec.tipJar
     @ObservedObject var first: LeeoGiftStore
     @ObservedObject var last: LeeoGiftStore
@@ -194,8 +193,8 @@ private struct JujobPlanCard: View {
 
     var body: some View {
         let showsPro = !pro.hasPro
-        let grade = membership.grade
-        if showsPro || grade != nil || tipJar.isAvailable || hasGift {
+        let plan: LeeoPlan? = pro.hasPro ? .jujobPro : nil
+        if showsPro || plan != nil || tipJar.isAvailable || hasGift {
             VStack(alignment: .leading, spacing: 10) {
                 Text(LeeoTipText.planSection)
                     .font(.callout.weight(.bold))
@@ -208,21 +207,21 @@ private struct JujobPlanCard: View {
                         }
                     }
                     // 내 회원 카드 - 요금제를 산 사람에게만 (LeeoKit)
-                    if grade != nil {
+                    if let plan {
                         if showsPro { Divider() }
                         NavigationLink {
-                            LeeoMemberCardView<JujobSpec>()
+                            LeeoMemberCardView<JujobSpec>(plan) { ProPaywallView(moment: .settings) }
                                 .foregroundStyle(.primary)
                                 .buttonStyle(.automatic)
                         } label: {
-                            SettingsRow(icon: "creditcard.fill", title: Text(membership.cardTitle), value: LeeoMemberCardText.entry)
+                            SettingsRow(icon: "creditcard.fill", title: Text(verbatim: plan.name), value: LeeoMemberCardText.entry)
                         }
                     }
                     // 개발자 응원하기 - 판매 중인 팁이 있어야 선다
-                    JujobTipJarRow(leadingDivider: showsPro || grade != nil)
+                    JujobTipJarRow(leadingDivider: showsPro || plan != nil)
                     // Pro 선물하기 - 선물 상품이 App Store 에서 와야 선다
                     JujobGiftRow(first: first, last: last, gifts: gifts,
-                                 leadingDivider: showsPro || grade != nil || tipJar.isAvailable)
+                                 leadingDivider: showsPro || plan != nil || tipJar.isAvailable)
                 }
                 .padding()
                 .jujobCard()
