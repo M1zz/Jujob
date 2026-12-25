@@ -14937,7 +14937,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przytrzymaj ekran początkowy, aż ikony zaczną drżeć, i stuknij ➕ w górnym rogu."
+            "value" : "Przytrzymaj ekran główny, aż ikony zaczną drżeć, i stuknij ➕ w górnym rogu."
           }
         },
         "sv" : {
@@ -15079,7 +15079,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dotknij i przytrzymaj puste miejsce na ekranie początkowym"
+            "value" : "Dotknij i przytrzymaj puste miejsce na ekranie głównym"
           }
         },
         "sv" : {
@@ -15221,7 +15221,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dodaj na ekran początkowy lub ekran blokady i dostawaj codziennie"
+            "value" : "Dodaj na ekran główny lub ekran blokady i dostawaj codziennie"
           }
         },
         "sv" : {
@@ -17886,7 +17886,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet z peanami dopasowany do twojego ekranu początkowego. Wybierz rocznie albo na zawsze."
+            "value" : "Widżet z peanami dopasowany do twojego ekranu głównego. Wybierz rocznie albo na zawsze."
           }
         },
         "sv" : {
