@@ -54,7 +54,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Demandez à Siri"
+            "value" : "Demande à Siri"
           }
         },
         "it" : {
@@ -148,7 +148,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Find “%@” and add the size you like"
+            "value" : "Find \"%@\" and add the size you like"
           }
         },
         "en-GB" : {
@@ -456,7 +456,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用搜尋找到"
+            "value" : "用搜尋來找"
           }
         },
         "ru" : {
@@ -480,7 +480,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Retrouvez-les dans la recherche"
+            "value" : "Retrouve-les dans la recherche"
           }
         },
         "it" : {
@@ -716,7 +716,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome! Today’s hype is here"
+            "value" : "Welcome! Today's hype is here"
           }
         },
         "en-GB" : {
@@ -794,7 +794,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vítej! Dnešní pochvala je tady"
+            "value" : "Vítej! Dnešní hláška je tady"
           }
         },
         "da" : {
@@ -858,13 +858,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Just three taps. It’s fine to do it later, too."
+            "value" : "Just three taps. It's fine to do it later, too."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Just three taps. It’s fine to do it later, too."
+            "value" : "Just three taps. It's fine to do it later, too."
           }
         },
         "ja" : {
@@ -900,7 +900,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nur drei Tipps. Du kannst es auch später machen."
+            "value" : "Dreimal tippen genügt. Du kannst es auch später machen."
           }
         },
         "fr" : {
@@ -1220,7 +1220,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pochvala si tě najde i mimo aplikaci"
+            "value" : "Hláška si tě najde i mimo aplikaci"
           }
         },
         "da" : {
@@ -1238,13 +1238,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hehkutus löytää sinut apin ulkopuoleltakin"
+            "value" : "Hehkutus löytää sinut sovelluksen ulkopuoleltakin"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pujian menemuimu di luar app juga"
+            "value" : "Pujian menemuimu di luar aplikasi juga"
           }
         },
         "nb" : {
@@ -1284,7 +1284,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget ukáže novou pochvalu, aniž bys otevíral aplikaci"
+            "value" : "Widget ukáže novou hlášku i bez otevření aplikace"
           }
         },
         "da" : {
@@ -1326,7 +1326,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget näyttää uuden hehkutuksen avaamatta sovellusta"
+            "value" : "Widgetti näyttää uuden kehun avaamatta sovellusta"
           }
         },
         "fr" : {
@@ -1380,7 +1380,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Виджет покажет новую оду, даже не открывая приложение"
+            "value" : "Виджет покажет новую оду, даже если не открывать приложение"
           }
         },
         "sv" : {
@@ -1398,13 +1398,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uygulamayı açmadan widget yeni pohpohlar gösterir"
+            "value" : "Uygulamayı açmadan araç takımı yeni pohpohlar gösterir"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget hiện lời khen mới mà không cần mở ứng dụng"
+            "value" : "Tiện ích hiện lời khen mới mà không cần mở ứng dụng"
           }
         },
         "zh-Hans" : {
@@ -1426,7 +1426,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You don’t have to open the app. Your hype comes to you."
+            "value" : "You don't have to open the app. Your hype comes to you."
           }
         },
         "en-GB" : {
@@ -1504,13 +1504,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aplikaci nemusíš otevírat. Pochvala přijde za tebou."
+            "value" : "Aplikaci nemusíš otevírat. Hláška přijde za tebou."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du behøver ikke åbne appen. Rosen kommer til dig."
+            "value" : "Du behøver ikke åbne appen. Komplimenterne kommer til dig."
           }
         },
         "el" : {
@@ -1522,13 +1522,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appia ei tarvitse avata. Hehkutus tulee luoksesi."
+            "value" : "Sovellusta ei tarvitse avata. Hehkutus tulee luoksesi."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tak perlu buka app. Pujian yang datang kepadamu."
+            "value" : "Tak perlu buka aplikasi. Pujian yang datang kepadamu."
           }
         },
         "nb" : {
@@ -1568,7 +1568,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvoje dnešní pochvala"
+            "value" : "Tvoje dnešní hláška"
           }
         },
         "da" : {
@@ -1592,7 +1592,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Here’s your hype for today"
+            "value" : "Here's your hype for today"
           }
         },
         "en-GB" : {
@@ -1876,7 +1876,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "點一下上方角落的「編輯」或「+」，進入加入小工具"
+            "value" : "點一下上方角落的「編輯」或「+」，前往「加入小工具」"
           }
         },
         "ru" : {
@@ -1894,7 +1894,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe oben in der Ecke auf „Bearbeiten“ oder „+“ und dann auf Widget hinzufügen"
+            "value" : "Tippe oben in der Ecke auf „Bearbeiten“ oder „+“ und dann auf „Widget hinzufügen“"
           }
         },
         "fr" : {
@@ -2066,7 +2066,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget màn hình khóa"
+            "value" : "Tiện ích màn hình khóa"
           }
         },
         "cs" : {
@@ -2090,7 +2090,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lukitun näytön widget"
+            "value" : "Lukitun näytön widgetti"
           }
         },
         "id" : {
@@ -2126,7 +2126,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kilit Ekranı widget’ı"
+            "value" : "Kilit Ekranı araç takımı"
           }
         }
       }
@@ -2136,7 +2136,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See today’s hype right on your Lock Screen"
+            "value" : "See today's hype right on your Lock Screen"
           }
         },
         "en-GB" : {
@@ -2356,13 +2356,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pochvala je jedna přehnaně milá věta, která ti zvedne náladu. Klepni na kartu a přijde další."
+            "value" : "Hláška je jedna přehnaně milá věta, která ti zvedne náladu. Klepni na kartu a přijde další."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ros er én herligt overdreven sætning, der løfter dit humør. Tryk på kortet for at få en ny."
+            "value" : "Dagens ros er én herligt overdreven sætning, der løfter dit humør. Tryk på kortet for at få en ny."
           }
         },
         "el" : {
@@ -2410,7 +2410,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pohpoh, moralini yükselten abartılı bir cümledir. Başka biri için karta dokun."
+            "value" : "Pohpoh, moralini yükselten abartılı bir cümledir. Başka bir pohpoh için karta dokun."
           }
         }
       }
@@ -2486,7 +2486,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำชมที่ชื่นชอบจะแสดงในการค้นหา"
+            "value" : "คำชมในรายการโปรดจะแสดงในการค้นหา"
           }
         },
         "vi" : {
@@ -2498,13 +2498,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oblíbené pochvaly se zobrazí ve vyhledávání"
+            "value" : "Oblíbené hlášky se zobrazí ve vyhledávání"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Din yndlingsros dukker op i Søg"
+            "value" : "Dine yndlingskomplimenter dukker op i Søg"
           }
         },
         "el" : {
@@ -2562,13 +2562,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oblíbená pochvala"
+            "value" : "Oblíbená hláška"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yndlingsopmuntring"
+            "value" : "Yndlingskompliment"
           }
         },
         "de" : {
@@ -2580,13 +2580,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αγαπημένο κομπλιμέντο"
+            "value" : "Αγαπημένο παίνεμα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favorite Cheer"
+            "value" : "Favorite Hype"
           }
         },
         "en-GB" : {
@@ -2634,19 +2634,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favorittoppmuntring"
+            "value" : "Favorittskryt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favoriete opkikker"
+            "value" : "Favoriete hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ulubiony komplement"
+            "value" : "Ulubiony pean"
           }
         },
         "pt-BR" : {
@@ -2658,7 +2658,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Любимый комплимент"
+            "value" : "Избранная ода"
           }
         },
         "sv" : {
@@ -2670,13 +2670,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำชมที่ชอบ"
+            "value" : "คำชมโปรด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favori iltifat"
+            "value" : "Favori pohpoh"
           }
         },
         "vi" : {
@@ -2688,13 +2688,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "收藏的夸夸"
+            "value" : "收藏的彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "收藏的誇誇"
+            "value" : "收藏的彩虹屁"
           }
         }
       }
@@ -2704,13 +2704,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevřít oblíbenou pochvalu"
+            "value" : "Otevřít oblíbenou hlášku"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åbn yndlingsopmuntring"
+            "value" : "Åbn yndlingskompliment"
           }
         },
         "de" : {
@@ -2722,13 +2722,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Άνοιγμα αγαπημένου κομπλιμέντου"
+            "value" : "Άνοιγμα αγαπημένου παινέματος"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Favorite Cheer"
+            "value" : "Open Favorite Hype"
           }
         },
         "en-GB" : {
@@ -2776,19 +2776,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åpne favorittoppmuntring"
+            "value" : "Åpne favorittskryt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favoriete opkikker openen"
+            "value" : "Favoriete hype openen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwórz ulubiony komplement"
+            "value" : "Otwórz ulubiony pean"
           }
         },
         "pt-BR" : {
@@ -2800,7 +2800,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыть любимый комплимент"
+            "value" : "Открыть избранную оду"
           }
         },
         "sv" : {
@@ -2812,13 +2812,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดคำชมที่ชอบ"
+            "value" : "เปิดคำชมโปรด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favori iltifatı aç"
+            "value" : "Favori pohpohu aç"
           }
         },
         "vi" : {
@@ -2830,13 +2830,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打开收藏的夸夸"
+            "value" : "打开收藏的彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打開收藏的誇誇"
+            "value" : "打開收藏的彩虹屁"
           }
         }
       }
@@ -2846,13 +2846,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevře uložené pochvaly v aplikaci."
+            "value" : "Otevře uložené hlášky v aplikaci."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åbner dine gemte opmuntringer i appen."
+            "value" : "Åbner dine gemte komplimenter i appen."
           }
         },
         "de" : {
@@ -2864,13 +2864,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ανοίγει στην εφαρμογή τα κομπλιμέντα που αποθηκεύσατε."
+            "value" : "Ανοίγει στην εφαρμογή τα παινέματα που έχεις στα Αγαπημένα."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opens your saved cheers in the app."
+            "value" : "Opens your favorite hype in the app."
           }
         },
         "en-GB" : {
@@ -2894,19 +2894,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvre vos compliments favoris dans l’app."
+            "value" : "Ouvre tes compliments favoris dans l’app."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Membuka pujian yang Anda simpan di aplikasi."
+            "value" : "Membuka pujian favoritmu di aplikasi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apre nell’app i complimenti che hai salvato."
+            "value" : "Apre nell’app i tuoi complimenti preferiti."
           }
         },
         "ja" : {
@@ -2918,19 +2918,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åpner de lagrede oppmuntringene dine i appen."
+            "value" : "Åpner favorittskrytet ditt i appen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opent je bewaarde opkikkers in de app."
+            "value" : "Opent je bewaarde hypes in de app."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwiera zapisane komplementy w aplikacji."
+            "value" : "Otwiera zapisane peany w aplikacji."
           }
         },
         "pt-BR" : {
@@ -2942,25 +2942,25 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открывает сохранённые комплименты в приложении."
+            "value" : "Открывает избранные оды в приложении."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öppnar dina sparade pepptexter i appen."
+            "value" : "Öppnar dina sparade pepp i appen."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดคำชมที่คุณบันทึกไว้ในแอป"
+            "value" : "เปิดคำชมในรายการโปรดในแอป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaydettiğiniz iltifatları uygulamada açar."
+            "value" : "Favori pohpohlarını uygulamada açar."
           }
         },
         "vi" : {
@@ -2972,13 +2972,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在应用中打开你收藏的夸夸。"
+            "value" : "在 App 中打开你收藏的彩虹屁。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 App 中打開你收藏的誇誇。"
+            "value" : "在 App 中打開你收藏的彩虹屁。"
           }
         }
       }
@@ -2988,13 +2988,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oblíbená pochvala, která se otevře"
+            "value" : "Oblíbená hláška, která se otevře"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yndlingsopmuntringen, der skal åbnes"
+            "value" : "Den yndlingskompliment, der skal åbnes"
           }
         },
         "de" : {
@@ -3006,13 +3006,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το αγαπημένο κομπλιμέντο που θα ανοίξει"
+            "value" : "Το αγαπημένο παίνεμα που θα ανοίξει"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The favorite cheer to open"
+            "value" : "The favorite hype to open"
           }
         },
         "en-GB" : {
@@ -3060,19 +3060,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Favorittoppmuntringen som skal åpnes"
+            "value" : "Favorittskrytet som skal åpnes"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De favoriete opkikker die je wilt openen"
+            "value" : "De favoriete hype die je wilt openen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ulubiony komplement do otwarcia"
+            "value" : "Ulubiony pean do otwarcia"
           }
         },
         "pt-BR" : {
@@ -3084,7 +3084,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Любимый комплимент, который нужно открыть"
+            "value" : "Избранная ода, которую нужно открыть"
           }
         },
         "sv" : {
@@ -3096,13 +3096,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำชมที่ชอบที่จะเปิด"
+            "value" : "คำชมโปรดที่จะเปิด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Açılacak favori iltifat"
+            "value" : "Açılacak favori pohpoh"
           }
         },
         "vi" : {
@@ -3114,13 +3114,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要打开的收藏夸夸"
+            "value" : "要打开的收藏彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要打開的收藏誇誇"
+            "value" : "要打開的收藏彩虹屁"
           }
         }
       }
@@ -3275,7 +3275,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You've seen 100 hype lines,\nso you're a true master now!"
+            "value" : "You've seen 100 hype lines.\nThat makes you a true master!"
           }
         },
         "en-GB" : {
@@ -3311,19 +3311,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya has vivido 100 piropos locos.\nTú, maestro o maestra total."
+            "value" : "Ya has vivido 100 piropos locos.\nTú ya tienes maestría total."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "100 Hype-Sprüche entdeckt,\ndu bist jetzt ein echter Meister!"
+            "value" : "100 Hype-Sprüche entdeckt,\ndas ist echte Meisterklasse!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "100 compliments dévorés,\ntu es devenu un vrai maître !"
+            "value" : "100 compliments dévorés,\ntu entres au rang des vrais maîtres !"
           }
         },
         "it" : {
@@ -3353,13 +3353,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Už 100 hlášek máš za sebou,\nty jsi opravdový mistr!"
+            "value" : "Už 100 hlášek máš za sebou,\nty to umíš mistrovsky!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du har set 100 roser,\nog nu er du en sand mester!"
+            "value" : "Du har set 100 komplimenter,\nog nu er du en sand mester!"
           }
         },
         "el" : {
@@ -3395,7 +3395,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Już 100 peanów za tobą,\nty to już prawdziwy mistrz!"
+            "value" : "Już 100 peanów za tobą,\nty to już prawdziwa klasa mistrzowska!"
           }
         },
         "sv" : {
@@ -3489,7 +3489,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã xem khen lố 100 ngày liên tiếp!"
+            "value" : "Đã xem lời khen lố 100 ngày liên tiếp!"
           }
         },
         "cs" : {
@@ -3673,7 +3673,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Het wonder van 100 dagen! Door jij\nis de wereld een beetje veranderd!"
+            "value" : "Het wonder van 100 dagen! Omdat jij\nvolhield, is de wereld een beetje veranderd!"
           }
         },
         "pl" : {
@@ -4199,7 +4199,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã xem khen lố 30 ngày liên tiếp!"
+            "value" : "Đã xem lời khen lố 30 ngày liên tiếp!"
           }
         },
         "cs" : {
@@ -4299,7 +4299,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Целых 30 дней ты с нами —\nты лучший!"
+            "value" : "Целых 30 дней ты с нами —\nты лучше всех!"
           }
         },
         "es" : {
@@ -4329,7 +4329,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "30 dias firme e forte por aqui,\nvocê é o melhor!"
+            "value" : "30 dias firme e forte por aqui,\nvocê é demais!"
           }
         },
         "th" : {
@@ -4495,7 +4495,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du har allerede set 50 roser,\nhvor er du bare dedikeret!"
+            "value" : "Du har allerede set 50 komplimenter,\nhvor er du bare dedikeret!"
           }
         },
         "el" : {
@@ -4531,7 +4531,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "50 peanów odhaczone,\nty to prawdziwy zapaleniec!"
+            "value" : "50 peanów odhaczone,\nty to prawdziwy wulkan zapału!"
           }
         },
         "sv" : {
@@ -4767,7 +4767,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã xem khen lố 7 ngày liên tiếp!"
+            "value" : "Đã xem lời khen lố 7 ngày liên tiếp!"
           }
         },
         "cs" : {
@@ -4991,7 +4991,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Restore Purchases"
+            "value" : "Restore purchases"
           }
         },
         "zh-Hans" : {
@@ -5972,7 +5972,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hubungi Developer"
+            "value" : "Hubungi Pengembang"
           }
         },
         "nb" : {
@@ -6138,7 +6138,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gradientfärg"
+            "value" : "Övertoningsfärg"
           }
         },
         "tr" : {
@@ -6961,7 +6961,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sinä olet täysin\narvokas ihminen!"
+            "value" : "Sinä olet arvokas\njuuri tuollaisena!"
           }
         },
         "id" : {
@@ -6973,7 +6973,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du er god nok\nog verdt hele greia!"
+            "value" : "Du er god nok\nog verdt all verdens skryt!"
           }
         },
         "nl" : {
@@ -7061,7 +7061,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prima del date"
+            "value" : "Prima dell'appuntamento"
           }
         },
         "pt-BR" : {
@@ -7475,7 +7475,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vorm Interview"
+            "value" : "Vorm Bewerbungsgespräch"
           }
         },
         "fr" : {
@@ -7547,7 +7547,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sollicitatie"
+            "value" : "Voor de sollicitatie"
           }
         },
         "pl" : {
@@ -8475,7 +8475,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fréquence de rafraîchissement"
+            "value" : "Fréquence d'actualisation"
           }
         },
         "it" : {
@@ -8493,7 +8493,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "รอบการรีเฟรช"
+            "value" : "ความถี่การรีเฟรช"
           }
         },
         "vi" : {
@@ -8529,7 +8529,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Interval Refresh"
+            "value" : "Interval Muat Ulang"
           }
         },
         "nb" : {
@@ -8865,7 +8865,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向下滑动，直到看到应用名称\n“今日彩虹屁”"
+            "value" : "向下滑动，直到看到 App 名称\n“今日彩虹屁”"
           }
         },
         "zh-Hant" : {
@@ -8889,19 +8889,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desplázate hasta encontrar la app.\n\"Piropo del Día\""
+            "value" : "Desplázate hasta encontrar la app.\n«Piropo del Día»"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scrolle, bis der App-Name erscheint.\n\"Hype des Tages\""
+            "value" : "Scrolle, bis der App-Name erscheint.\n„Hype des Tages“"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fais défiler jusqu'au nom de l'app.\n\"Trop Fan de Toi\""
+            "value" : "Fais défiler jusqu'au nom de l'app.\n« Trop Fan de Toi »"
           }
         },
         "it" : {
@@ -8913,7 +8913,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Role até achar o nome do app.\n\"Elogio Exagerado\""
+            "value" : "Role até achar o nome do app.\n“Elogio Exagerado”"
           }
         },
         "th" : {
@@ -8931,7 +8931,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posouvej, dokud neuvidíš název aplikace.\n\"Pochvala dne\""
+            "value" : "Posouvej, dokud neuvidíš název aplikace.\n„Pochvala dne“"
           }
         },
         "da" : {
@@ -8949,7 +8949,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selaa, kunnes sovelluksen nimi löytyy.\n\"Päivän hehkutus\""
+            "value" : "Selaa, kunnes sovelluksen nimi löytyy.\n”Päivän hehkutus”"
           }
         },
         "id" : {
@@ -8961,7 +8961,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bla til du finner appnavnet.\n\"Dagens skryt\""
+            "value" : "Bla til du finner appnavnet.\n«Dagens skryt»"
           }
         },
         "nl" : {
@@ -8973,19 +8973,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przewiń, aż zobaczysz nazwę aplikacji.\n\"Dzienna Dawka Peanów\""
+            "value" : "Przewiń, aż zobaczysz nazwę aplikacji.\n„Dzienna Dawka Peanów”"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scrolla tills appens namn dyker upp.\n\"Dagens Pepp\""
+            "value" : "Scrolla tills appens namn dyker upp.\n”Dagens Pepp”"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uygulama adını görene kadar kaydırın.\n\"Günün Pohpohu\""
+            "value" : "Uygulama adını görene kadar kaydır.\n\"Günün Pohpohu\""
           }
         }
       }
@@ -9197,7 +9197,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hoje também, sendo você,\né o melhor que há!"
+            "value" : "Hoje, de novo, seja você:\nnão existe nada melhor!"
           }
         },
         "th" : {
@@ -9257,7 +9257,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dziś też po swojemu,\nbo ty to mistrz bycia sobą!"
+            "value" : "Dziś też po swojemu,\nbo ty to mistrzostwo w byciu sobą!"
           }
         },
         "sv" : {
@@ -9451,13 +9451,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не обижай нашего хорошего!\nВыбери слова поддержки для себя!"
+            "value" : "Кто тут обижает наше солнышко?\nВыбери слова поддержки для себя!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Que nadie desanime a mi niño ni a mi niña!\nElige unas palabras que te animen."
+            "value" : "¡A mi tesoro que no me lo desanime nadie!\nElige unas palabras que te animen."
           }
         },
         "de" : {
@@ -9469,7 +9469,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qui ose rabaisser mon chouchou ?!\nChoisis-toi un petit mot d'encouragement !"
+            "value" : "Qui ose rabaisser ma star préférée ?!\nChoisis-toi un petit mot d'encouragement !"
           }
         },
         "it" : {
@@ -9517,7 +9517,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Älä lannista omaa lastasi!\nValitse itsellesi rohkaiseva sana!"
+            "value" : "Hei, meidän tähteämme ei lannisteta!\nValitse itsellesi rohkaiseva lause!"
           }
         },
         "id" : {
@@ -9529,7 +9529,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hei, ikke slå ned på barnet mitt!\nVelg noe pent å si til deg selv!"
+            "value" : "Hei, ikke snakk ned favoritten min!\nVelg noe pent å si til deg selv!"
           }
         },
         "nl" : {
@@ -9541,7 +9541,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hej, nie dołuj mi tu ziomka!\nWybierz słowa, które cię podniosą!"
+            "value" : "Hej, nie gasić mi tu mojej gwiazdy!\nWybierz słowa, które cię podniosą!"
           }
         },
         "sv" : {
@@ -9889,7 +9889,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Form und Schrift des Widgets fein anpassen"
+            "value" : "Aussehen und Schrift des Widgets fein anpassen"
           }
         },
         "fr" : {
@@ -9919,7 +9919,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tinh chỉnh kiểu dáng và phông chữ của widget"
+            "value" : "Tinh chỉnh kiểu dáng và phông chữ của tiện ích"
           }
         },
         "cs" : {
@@ -9961,7 +9961,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stel vorm en lettertype van je widget helemaal af"
+            "value" : "Stel uiterlijk en lettertype van je widget precies in"
           }
         },
         "pl" : {
@@ -9979,7 +9979,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget'ın görünümünü ve yazı tipini ince ayarlayın"
+            "value" : "Araç takımının görünümünü ve yazı tipini ince ayarla"
           }
         }
       }
@@ -10061,7 +10061,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cài đặt widget"
+            "value" : "Cài đặt tiện ích"
           }
         },
         "cs" : {
@@ -10121,7 +10121,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget Ayarları"
+            "value" : "Araç Takımı Ayarları"
           }
         }
       }
@@ -10215,7 +10215,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brug denne ros"
+            "value" : "Brug denne kompliment"
           }
         },
         "el" : {
@@ -11019,19 +11019,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahora elige el tamaño y toca \"Añadir widget\". ¡Ya está!"
+            "value" : "Ahora elige el tamaño y toca «Añadir widget». ¡Ya está!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jetzt nur noch die Widget-Größe wählen und auf \"Widget hinzufügen\" tippen."
+            "value" : "Jetzt nur noch die Widget-Größe wählen und auf „Widget hinzufügen“ tippen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il ne reste qu'à choisir la taille du widget et à toucher \"Ajouter le widget\"."
+            "value" : "Il ne reste qu'à choisir la taille du widget et à toucher « Ajouter le widget »."
           }
         },
         "it" : {
@@ -11043,7 +11043,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agora é só escolher o tamanho e tocar em \"Adicionar widget\"."
+            "value" : "Agora é só escolher o tamanho e tocar em “Adicionar Widget”."
           }
         },
         "th" : {
@@ -11055,13 +11055,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giờ chỉ cần chọn cỡ widget rồi bấm nút \"Thêm widget\" là xong."
+            "value" : "Giờ chỉ cần chọn cỡ tiện ích rồi bấm nút \"Thêm tiện ích\" là xong."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teď stačí vybrat velikost widgetu a klepnout na \"Přidat widget\"."
+            "value" : "Teď stačí vybrat velikost widgetu a klepnout na „Přidat widget“."
           }
         },
         "da" : {
@@ -11079,7 +11079,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valitse vielä widgetin koko ja napauta \"Lisää widget\"."
+            "value" : "Valitse vielä widgetin koko ja napauta ”Lisää widgetti”."
           }
         },
         "id" : {
@@ -11103,19 +11103,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teraz wybierz rozmiar widżetu i dotknij \"Dodaj widżet\"."
+            "value" : "Teraz wybierz rozmiar widżetu i stuknij „Dodaj widżet”."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Välj nu storlek och tryck på \"Lägg till widget\"."
+            "value" : "Välj nu storlek och tryck på ”Lägg till widget”."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şimdi widget boyutunu seçip \"Widget Ekle\" düğmesine dokunman yeterli."
+            "value" : "Şimdi araç takımı boyutunu seçip \"Araç Takımı Ekle\" düğmesine dokunman yeterli."
           }
         }
       }
@@ -11599,7 +11599,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Une semaine sans faute,\nje suis super fier de toi !"
+            "value" : "Une semaine sans faute,\nquelle fierté, vraiment !"
           }
         },
         "it" : {
@@ -11847,7 +11847,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "傍晚"
+            "value" : "晚上"
           }
         },
         "zh-Hant" : {
@@ -12617,7 +12617,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget khen lố"
+            "value" : "Tiện ích khen lố"
           }
         },
         "cs" : {
@@ -12641,13 +12641,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hehkutus-widget"
+            "value" : "Hehkutus-widgetti"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget Lebay"
+            "value" : "Widget Pujian"
           }
         },
         "nb" : {
@@ -12677,7 +12677,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pohpoh Widget'ı"
+            "value" : "Pohpoh Araç Takımı"
           }
         }
       }
@@ -12723,13 +12723,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pondré tu nombre\nen lugar de \"tú\" en los piropos."
+            "value" : "Pondré tu nombre\nen lugar de «tú» en los piropos."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wir setzen deinen Namen\nstatt \"du\" in die Sprüche ein!"
+            "value" : "Wir setzen deinen Namen\nstatt „du“ in die Sprüche ein!"
           }
         },
         "fr" : {
@@ -12747,7 +12747,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nos elogios, no lugar de 'você',\nvou usar o seu nome!"
+            "value" : "Nos elogios, no lugar de “você”,\nvou usar o seu nome!"
           }
         },
         "th" : {
@@ -12783,7 +12783,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Korvaan kehuissa sanan 'sinä'\nnimelläsi!"
+            "value" : "Korvaan kehuissa sanan ”sinä”\nnimelläsi!"
           }
         },
         "id" : {
@@ -12807,13 +12807,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W peanach wstawimy twoje imię\nzamiast słowa 'ty'!"
+            "value" : "W peanach wstawimy twoje imię\nzamiast słowa „ty”!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vi byter ut 'du' i peppen\nmot ditt eget namn!"
+            "value" : "Vi byter ut ”du” i peppen\nmot ditt eget namn!"
           }
         },
         "tr" : {
@@ -12913,7 +12913,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver gang du læser en ros,\ngemmes den automatisk!"
+            "value" : "Hver gang du læser en kompliment,\ngemmes den automatisk!"
           }
         },
         "el" : {
@@ -13481,7 +13481,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I alt 100 roser set!"
+            "value" : "I alt 100 komplimenter set!"
           }
         },
         "el" : {
@@ -13623,7 +13623,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I alt 50 roser set!"
+            "value" : "I alt 50 komplimenter set!"
           }
         },
         "el" : {
@@ -13777,7 +13777,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Töihin matkalla"
+            "value" : "Matkalla töihin"
           }
         },
         "id" : {
@@ -13937,7 +13937,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Başka biri için karta dokun"
+            "value" : "Başka bir pohpoh için karta dokun"
           }
         },
         "vi" : {
@@ -14215,7 +14215,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skrift"
+            "value" : "Skrifttype"
           }
         },
         "nl" : {
@@ -14297,7 +14297,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Réglage de la police"
+            "value" : "Réglages de la police"
           }
         },
         "it" : {
@@ -14357,7 +14357,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skriftinnstillinger"
+            "value" : "Skrifttypeinnstillinger"
           }
         },
         "nl" : {
@@ -14823,7 +14823,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Press and hold the Home Screen until the icons wiggle, then tap the ➕ at the top left or right."
+            "value" : "Touch and hold the Home Screen until the apps jiggle, then tap the ➕ at the top left or right."
           }
         },
         "zh-Hans" : {
@@ -14847,7 +14847,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нажми и удерживай главный экран, пока значки не задрожат, затем коснись ➕ в левом или правом верхнем углу."
+            "value" : "Нажми и удерживай экран «Домой», пока значки не задрожат, затем коснись ➕ в левом или правом верхнем углу."
           }
         },
         "es" : {
@@ -14877,7 +14877,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Segure a tela inicial até os ícones tremerem e toque no ➕ no canto superior."
+            "value" : "Segure a tela de início até os ícones tremerem e toque no ➕ no canto superior."
           }
         },
         "th" : {
@@ -14907,7 +14907,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κράτα πατημένη την αρχική οθόνη και πάτα το ➕ πάνω αριστερά ή δεξιά."
+            "value" : "Πάτα παρατεταμένα την οθόνη Αφετηρίας μέχρι να αρχίσουν να κουνιούνται τα εικονίδια και μετά πάτα το ➕ πάνω αριστερά ή δεξιά."
           }
         },
         "fi" : {
@@ -14919,13 +14919,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tahan layar utama sampai ikon bergoyang, lalu ketuk ➕ di pojok kiri atau kanan atas."
+            "value" : "Tahan Layar Utama sampai ikon bergoyang, lalu ketuk ➕ di pojok kiri atau kanan atas."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trykk og hold på hjemskjermen til ikonene vingler, og trykk på ➕ øverst til høyre eller venstre."
+            "value" : "Trykk og hold på Hjem-skjermen til appene begynner å skjelve, og trykk på ➕ øverst til høyre eller venstre."
           }
         },
         "nl" : {
@@ -14937,7 +14937,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przytrzymaj ekran główny, aż ikony zaczną drżeć, i dotknij ➕ w górnym rogu."
+            "value" : "Przytrzymaj ekran początkowy, aż ikony zaczną drżeć, i stuknij ➕ w górnym rogu."
           }
         },
         "sv" : {
@@ -15101,13 +15101,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Put it on your Home or Lock Screen"
+            "value" : "Add it to your Home or Lock Screen for daily hype"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Put it on your Home or Lock Screen"
+            "value" : "Add it to your Home or Lock Screen for daily hype"
           }
         },
         "zh-Hans" : {
@@ -15681,7 +15681,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "难过的时候"
+            "value" : "难熬的时候"
           }
         },
         "zh-Hant" : {
@@ -15815,25 +15815,25 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Hlášky vás potěšily už %lld den"
+                  "value" : "Hlášky ti dělají radost už %lld den"
                 }
               },
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Hlášky vás potěšily už %lld dny"
+                  "value" : "Hlášky ti dělají radost už %lld dny"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Hlášky vás potěšily už %lld dne"
+                  "value" : "Hlášky ti dělají radost už %lld dne"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Hlášky vás potěšily už %lld dní"
+                  "value" : "Hlášky ti dělají radost už %lld dní"
                 }
               }
             }
@@ -15845,13 +15845,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Du har fået roser %lld dag indtil nu"
+                  "value" : "Du har fået ros på %lld dag indtil nu"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Du har fået roser %lld dage indtil nu"
+                  "value" : "Du har fået ros på %lld dage indtil nu"
                 }
               }
             }
@@ -15971,13 +15971,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Vous avez reçu des compliments %lld jour"
+                  "value" : "Tu as reçu des compliments pendant %lld jour"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Vous avez reçu des compliments %lld jours"
+                  "value" : "Tu as reçu des compliments pendant %lld jours"
                 }
               }
             }
@@ -16109,25 +16109,25 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Вы получаете оды уже %lld день"
+                  "value" : "Ты получаешь оды уже %lld день"
                 }
               },
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Вы получаете оды уже %lld дня"
+                  "value" : "Ты получаешь оды уже %lld дня"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Вы получаете оды уже %lld дней"
+                  "value" : "Ты получаешь оды уже %lld дней"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Вы получаете оды уже %lld дня"
+                  "value" : "Ты получаешь оды уже %lld дня"
                 }
               }
             }
@@ -16511,7 +16511,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удалить фоновое изображение"
+            "value" : "Удалить фоновое фото"
           }
         },
         "es" : {
@@ -16547,7 +16547,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ลบภาพพื้นหลัง"
+            "value" : "ลบรูปพื้นหลัง"
           }
         },
         "vi" : {
@@ -16595,7 +16595,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Achtergrondafbeelding verwijderen"
+            "value" : "Achtergrondfoto verwijderen"
           }
         },
         "pl" : {
@@ -16690,7 +16690,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สีปลายของการไล่สี"
+            "value" : "สีปลายไล่เฉด"
           }
         },
         "vi" : {
@@ -16708,7 +16708,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slutfarve for overgang"
+            "value" : "Slutfarve for farveforløb"
           }
         },
         "el" : {
@@ -16732,7 +16732,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sluttfarge for overgang"
+            "value" : "Sluttfarge for gradient"
           }
         },
         "nl" : {
@@ -16766,103 +16766,103 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trocha povzbuzení"
+            "value" : "Jedna hláška"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lidt opmuntring"
+            "value" : "Lidt ros"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein bisschen Zuspruch"
+            "value" : "Ein Spruch für dich"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λίγη ενθάρρυνση"
+            "value" : "Ένα παίνεμα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Little Cheer"
+            "value" : "A Little Hype"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Little Cheer"
+            "value" : "A Little Hype"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un poco de ánimo"
+            "value" : "Un piropo"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pieni kannustus"
+            "value" : "Kehu sinulle"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un petit encouragement"
+            "value" : "Un petit compliment"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sedikit semangat"
+            "value" : "Satu pujian"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un po’ di incoraggiamento"
+            "value" : "Un complimento"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひとことエール"
+            "value" : "ほめちぎりをひとこと"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Litt oppmuntring"
+            "value" : "Litt skryt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Een beetje aanmoediging"
+            "value" : "Een beetje hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trochę otuchy"
+            "value" : "Jeden pean"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Um pouco de ânimo"
+            "value" : "Um elogio"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Немного поддержки"
+            "value" : "Короткая ода"
           }
         },
         "sv" : {
@@ -16880,7 +16880,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biraz moral"
+            "value" : "Bir pohpoh"
           }
         },
         "vi" : {
@@ -16892,13 +16892,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一句夸夸"
+            "value" : "一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一句誇誇"
+            "value" : "一句彩虹屁"
           }
         }
       }
@@ -16908,103 +16908,103 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přečte povzbudivou větu podle denní doby."
+            "value" : "Přečte hlášku podle denní doby."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Læser en opmuntrende sætning, der passer til tidspunktet."
+            "value" : "Læser en kompliment, der passer til tidspunktet."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liest einen aufmunternden Satz passend zur Tageszeit."
+            "value" : "Liest dir einen Spruch passend zur Tageszeit vor."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διαβάζει μια ενθαρρυντική φράση για την ώρα της ημέρας."
+            "value" : "Διαβάζει ένα παίνεμα που ταιριάζει με την ώρα της ημέρας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reads a cheerful line that fits the time of day."
+            "value" : "Reads a little hype that fits the time of day."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reads a cheerful line that fits the time of day."
+            "value" : "Reads a little hype that fits the time of day."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lee una frase de ánimo según la hora."
+            "value" : "Lee un piropo según la hora."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lukee kannustavan lauseen kellonajan mukaan."
+            "value" : "Lukee kellonaikaan sopivan kehun."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lit une phrase d’encouragement adaptée au moment."
+            "value" : "Lit un compliment adapté au moment."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Membacakan kalimat penyemangat sesuai waktu."
+            "value" : "Membacakan satu pujian yang cocok dengan waktu saat ini."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Legge una frase d’incoraggiamento adatta all’ora."
+            "value" : "Legge un complimento adatto all’ora."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今の時間に合うエールをひとこと読み上げます。"
+            "value" : "今の時間に合うほめちぎりをひとこと読み上げます。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leser en oppmuntrende setning som passer til tidspunktet."
+            "value" : "Leser et skryt som passer til tidspunktet."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leest een bemoedigende zin die bij het moment past."
+            "value" : "Leest een hype voor die bij het moment past."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Czyta słowa otuchy dopasowane do pory dnia."
+            "value" : "Czyta pean dopasowany do pory dnia."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lê uma frase animadora para a hora do dia."
+            "value" : "Lê um elogio que combina com a hora do dia."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Зачитывает ободряющую фразу под время суток."
+            "value" : "Зачитывает оду, подходящую ко времени суток."
           }
         },
         "sv" : {
@@ -17022,7 +17022,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Günün saatine uygun bir moral cümlesi okur."
+            "value" : "Günün saatine uygun bir pohpoh okur."
           }
         },
         "vi" : {
@@ -17034,13 +17034,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "读一句适合此刻的夸夸。"
+            "value" : "读一句适合此刻的彩虹屁。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "唸一句適合此刻的誇誇。"
+            "value" : "唸一句適合此刻的彩虹屁。"
           }
         }
       }
@@ -17050,73 +17050,73 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trocha povzbuzení"
+            "value" : "Jedna hláška"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lidt opmuntring"
+            "value" : "Lidt ros"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein bisschen Zuspruch"
+            "value" : "Ein Spruch für dich"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λίγη ενθάρρυνση"
+            "value" : "Ένα παίνεμα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Little Cheer"
+            "value" : "A Little Hype"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Little Cheer"
+            "value" : "A Little Hype"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un poco de ánimo"
+            "value" : "Un piropo"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pieni kannustus"
+            "value" : "Kehu sinulle"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un petit encouragement"
+            "value" : "Un petit compliment"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sedikit semangat"
+            "value" : "Satu pujian"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un po’ di incoraggiamento"
+            "value" : "Un complimento"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひとことエール"
+            "value" : "ほめちぎりをひとこと"
           }
         },
         "ko" : {
@@ -17128,31 +17128,31 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Litt oppmuntring"
+            "value" : "Litt skryt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Een beetje aanmoediging"
+            "value" : "Een beetje hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trochę otuchy"
+            "value" : "Jeden pean"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Um pouco de ânimo"
+            "value" : "Um elogio"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Немного поддержки"
+            "value" : "Короткая ода"
           }
         },
         "sv" : {
@@ -17170,7 +17170,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biraz moral"
+            "value" : "Bir pohpoh"
           }
         },
         "vi" : {
@@ -17182,13 +17182,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一句夸夸"
+            "value" : "一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一句誇誇"
+            "value" : "一句彩虹屁"
           }
         }
       }
@@ -17352,13 +17352,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你正在使用 今日彩虹屁 Pro，谢谢！"
+            "value" : "你正在使用今日彩虹屁 Pro，谢谢！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你正在使用 今日彩虹屁 Pro，謝謝！"
+            "value" : "你正在使用今日彩虹屁 Pro，謝謝！"
           }
         },
         "ja" : {
@@ -17430,7 +17430,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έχεις το Το Παίνεμα της Ημέρας Pro. Ευχαριστούμε!"
+            "value" : "Χρησιμοποιείς Το Παίνεμα της Ημέρας Pro. Ευχαριστούμε!"
           }
         },
         "fi" : {
@@ -17460,7 +17460,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masz Dzienna Dawka Peanów Pro. Dziękujemy!"
+            "value" : "Masz wersję Dzienna Dawka Peanów Pro. Dziękujemy!"
           }
         },
         "sv" : {
@@ -17720,7 +17720,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Palauta ostot"
+            "value" : "Palauta ostokset"
           }
         },
         "id" : {
@@ -17796,7 +17796,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сделай виджет од под свой экран «Домой». Выбери подписку на год или навсегда."
+            "value" : "Сделай виджет од под свой экран «Домой». Выбери годовую подписку или доступ навсегда."
           }
         },
         "es" : {
@@ -17814,7 +17814,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un widget Trop Fan assorti à ton écran d'accueil. Choisis l'abonnement annuel ou à vie."
+            "value" : "Un widget Trop Fan assorti à ton écran d'accueil. Choisis l'abonnement annuel ou l'achat à vie."
           }
         },
         "it" : {
@@ -17838,7 +17838,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget khen lố hợp với màn hình chính của bạn. Chọn gói theo năm hoặc trọn đời."
+            "value" : "Tiện ích khen lố hợp với màn hình chính của bạn. Chọn gói theo năm hoặc trọn đời."
           }
         },
         "cs" : {
@@ -17868,7 +17868,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget pujian yang serasi dengan layar utamamu. Pilih tahunan atau seumur hidup."
+            "value" : "Widget pujian yang serasi dengan Layar Utama kamu. Pilih tahunan atau seumur hidup."
           }
         },
         "nb" : {
@@ -17886,7 +17886,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet z peanami dopasowany do Twojego ekranu początkowego. Wybierz rocznie albo na zawsze."
+            "value" : "Widżet z peanami dopasowany do twojego ekranu początkowego. Wybierz rocznie albo na zawsze."
           }
         },
         "sv" : {
@@ -17898,7 +17898,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ana ekranına yakışan bir pohpoh widget'ı. Yıllık ya da ömür boyu seç."
+            "value" : "Ana ekranına yakışan bir pohpoh araç takımı. Yıllık ya da ömür boyu seç."
           }
         }
       }
@@ -18225,7 +18225,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В Pro цвет фона и текста выбираешь сам."
+            "value" : "В Pro цвет фона и текста можно выбрать на свой вкус."
           }
         },
         "es" : {
@@ -18273,7 +18273,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "S Pro si barvu pozadí a písma vybereš sám."
+            "value" : "S Pro si barvu pozadí a písma vybereš podle sebe."
           }
         },
         "da" : {
@@ -18285,7 +18285,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Με το Pro διαλέγεις μόνος σου χρώμα φόντου και κειμένου."
+            "value" : "Με το Pro διαλέγεις όποιο χρώμα φόντου και κειμένου θέλεις."
           }
         },
         "fi" : {
@@ -18315,7 +18315,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W Pro sam wybierasz kolor tła i tekstu."
+            "value" : "W Pro kolor tła i tekstu wybierasz po swojemu."
           }
         },
         "sv" : {
@@ -18440,7 +18440,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atur jarak baris tersedia di Pro."
+            "value" : "Pengaturan jarak baris tersedia di Pro."
           }
         },
         "nb" : {
@@ -18553,13 +18553,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã nhận lời khen 7 ngày liên tiếp. Widget này sẽ ở lại lâu, trang trí một lần cho ưng ý luôn nhé."
+            "value" : "Đã nhận lời khen 7 ngày liên tiếp. Tiện ích này sẽ ở lại lâu, trang trí một lần cho ưng ý luôn nhé."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "7 dní v kuse s pochvalou. Tenhle widget ti zůstane, tak si ho jednou provždy vyladi."
+            "value" : "7 dní v kuse s hláškou. Tenhle widget ti zůstane, tak si ho jednou provždy vyladi."
           }
         },
         "da" : {
@@ -18577,7 +18577,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "7 päivää hehkutusta putkeen. Widget jää pysyväksi, joten tee siitä kerralla omannäköisesi."
+            "value" : "7 päivää hehkutusta putkeen. Widgetti pysyy näytölläsi pitkään, joten tee siitä kerralla omannäköisesi."
           }
         },
         "id" : {
@@ -18613,7 +18613,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "7 gün üst üste pohpohlandın. Bu widget uzun süre kalacak, bir kerede tam istediğin gibi süsle."
+            "value" : "7 gün üst üste pohpohlandın. Bu araç takımı uzun süre kalacak, bir kerede tam istediğin gibi süsle."
           }
         }
       }
@@ -18641,7 +18641,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3種"
+            "value" : "3 種"
           }
         },
         "ja" : {
@@ -18783,7 +18783,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "13種"
+            "value" : "13 種"
           }
         },
         "ja" : {
@@ -19275,7 +19275,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dit navn i rosen"
+            "value" : "Dit navn i komplimenterne"
           }
         },
         "el" : {
@@ -19505,7 +19505,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Серии и награды"
+            "value" : "Серии и достижения"
           }
         },
         "es" : {
@@ -19559,7 +19559,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Striber og bedrifter"
+            "value" : "Striber og præstationer"
           }
         },
         "el" : {
@@ -19601,13 +19601,13 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Streaks och prestationer"
+            "value" : "Streaks och utmärkelser"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seriler ve başarılar"
+            "value" : "Seriler ve başarımlar"
           }
         }
       }
@@ -19629,7 +19629,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "对齐 · 刷新频率"
+            "value" : "对齐 · 刷新间隔"
           }
         },
         "zh-Hant" : {
@@ -19647,7 +19647,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выравнивание и частота обновления"
+            "value" : "Выравнивание и период обновления"
           }
         },
         "es" : {
@@ -19683,7 +19683,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "การจัดแนว · ความถี่รีเฟรช"
+            "value" : "การจัดแนว · ความถี่การรีเฟรช"
           }
         },
         "vi" : {
@@ -19731,7 +19731,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uitlijning en vernieuwen"
+            "value" : "Uitlijning en verversen"
           }
         },
         "pl" : {
@@ -21691,7 +21691,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Indlæser abonnementer …"
+            "value" : "Indlæser priser …"
           }
         },
         "el" : {
@@ -21715,13 +21715,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laster inn abonnementer …"
+            "value" : "Laster inn kjøpsalternativer …"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementen laden…"
+            "value" : "Prijzen laden…"
           }
         },
         "pl" : {
@@ -21833,7 +21833,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementerne kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen."
+            "value" : "Priserne kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen."
           }
         },
         "el" : {
@@ -21857,13 +21857,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kunne ikke laste inn abonnementene. Sjekk internettforbindelsen og prøv igjen."
+            "value" : "Kunne ikke laste inn kjøpsalternativene. Sjekk internettforbindelsen og prøv igjen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De abonnementen konden niet worden geladen. Controleer je internetverbinding en probeer het opnieuw."
+            "value" : "De prijzen konden niet worden geladen. Controleer je internetverbinding en probeer het opnieuw."
           }
         },
         "pl" : {
@@ -22087,7 +22087,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gli abbonamenti si rinnovano automaticamente allo stesso prezzo, a meno che non vengano disdetti almeno 24 ore prima della fine del periodo, e vengono addebitati sul tuo Account Apple. Se attivi un abbonamento annuale per la prima volta, il primo anno è addebitato a prezzo scontato, poi si rinnova a prezzo pieno. Puoi gestirlo o disdirlo quando vuoi nelle impostazioni del tuo account App Store. L'acquisto a vita è un pagamento unico, non un abbonamento."
+            "value" : "Gli abbonamenti si rinnovano automaticamente allo stesso prezzo, a meno che non vengano disdetti almeno 24 ore prima della fine del periodo, e vengono addebitati sul tuo Apple Account. Se attivi un abbonamento annuale per la prima volta, il primo anno è addebitato a prezzo scontato, poi si rinnova a prezzo pieno. Puoi gestirlo o disdirlo quando vuoi nelle impostazioni del tuo account App Store. L'acquisto a vita è un pagamento unico, non un abbonamento."
           }
         },
         "pt-BR" : {
@@ -22531,7 +22531,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đổi phông chữ, nền, màu và giãn dòng cho hợp với các widget khác trên màn hình chính."
+            "value" : "Đổi phông chữ, nền, màu và giãn dòng cho hợp với các tiện ích khác trên màn hình chính."
           }
         },
         "cs" : {
@@ -22555,19 +22555,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vaihda fontti, tausta, värit ja riviväli, niin se sopii muiden widgetien joukkoon."
+            "value" : "Vaihda fontti, tausta, värit ja riviväli, niin se sopii muiden widgettien joukkoon."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ganti font, latar, warna, dan jarak baris biar serasi dengan widget lain di layar utama."
+            "value" : "Ganti font, latar, warna, dan jarak baris biar serasi dengan widget lain di Layar Utama."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bytt skrift, bakgrunn, farger og linjeavstand så den passer med de andre widgetene dine."
+            "value" : "Bytt skrifttype, bakgrunn, farger og linjeavstand så den passer med de andre widgetene dine."
           }
         },
         "nl" : {
@@ -22591,7 +22591,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yazı tipini, arka planı, renkleri ve satır aralığını değiştir; ana ekrandaki diğer widget'larla uyum sağlasın."
+            "value" : "Yazı tipini, arka planı, renkleri ve satır aralığını değiştir; ana ekrandaki diğer araç takımlarıyla uyum sağlasın."
           }
         }
       }
@@ -22685,7 +22685,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens Ros Pro for livet"
+            "value" : "Dagens Ros Pro på livstid"
           }
         },
         "el" : {
@@ -22755,13 +22755,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已订阅 今日彩虹屁 Pro"
+            "value" : "已订阅今日彩虹屁 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已訂閱 今日彩虹屁 Pro"
+            "value" : "已訂閱今日彩虹屁 Pro"
           }
         },
         "ja" : {
@@ -22779,7 +22779,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suscrito a Piropo del Día Pro"
+            "value" : "Con suscripción a Piropo del Día Pro"
           }
         },
         "de" : {
@@ -22791,13 +22791,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonné à Trop Fan de Toi Pro"
+            "value" : "Abonnement Trop Fan de Toi Pro actif"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abbonato a Overdose di Complimenti Pro"
+            "value" : "Abbonamento a Overdose di Complimenti Pro attivo"
           }
         },
         "pt-BR" : {
@@ -22809,7 +22809,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สมัคร ชมเว่อร์ทุกวัน Pro อยู่"
+            "value" : "เป็นสมาชิก ชมเว่อร์ทุกวัน Pro อยู่"
           }
         },
         "vi" : {
@@ -22833,7 +22833,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνδρομή Το Παίνεμα της Ημέρας Pro ενεργή"
+            "value" : "Ενεργή συνδρομή: Το Παίνεμα της Ημέρας Pro"
           }
         },
         "fi" : {
@@ -22875,7 +22875,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Günün Pohpohu Pro abonesi aktif"
+            "value" : "Günün Pohpohu Pro aboneliği aktif"
           }
         }
       }
@@ -22897,13 +22897,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用 今日彩虹屁 Pro"
+            "value" : "正在使用今日彩虹屁 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在使用 今日彩虹屁 Pro"
+            "value" : "正在使用今日彩虹屁 Pro"
           }
         },
         "ja" : {
@@ -22915,7 +22915,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ода дня Pro активен"
+            "value" : "Ода дня Pro подключена"
           }
         },
         "es" : {
@@ -23005,7 +23005,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Korzystasz z Dzienna Dawka Peanów Pro"
+            "value" : "Korzystasz z wersji Dzienna Dawka Peanów Pro"
           }
         },
         "sv" : {
@@ -23453,25 +23453,25 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share This Cheer"
+            "value" : "Share This Hype"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share this cheer"
+            "value" : "Share this gush"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享这句夸夸"
+            "value" : "分享这句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享這句誇誇"
+            "value" : "分享這句彩虹屁"
           }
         },
         "ja" : {
@@ -23483,13 +23483,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поделиться этой фразой"
+            "value" : "Поделиться этой одой"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir esta frase"
+            "value" : "Compartir este piropo"
           }
         },
         "de" : {
@@ -23501,25 +23501,25 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partager cette phrase"
+            "value" : "Partager ce compliment"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Condividi questa frase"
+            "value" : "Condividi questo complimento"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartilhar esta frase"
+            "value" : "Compartilhar este elogio"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แชร์ข้อความนี้"
+            "value" : "แชร์คำชมนี้"
           }
         },
         "vi" : {
@@ -23537,55 +23537,55 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del denne sætning"
+            "value" : "Del denne kompliment"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κοινοποίηση αυτής της φράσης"
+            "value" : "Κοινοποίηση αυτού του παινέματος"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jaa tämä lause"
+            "value" : "Jaa tämä kehu"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bagikan kalimat ini"
+            "value" : "Bagikan pujian ini"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del denne setningen"
+            "value" : "Del dette skrytet"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deel deze zin"
+            "value" : "Deel deze hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udostępnij to zdanie"
+            "value" : "Udostępnij ten pean"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dela den här frasen"
+            "value" : "Dela den här peppen"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu sözü paylaş"
+            "value" : "Bu pohpohu paylaş"
           }
         }
       }
@@ -23673,7 +23673,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "7 dní v kuse s pochvalou!"
+            "value" : "7 dní v kuse s hláškou!"
           }
         },
         "da" : {
@@ -23809,7 +23809,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget này sẽ ở lại lâu, hãy trang trí cho hợp với màn hình chính nhé."
+            "value" : "Tiện ích này sẽ ở lại lâu, hãy trang trí cho hợp với màn hình chính nhé."
           }
         },
         "cs" : {
@@ -23839,7 +23839,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget ini bakal lama di layarmu, jadi hias biar serasi dengan layar utama."
+            "value" : "Widget ini bakal lama di layarmu, jadi hias biar serasi dengan Layar Utama."
           }
         },
         "nb" : {
@@ -23869,7 +23869,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu widget uzun süre kalacak, ana ekranına yakışacak şekilde süsle."
+            "value" : "Bu araç takımı uzun süre kalacak, ana ekranına yakışacak şekilde süsle."
           }
         }
       }
@@ -23891,13 +23891,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "了解 今日彩虹屁 Pro"
+            "value" : "了解今日彩虹屁 Pro"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "看看 今日彩虹屁 Pro"
+            "value" : "看看今日彩虹屁 Pro"
           }
         },
         "ja" : {
@@ -23969,7 +23969,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δες το Το Παίνεμα της Ημέρας Pro"
+            "value" : "Δες Το Παίνεμα της Ημέρας Pro"
           }
         },
         "fi" : {
@@ -24076,7 +24076,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nessun acquisto trovato per questo Account Apple."
+            "value" : "Nessun acquisto trovato per questo Apple Account."
           }
         },
         "pt-BR" : {
@@ -24278,7 +24278,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fangirlen"
+            "value" : "Fanmodus"
           }
         },
         "pl" : {
@@ -24384,7 +24384,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld. den s pochvalou"
+            "value" : "%lld. den s hláškou"
           }
         },
         "da" : {
@@ -24520,7 +24520,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bây giờ là lúc nào?"
+            "value" : "Bạn đang trong tình huống nào?"
           }
         },
         "cs" : {
@@ -24562,7 +24562,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wat is het moment?"
+            "value" : "Welk moment is het nu?"
           }
         },
         "pl" : {
@@ -24674,7 +24674,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Én ros mere"
+            "value" : "Én kompliment mere"
           }
         },
         "el" : {
@@ -24744,7 +24744,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我存的彩虹屁"
+            "value" : "我收藏的彩虹屁"
           }
         },
         "zh-Hant" : {
@@ -24816,7 +24816,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gemte roser"
+            "value" : "Gemte komplimenter"
           }
         },
         "el" : {
@@ -24886,7 +24886,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "装饰小组件"
+            "value" : "装扮小组件"
           }
         },
         "zh-Hant" : {
@@ -24922,7 +24922,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Décorer le widget"
+            "value" : "Personnaliser le widget"
           }
         },
         "it" : {
@@ -24946,7 +24946,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trang trí widget"
+            "value" : "Trang trí tiện ích"
           }
         },
         "cs" : {
@@ -24970,7 +24970,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Muokkaa widgetiä"
+            "value" : "Muokkaa widgettiä"
           }
         },
         "id" : {
@@ -25006,7 +25006,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget'ı Süsle"
+            "value" : "Araç Takımını Süsle"
           }
         }
       }
@@ -25952,7 +25952,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tryk på hjertet og gem\nde roser, du bedst kan lide!"
+            "value" : "Tryk på hjertet og gem\nde komplimenter, du bedst kan lide!"
           }
         },
         "el" : {
@@ -26284,7 +26284,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mesai"
+            "value" : "Fazla Mesai"
           }
         }
       }
@@ -26448,7 +26448,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "641 条彩虹屁 · 选择心情"
+            "value" : "641 句彩虹屁 · 选择心情"
           }
         },
         "zh-Hant" : {
@@ -26472,7 +26472,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "641 piropos · elige tu estado"
+            "value" : "641 piropos · elige tu ánimo"
           }
         },
         "de" : {
@@ -26520,7 +26520,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "641 roser · vælg humør"
+            "value" : "641 komplimenter · vælg humør"
           }
         },
         "el" : {
@@ -26532,7 +26532,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "641 hehkutusta · fiiliksen valinta"
+            "value" : "641 kehua · fiiliksen valinta"
           }
         },
         "id" : {
@@ -26614,7 +26614,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige tu estado"
+            "value" : "Elige tu ánimo"
           }
         },
         "de" : {
@@ -26804,7 +26804,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mine roser"
+            "value" : "Mine komplimenter"
           }
         },
         "el" : {
@@ -26886,7 +26886,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "次へ"
+            "value" : "次のほめちぎり"
           }
         },
         "ru" : {
@@ -26946,7 +26946,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Næste ros"
+            "value" : "Næste kompliment"
           }
         },
         "el" : {
@@ -27118,7 +27118,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Instellingen"
+            "value" : "Geavanceerde instellingen"
           }
         },
         "pl" : {
@@ -27312,13 +27312,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Situation"
+            "value" : "Moment"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Situation"
+            "value" : "Moment"
           }
         },
         "es" : {
@@ -27430,103 +27430,103 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povzbuzení na míru"
+            "value" : "Hláška na míru"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opmuntring til øjeblikket"
+            "value" : "Ros til situationen"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zuspruch für den Moment"
+            "value" : "Spruch für den Moment"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ενθάρρυνση για τη στιγμή"
+            "value" : "Παίνεμα για την περίσταση"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cheer for a Moment"
+            "value" : "Hype for the Moment"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cheer for a Moment"
+            "value" : "Hype for the Moment"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ánimo para el momento"
+            "value" : "Piropo para el momento"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kannustus tilanteeseen"
+            "value" : "Kehu tilanteeseen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encouragement du moment"
+            "value" : "Compliment du moment"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semangat sesuai situasi"
+            "value" : "Pujian sesuai situasi"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incoraggiamento per l’occasione"
+            "value" : "Complimento per l’occasione"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "シーン別エール"
+            "value" : "シーン別ほめちぎり"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oppmuntring for anledningen"
+            "value" : "Skryt for anledningen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aanmoediging voor het moment"
+            "value" : "Hype voor het moment"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otucha na tę chwilę"
+            "value" : "Pean na tę chwilę"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ânimo para o momento"
+            "value" : "Elogio para o momento"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поддержка к случаю"
+            "value" : "Ода к случаю"
           }
         },
         "sv" : {
@@ -27544,7 +27544,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Duruma göre moral"
+            "value" : "Duruma göre pohpoh"
           }
         },
         "vi" : {
@@ -27556,13 +27556,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "场景夸夸"
+            "value" : "场景彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "情境誇誇"
+            "value" : "情境彩虹屁"
           }
         }
       }
@@ -27572,103 +27572,103 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přečte povzbuzení, které sedí ke zvolené situaci, a vrátí ho jako text."
+            "value" : "Přečte hlášku, která sedí ke zvolené situaci, a vrátí ji jako text."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Læser en opmuntring, der passer til det valgte øjeblik, og returnerer den som tekst."
+            "value" : "Læser en kompliment, der passer til den valgte situation, og returnerer den som tekst."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liest einen Zuspruch, der zur gewählten Situation passt, und gibt ihn als Text zurück."
+            "value" : "Liest dir einen Spruch vor, der zur gewählten Situation passt, und gibt ihn als Text zurück."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διαβάζει μια ενθάρρυνση για την περίσταση που διάλεξες και την επιστρέφει ως κείμενο."
+            "value" : "Διαβάζει ένα παίνεμα για την περίσταση που διάλεξες και το επιστρέφει ως κείμενο."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reads a cheer that fits the moment you pick and returns it as text."
+            "value" : "Reads a hype line that fits the moment you pick and returns it as text."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reads a cheer that fits the moment you pick and returns it as text."
+            "value" : "Reads a hype line that fits the moment you pick and returns it as text."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lee un ánimo que encaja con el momento que elijas y lo devuelve como texto."
+            "value" : "Lee un piropo que encaja con el momento que elijas y lo devuelve como texto."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lukee valitsemaasi tilanteeseen sopivan kannustuksen ja palauttaa sen tekstinä."
+            "value" : "Lukee valitsemaasi tilanteeseen sopivan kehun ja palauttaa sen tekstinä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lit un encouragement adapté au moment choisi et le renvoie en texte."
+            "value" : "Lit un compliment adapté au moment choisi et le renvoie en texte."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Membacakan kata semangat yang cocok dengan situasi pilihanmu dan mengembalikannya sebagai teks."
+            "value" : "Membacakan pujian yang cocok dengan situasi pilihanmu dan mengembalikannya sebagai teks."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Legge un incoraggiamento adatto all’occasione scelta e lo restituisce come testo."
+            "value" : "Legge un complimento adatto all’occasione scelta e lo restituisce come testo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選んだシーンに合うエールを読み上げ、テキストとして返します。"
+            "value" : "選んだシーンに合うほめちぎりを読み上げ、テキストとして返します。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leser en oppmuntring som passer anledningen du velger, og gir den tilbake som tekst."
+            "value" : "Leser et skryt som passer anledningen du velger, og gir det tilbake som tekst."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leest een aanmoediging voor het gekozen moment voor en geeft die terug als tekst."
+            "value" : "Leest een hype voor die bij het gekozen moment past en geeft die terug als tekst."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Czyta słowa otuchy pasujące do wybranej chwili i zwraca je jako tekst."
+            "value" : "Czyta pean pasujący do wybranej chwili i zwraca go jako tekst."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lê um ânimo que combina com o momento escolhido e devolve como texto."
+            "value" : "Lê um elogio que combina com o momento escolhido e devolve como texto."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Зачитывает слова поддержки к выбранной ситуации и возвращает их текстом."
+            "value" : "Зачитывает оду к выбранной ситуации и возвращает её текстом."
           }
         },
         "sv" : {
@@ -27686,7 +27686,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğin duruma uygun bir moral sözü okur ve metin olarak verir."
+            "value" : "Seçtiğin duruma uygun bir pohpoh okur ve metin olarak verir."
           }
         },
         "vi" : {
@@ -27698,13 +27698,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "朗读适合所选场景的一句夸夸，并以文字返回。"
+            "value" : "朗读适合所选场景的一句彩虹屁，并以文字返回。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "朗讀適合所選情境的一句誇誇，並以文字回傳。"
+            "value" : "朗讀適合所選情境的一句彩虹屁，並以文字回傳。"
           }
         }
       }
@@ -27720,7 +27720,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvilket øjeblik?"
+            "value" : "Hvilken situation?"
           }
         },
         "de" : {
@@ -27738,13 +27738,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What’s the moment?"
+            "value" : "What's the moment?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What’s the moment?"
+            "value" : "What's the moment?"
           }
         },
         "es" : {
@@ -27816,7 +27816,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vilken stund?"
+            "value" : "Vilken situation?"
           }
         },
         "th" : {
@@ -27856,103 +27856,103 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povzbuzení: ${situation}"
+            "value" : "Hláška: ${situation}"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opmuntring: ${situation}"
+            "value" : "Ros: ${situation}"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zuspruch: ${situation}"
+            "value" : "Spruch: ${situation}"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ενθάρρυνση: ${situation}"
+            "value" : "Παίνεμα: ${situation}"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A cheer for ${situation}"
+            "value" : "A little hype for ${situation}"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A cheer for ${situation}"
+            "value" : "A little hype for ${situation}"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ánimo para ${situation}"
+            "value" : "Piropo: ${situation}"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kannustus: ${situation}"
+            "value" : "Kehu: ${situation}"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encouragement : ${situation}"
+            "value" : "Compliment : ${situation}"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semangat untuk ${situation}"
+            "value" : "Pujian untuk ${situation}"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incoraggiamento: ${situation}"
+            "value" : "Complimento: ${situation}"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${situation}のエール"
+            "value" : "${situation}のほめちぎり"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oppmuntring: ${situation}"
+            "value" : "Skryt: ${situation}"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aanmoediging: ${situation}"
+            "value" : "Hype: ${situation}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otucha: ${situation}"
+            "value" : "Pean: ${situation}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ânimo para ${situation}"
+            "value" : "Elogio: ${situation}"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поддержка: ${situation}"
+            "value" : "Ода: ${situation}"
           }
         },
         "sv" : {
@@ -27970,7 +27970,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${situation} için moral"
+            "value" : "${situation} için pohpoh"
           }
         },
         "vi" : {
@@ -27982,13 +27982,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${situation}的一句夸夸"
+            "value" : "${situation}的一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${situation}的一句誇誇"
+            "value" : "${situation}的一句彩虹屁"
           }
         }
       }
@@ -28131,7 +28131,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "發送意見回饋"
+            "value" : "傳送意見回饋"
           }
         }
       }
@@ -28147,13 +28147,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A compliment every morning"
+            "value" : "A little hype every morning"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A compliment every morning"
+            "value" : "A little hype every morning"
           }
         },
         "ja" : {
@@ -28165,19 +28165,19 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每天早上一句夸夸"
+            "value" : "每天早上一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每天早上一句誇誇"
+            "value" : "每天早上一句彩虹屁"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeden Morgen ein Kompliment"
+            "value" : "Jeden Morgen ein Spruch"
           }
         },
         "fr" : {
@@ -28189,7 +28189,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un cumplido cada mañana"
+            "value" : "Un piropo cada mañana"
           }
         },
         "it" : {
@@ -28207,7 +28207,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Комплимент каждое утро"
+            "value" : "Ода каждое утро"
           }
         },
         "th" : {
@@ -28225,7 +28225,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kompliment každé ráno"
+            "value" : "Hláška každé ráno"
           }
         },
         "da" : {
@@ -28237,7 +28237,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ένα κομπλιμέντο κάθε πρωί"
+            "value" : "Ένα παίνεμα κάθε πρωί"
           }
         },
         "fi" : {
@@ -28255,19 +28255,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et kompliment hver morgen"
+            "value" : "Skryt hver morgen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elke ochtend een compliment"
+            "value" : "Elke ochtend een hype"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Komplement każdego ranka"
+            "value" : "Pean każdego ranka"
           }
         },
         "sv" : {
@@ -28279,7 +28279,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her sabah bir iltifat"
+            "value" : "Her sabah bir pohpoh"
           }
         }
       }
@@ -28361,7 +28361,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เวลา"
+            "value" : "เวลาแจ้งเตือน"
           }
         },
         "vi" : {
@@ -28479,7 +28479,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorisez les notifications dans Réglages"
+            "value" : "Autorise les notifications dans Réglages"
           }
         },
         "es" : {
@@ -28503,7 +28503,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите уведомления в Настройках"
+            "value" : "Разреши уведомления в Настройках"
           }
         },
         "th" : {
@@ -28521,7 +28521,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povolte oznámení v Nastavení"
+            "value" : "Povol oznámení v Nastavení"
           }
         },
         "da" : {
@@ -28591,13 +28591,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A compliment arrives as a notification at the time you pick"
+            "value" : "A little hype arrives as a notification at the time you pick"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A compliment arrives as a notification at the time you pick"
+            "value" : "A little hype arrives as a notification at the time you pick"
           }
         },
         "ja" : {
@@ -28609,19 +28609,19 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在你选的时间，用通知送来一句夸夸"
+            "value" : "在你选的时间，用通知送来一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在你選的時間，用通知送來一句誇誇"
+            "value" : "在你選的時間，用通知送來一句彩虹屁"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zur gewählten Uhrzeit kommt ein Kompliment als Mitteilung"
+            "value" : "Zur gewählten Uhrzeit kommt ein Spruch als Mitteilung"
           }
         },
         "fr" : {
@@ -28633,7 +28633,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un cumplido te llega como notificación a la hora que elijas"
+            "value" : "Un piropo te llega como notificación a la hora que elijas"
           }
         },
         "it" : {
@@ -28651,7 +28651,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Комплимент придёт уведомлением в выбранное время"
+            "value" : "Ода придёт уведомлением в выбранное время"
           }
         },
         "th" : {
@@ -28669,7 +28669,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ve zvolený čas vám přijde kompliment jako oznámení"
+            "value" : "Ve zvolený čas ti přijde hláška jako oznámení"
           }
         },
         "da" : {
@@ -28681,7 +28681,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ένα κομπλιμέντο έρχεται ως γνωστοποίηση την ώρα που διαλέγεις"
+            "value" : "Ένα παίνεμα έρχεται ως γνωστοποίηση την ώρα που διαλέγεις"
           }
         },
         "fi" : {
@@ -28699,19 +28699,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et kompliment kommer som varsling på tidspunktet du velger"
+            "value" : "Skrytet kommer som varsling på tidspunktet du velger"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Op de gekozen tijd krijg je een compliment als melding"
+            "value" : "Op de gekozen tijd krijg je een hype als melding"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O wybranej godzinie dostaniesz komplement w powiadomieniu"
+            "value" : "O wybranej godzinie dostaniesz pean w powiadomieniu"
           }
         },
         "sv" : {
@@ -28723,7 +28723,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğin saatte bir iltifat bildirim olarak gelir"
+            "value" : "Seçtiğin saatte bir pohpoh bildirim olarak gelir"
           }
         }
       }
@@ -28752,7 +28752,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γράψτε κριτική"
+            "value" : "Γράψε κριτική"
           }
         },
         "en" : {
@@ -28764,7 +28764,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Write a Review"
+            "value" : "Write a review"
           }
         },
         "es" : {
@@ -28866,7 +28866,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "寫評價"
+            "value" : "撰寫評論"
           }
         }
       }
@@ -29336,7 +29336,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Держи комплимент"
+            "value" : "Держи оду"
           }
         },
         "es" : {
@@ -29515,7 +29515,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ส่งคำนี้ให้เพื่อน"
+            "value" : "ส่งคำชมนี้ให้เพื่อน"
           }
         },
         "vi" : {
@@ -29765,7 +29765,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ прислал(а) тебе оду"
+            "value" : "%@ шлёт тебе оду"
           }
         },
         "es" : {
@@ -29813,7 +29813,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ ti poslal(a) hlášku"
+            "value" : "%@ ti posílá hlášku"
           }
         },
         "da" : {
@@ -29825,7 +29825,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο/Η %@ σου έστειλε ένα παίνεμα"
+            "value" : "Παίνεμα για σένα από: %@"
           }
         },
         "fi" : {
@@ -30164,25 +30164,25 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends a random compliment as a link"
+            "value" : "Sends a random hype line as a link"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends a random compliment as a link"
+            "value" : "Sends a random hype line as a link"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用链接随机发一句夸夸"
+            "value" : "用链接随机发一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用連結隨機傳一句誇誇"
+            "value" : "用連結隨機傳一句彩虹屁"
           }
         },
         "ja" : {
@@ -30194,7 +30194,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправляет случайный комплимент ссылкой"
+            "value" : "Отправляет случайную оду ссылкой"
           }
         },
         "es" : {
@@ -30278,13 +30278,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stuurt een willekeurig compliment als link"
+            "value" : "Stuurt een willekeurige hype als link"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wysyła losowy komplement jako link"
+            "value" : "Wysyła losowy pean jako link"
           }
         },
         "sv" : {
@@ -30385,7 +30385,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posílejte hlášky kamarádům odkazem"
+            "value" : "Posílej hlášky kamarádům odkazem"
           }
         },
         "da" : {
@@ -30480,31 +30480,31 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправьте выбранную фразу ссылкой — друг увидит её сразу, без приложения, и ответит одним касанием."
+            "value" : "Отправь выбранную оду ссылкой — друг увидит её сразу, без приложения, и ответит одним касанием."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envía la frase elegida con un enlace: tu amigo la ve al instante sin la app y puede devolverte otra con un toque."
+            "value" : "Envía el piropo elegido con un enlace: tu amigo lo ve al instante sin la app y puede devolverte otro con un toque."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schick den gewählten Spruch als Link. Deine Freunde sehen ihn sofort ohne App und können mit einem Tipp zurückschwärmen."
+            "value" : "Schick den gewählten Spruch als Link. Deine Freunde sehen ihn sofort ohne App und können mit nur einem Fingertipp zurückschwärmen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envoie la phrase choisie par lien : ton ami la voit tout de suite sans l'app et peut te répondre d'un geste."
+            "value" : "Envoie le compliment choisi par lien : ton ami le voit tout de suite sans l'app et peut te répondre d'un geste."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Invia la frase scelta con un link: il tuo amico la vede subito senza l'app e può ricambiare con un tocco."
+            "value" : "Invia il complimento scelto con un link: chi lo riceve lo vede subito senza l'app e può ricambiare con un tocco."
           }
         },
         "pt-BR" : {
@@ -30516,7 +30516,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ส่งคำที่เลือกเป็นลิงก์ เพื่อนเปิดดูได้ทันทีโดยไม่ต้องมีแอป และชมกลับได้ในแตะเดียว"
+            "value" : "ส่งคำชมที่เลือกเป็นลิงก์ เพื่อนเปิดดูได้ทันทีโดยไม่ต้องมีแอป และชมกลับได้ในแตะเดียว"
           }
         },
         "vi" : {
@@ -30528,13 +30528,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pošlete vybranou hlášku odkazem. Kamarád ji uvidí hned bez aplikace a jedním klepnutím může oplatit."
+            "value" : "Pošli vybranou hlášku odkazem. Kamarád ji uvidí hned bez aplikace a jedním klepnutím ti ji může oplatit."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Send den valgte sætning som et link. Din ven ser den med det samme uden appen og kan rose tilbage med ét tryk."
+            "value" : "Send den valgte kompliment som et link. Din ven ser den med det samme uden appen og kan rose tilbage med ét tryk."
           }
         },
         "el" : {
@@ -30546,43 +30546,43 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lähetä valitsemasi lause linkkinä. Kaveri näkee sen heti ilman sovellusta ja voi kehua takaisin yhdellä napautuksella."
+            "value" : "Lähetä valitsemasi kehu linkkinä. Kaveri näkee sen heti ilman sovellusta ja voi kehua takaisin yhdellä napautuksella."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirim kalimat pilihanmu lewat tautan. Temanmu langsung melihatnya tanpa aplikasi dan bisa memuji balik dengan sekali ketuk."
+            "value" : "Kirim pujian pilihanmu lewat tautan. Temanmu langsung melihatnya tanpa aplikasi dan bisa memuji balik dengan sekali ketuk."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Send setningen du valgte som en lenke. Vennen din ser den med en gang uten appen og kan skryte tilbake med ett trykk."
+            "value" : "Send skrytet du valgte som en lenke. Vennen din ser det med en gang uten appen og kan skryte tilbake med ett trykk."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stuur de gekozen zin als link. Je vriend ziet hem meteen zonder de app en kan met één tik terug hypen."
+            "value" : "Stuur de gekozen hype als link. Je vriend ziet hem meteen zonder de app en kan met één tik terug hypen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyślij wybrane zdanie jako link. Znajomy zobaczy je od razu bez aplikacji i jednym dotknięciem odpowie tym samym."
+            "value" : "Wyślij wybrany pean jako link. Znajomy zobaczy go od razu bez aplikacji i jednym stuknięciem odpowie tym samym."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skicka frasen du valt som en länk. Din vän ser den direkt utan appen och kan peppa tillbaka med ett tryck."
+            "value" : "Skicka peppen du valt som en länk. Din vän ser den direkt utan appen och kan peppa tillbaka med ett tryck."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğin sözü bağlantıyla gönder. Arkadaşın uygulama olmadan hemen görür ve tek dokunuşla karşılık verebilir."
+            "value" : "Seçtiğin pohpohu bağlantıyla gönder. Arkadaşın uygulama olmadan hemen görür ve tek dokunuşla karşılık verebilir."
           }
         }
       }

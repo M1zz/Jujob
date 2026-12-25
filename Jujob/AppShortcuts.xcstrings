@@ -42,7 +42,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Piristä minua ${applicationName}illa"
+            "value" : "Piristä minua sovelluksella ${applicationName}"
           }
         },
         "fr" : {
@@ -54,7 +54,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semangati saya dengan ${applicationName}"
+            "value" : "Semangati aku dengan ${applicationName}"
           }
         },
         "it" : {
@@ -154,13 +154,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} en linje"
+            "value" : "${applicationName} en kompliment"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} ein Satz"
+            "value" : "${applicationName} ein Spruch"
           }
         },
         "el" : {
@@ -326,7 +326,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kannusta minua tilanteeseen ${situation} ${applicationName}lla"
+            "value" : "Kannusta minua tilanteeseen ${situation} sovelluksella ${applicationName}"
           }
         },
         "fr" : {
@@ -368,7 +368,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Moedig me aan voor ${situation} met ${applicationName}"
+            "value" : "Hype me op met ${applicationName}: ${situation}"
           }
         },
         "pl" : {
@@ -438,13 +438,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, opmuntring ${situation}"
+            "value" : "${applicationName}, ros ${situation}"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, Zuspruch ${situation}"
+            "value" : "${applicationName}, Spruch ${situation}"
           }
         },
         "el" : {
@@ -510,7 +510,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, aanmoediging ${situation}"
+            "value" : "${applicationName}, hype ${situation}"
           }
         },
         "pl" : {

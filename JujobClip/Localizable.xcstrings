@@ -37,7 +37,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ прислал(а) тебе оду"
+            "value" : "%@ шлёт тебе оду"
           }
         },
         "es" : {
@@ -85,7 +85,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ ti poslal(a) hlášku"
+            "value" : "%@ ti posílá hlášku"
           }
         },
         "da" : {
@@ -97,7 +97,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο/Η %@ σου έστειλε ένα παίνεμα"
+            "value" : "Παίνεμα για σένα από: %@"
           }
         },
         "fi" : {
@@ -442,25 +442,25 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends a random compliment as a link"
+            "value" : "Sends a random hype line as a link"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends a random compliment as a link"
+            "value" : "Sends a random hype line as a link"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用链接随机发一句夸夸"
+            "value" : "用链接随机发一句彩虹屁"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用連結隨機傳一句誇誇"
+            "value" : "用連結隨機傳一句彩虹屁"
           }
         },
         "ja" : {
@@ -472,7 +472,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправляет случайный комплимент ссылкой"
+            "value" : "Отправляет случайную оду ссылкой"
           }
         },
         "es" : {
@@ -556,13 +556,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stuurt een willekeurig compliment als link"
+            "value" : "Stuurt een willekeurige hype als link"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wysyła losowy komplement jako link"
+            "value" : "Wysyła losowy pean jako link"
           }
         },
         "sv" : {
@@ -901,7 +901,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Держи комплимент"
+            "value" : "Держи оду"
           }
         },
         "es" : {
