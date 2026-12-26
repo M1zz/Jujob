@@ -12687,139 +12687,139 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "We'll swap 'you' in every line\nfor your name!"
+            "value" : "We'll call you by name before each line!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "We'll swap \"you\" in the gushes\nfor your own name!"
+            "value" : "We'll call you by name before each line!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把彩虹屁里的“你”，\n换成你的名字！"
+            "value" : "夸你之前，\n先叫你的名字！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "彩虹屁裡的「你」\n會換成你的名字喔！"
+            "value" : "誇你之前，\n先叫你的名字！"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ほめちぎりの「あなた」を\nお名前に置き換えます!"
+            "value" : "ほめる前に\nお名前を呼びます!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вместо «ты» в одах\nподставим твоё имя!"
+            "value" : "Перед комплиментом\nбудем звать тебя по имени!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pondré tu nombre\nen lugar de «tú» en los piropos."
+            "value" : "¡Te llamaré por tu nombre antes de cada piropo!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wir setzen deinen Namen\nstatt „du“ in die Sprüche ein!"
+            "value" : "Vor den Sprüchen rufen wir dich beim Namen!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je mets ton prénom à la place\nde « tu » dans les compliments !"
+            "value" : "Je t’appelle par ton prénom avant les compliments !"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nei complimenti, al posto di \"tu\",\nmetto il nome che scegli!"
+            "value" : "Ti chiamo per nome prima dei complimenti!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nos elogios, no lugar de “você”,\nvou usar o seu nome!"
+            "value" : "Vou chamar você pelo nome antes dos elogios!"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เราจะใส่ชื่อของคุณแทนคำว่า\n'คุณ' ในคำชมให้เอง!"
+            "value" : "เราจะเรียกชื่อคุณ\nก่อนคำชม!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em sẽ gọi tên bạn thay cho\n'bạn' trong lời khen nhé!"
+            "value" : "Mình sẽ gọi tên bạn\ntrước lời khen!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V hláškách místo „ty“\nbudu používat tvé jméno!"
+            "value" : "Před každou lichotkou\ntě oslovíme jménem!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der, hvor der står \"du\",\nsætter jeg dit navn ind!"
+            "value" : "Vi kalder dig ved navn\nfør komplimenterne!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Θα βάλω το όνομά σου στα παινέματα\nστη θέση του «εσύ»!"
+            "value" : "Θα σε φωνάζουμε με το όνομά σου\nπριν από κάθε κομπλιμέντο!"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Korvaan kehuissa sanan ”sinä”\nnimelläsi!"
+            "value" : "Kutsumme sinua nimeltä\nennen kehuja!"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aku ganti 'kamu' di pujian\ndengan namamu!"
+            "value" : "Kami akan memanggil namamu\nsebelum pujian!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg bytter ut «du» i skrytene\nmed navnet ditt!"
+            "value" : "Vi sier navnet ditt\nfør komplimentene!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In de hypes zet ik jouw naam\nin plaats van 'jij'!"
+            "value" : "We noemen je naam\nvoor elk compliment!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W peanach wstawimy twoje imię\nzamiast słowa „ty”!"
+            "value" : "Przed komplementem\nzawołamy cię po imieniu!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vi byter ut ”du” i peppen\nmot ditt eget namn!"
+            "value" : "Vi säger ditt namn\nföre komplimangerna!"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pohpohlarda 'sen' yerine\nismini kullanalım!"
+            "value" : "İltifattan önce\nsana adınla sesleneceğiz!"
           }
         }
       }

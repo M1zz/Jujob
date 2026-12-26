@@ -163,13 +163,14 @@ struct JujobShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: DailyCheerIntent(),
-            phrases: ["Cheer me up with \(.applicationName)", "\(.applicationName) one line"],
+            phrases: ["Hype me up with \(.applicationName)", "Cheer me up with \(.applicationName)", "\(.applicationName) one line"],
             shortTitle: "A Little Cheer",
             systemImageName: "heart"
         )
         AppShortcut(
             intent: SituationCheerIntent(),
             phrases: [
+                "I need some \(\.$situation) hype from \(.applicationName)",
                 "Cheer me on for \(\.$situation) with \(.applicationName)",
                 "\(.applicationName) \(\.$situation) cheer"
             ],

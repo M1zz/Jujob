@@ -41,18 +41,30 @@ final class JujobCoreTests: XCTestCase {
         XCTAssertEqual(WidgetManager.startingCategory(stored: "힘들때", defaultsFixed: false), .tough)
     }
 
-    /// 이름을 넣으면 '당신' 자리에 이름이 들어가고, 다른 낱말 속 글자는 건드리지 않는다.
-    func testInsertNameReplacesOnlyTheSecondPersonWord() {
-        let token = UserPreferencesManager.nameToken
-        let text = "\(token), 최고예요"
-        XCTAssertEqual(UserPreferencesManager.insertName("민지", into: text), "민지, 최고예요")
-        XCTAssertEqual(UserPreferencesManager.insertName("민지", into: "오늘도 좋은 하루"), "오늘도 좋은 하루")
+    /// 한국어는 '당신' 자리에 이름이 들어가고, 그 낱말이 없는 문구는 그대로다.
+    func testKoreanNameReplacesTheSecondPersonWord() {
+        func insert(_ text: String) -> String {
+            UserPreferencesManager.insertName("민지", into: text, language: "ko", token: "당신")
+        }
+        XCTAssertEqual(insert("당신, 최고예요"), "민지, 최고예요")
+        XCTAssertEqual(insert("오늘도 좋은 하루"), "오늘도 좋은 하루")
     }
 
-    /// 이름에 정규식 기호가 있어도 그대로 들어간다.
+    /// 다른 언어는 이름을 앞에서 부르고 문장은 건드리지 않는다. 낱말 속 글자(yourself)는 2인칭이 아니다.
+    func testOtherLanguagesCallTheNameFirst() {
+        func insert(_ text: String, _ language: String, _ token: String) -> String {
+            UserPreferencesManager.insertName("Mina", into: text, language: language, token: token)
+        }
+        XCTAssertEqual(insert("You are a hero", "en", "you"), "Mina! You are a hero")
+        XCTAssertEqual(insert("Believe in yourself", "en", "you"), "Believe in yourself")
+        XCTAssertEqual(insert("Tu es un héros", "fr", "tu"), "Mina ! Tu es un héros")
+        XCTAssertEqual(insert("あなたは最高", "ja", "あなた"), "Mina、あなたは最高")
+    }
+
+    /// 이름에 특수 기호가 있어도 그대로 들어간다.
     func testInsertNameKeepsSpecialCharacters() {
-        let token = UserPreferencesManager.nameToken
-        XCTAssertEqual(UserPreferencesManager.insertName("$1 & \\o/", into: token), "$1 & \\o/")
+        XCTAssertEqual(UserPreferencesManager.insertName("$1 & \\o/", into: "당신", language: "ko", token: "당신"), "$1 & \\o/")
+        XCTAssertEqual(UserPreferencesManager.insertName("$1", into: "you", language: "en", token: "you"), "$1! you")
     }
 
     /// 주접은 641개다. 50 · 100개를 본 업적이 "모두 봤다" 고 하지 않는다.

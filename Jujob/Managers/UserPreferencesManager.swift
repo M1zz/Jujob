@@ -400,20 +400,27 @@ class UserPreferencesManager: ObservableObject {
             return quoteText
         }
 
-        // "당신" -> 사용자 이름으로 변경
         return Self.insertName(userName, into: quoteText)
     }
 
-    /// 문구 속 `nameToken` 을 이름으로 바꾼다. 띄어쓰기 언어에서 낱말 일부(영어 you → yourself)는 건드리지 않는다.
-    static func insertName(_ name: String, into text: String) -> String {
+    /// 2인칭 낱말이 든 문구에 이름을 넣는다. 한국어는 그 낱말을 이름으로 바꾸고,
+    /// 다른 언어는 바꾸면 동사가 어긋나므로("Mina are a hero") 문장 앞에서 이름을 부른다.
+    static func insertName(_ name: String, into text: String,
+                           language: String = Bundle.main.preferredLocalizations.first ?? "ko",
+                           token: String = nameToken) -> String {
+        guard language != "ko" else { return text.replacingOccurrences(of: token, with: name) }
+
+        // 띄어쓰기 언어에서 낱말 일부(영어 you → yourself)는 2인칭으로 보지 않는다.
         let letter = "[\\p{Latin}\\p{Cyrillic}\\p{Greek}]"
-        let pattern = "(?<!\(letter))\(NSRegularExpression.escapedPattern(for: nameToken))(?!\(letter))"
-        return text.replacingOccurrences(of: pattern,
-                                         with: NSRegularExpression.escapedTemplate(for: name),
-                                         options: .regularExpression)
+        let pattern = "(?<!\(letter))\(NSRegularExpression.escapedPattern(for: token))(?!\(letter))"
+        guard text.range(of: pattern, options: [.regularExpression, .caseInsensitive]) != nil else { return text }
+
+        // 대문자로 시작하는 문장이 그대로 이어지게 느낌표로 부른다. 대소문자가 없는 글은 그 언어의 쉼표로.
+        let call = ["ja": "、", "zh-Hans": "，", "zh-Hant": "，", "ar": "، ", "th": " ", "fr": " ! "][language] ?? "! "
+        return name + call + text
     }
 
-    /// 주접 문구에서 사용자 이름으로 바꿔 넣을 2인칭 표현.
+    /// 주접 문구의 2인칭 낱말 — 이 낱말이 든 문구에만 이름을 넣는다.
     /// 언어마다 그 언어 주접 문구에 실제로 쓰인 낱말과 같아야 이름 넣기가 동작한다.
     static let nameToken = String(localized: "당신", comment: "Name setting: the second-person word in the quotes that gets replaced with the user's name. Must match the exact word used in this language's quote translations.")
 }
