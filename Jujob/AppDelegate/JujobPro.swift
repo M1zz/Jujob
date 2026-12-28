@@ -68,6 +68,8 @@ enum ProMoment: Hashable, Identifiable {
     case streak
     /// 위젯 꾸미기 아래 · 설정 맨 위의 '오늘의 주접 Pro' 줄.
     case settings
+    /// 할인 기간 배너의 단추.
+    case sale
 
     var id: Self { self }
 
@@ -78,7 +80,20 @@ enum ProMoment: Hashable, Identifiable {
         case .backgroundImage: .backgroundImage
         case .colors: .colors
         case .lineSpacing: .lineSpacing
-        case .streak, .settings: nil
+        case .streak, .settings, .sale: nil
+        }
+    }
+
+    /// 통계에 남기는 이름 (`paywallShown(reason:)`). 어느 글꼴이었는지는 남기지 않는다.
+    var reason: String {
+        switch self {
+        case .font: "fonts"
+        case .backgroundImage: "backgroundImage"
+        case .colors: "colors"
+        case .lineSpacing: "lineSpacing"
+        case .streak: "streak"
+        case .settings: "settings"
+        case .sale: "sale"
         }
     }
 
