@@ -106,7 +106,7 @@ struct MainContentView: View {
             if actionSheet != .widgetSetup, actionSheet != .settings { actionSheet = .paywall($0) }
         }
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 Pro 요금제를 연다 (LeeoKit).
-        .leeoSaleBanner { pro.present(.settings) }
+        .leeoSaleBanner { pro.present(.sale) }
         .onReceive(pro.graduationRequests) { if actionSheet == nil { actionSheet = .graduation } }
         // 권한이 바뀌면 미리보기도 같은 모양으로 그린다 (위젯에는 JujobPro 가 App Group 으로 비춘다).
         .onReceive(pro.$isOpen) { manager.isPremiumUser = $0 }
