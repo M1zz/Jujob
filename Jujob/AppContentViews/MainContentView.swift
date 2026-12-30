@@ -59,6 +59,8 @@ struct MainContentView: View {
         } result: {
             bubblePane.jujobScreen()
         }
+        // 피사계 심도: 시트가 뜬 동안 홈이 살짝 물러난다 (LeeoCamera).
+        .leeoDepth(actionSheet != nil)
         .sheet(item: $actionSheet) { item in
             switch item {
             case .saved(let tab):

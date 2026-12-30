@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct SavedQuotesView: View {
     enum Tab: Hashable { case favorites, history }
@@ -25,10 +26,14 @@ struct SavedQuotesView: View {
                 .padding(.horizontal)
                 .padding(.vertical, 8)
 
-                switch tab {
-                case .favorites: FavoritesView(widgetManager: widgetManager)
-                case .history: HistoryView(widgetManager: widgetManager)
+                Group {
+                    switch tab {
+                    case .favorites: FavoritesView(widgetManager: widgetManager)
+                    case .history: HistoryView(widgetManager: widgetManager)
+                    }
                 }
+                // 옆으로 돌리기: 칸을 바꾸면 그 칸이 있는 쪽에서 들어온다 (LeeoCamera).
+                .leeoPan(tab == .favorites ? 0 : 1)
             }
             .jujobScreen()
             .navigationTitle("모아 둔 주접")

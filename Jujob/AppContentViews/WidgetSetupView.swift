@@ -46,6 +46,8 @@ struct WidgetSetupView: View {
                 }
             }
             .jujobScreen()
+            // 피사계 심도: 글꼴 · 사진 · 요금제 시트가 뜬 동안 꾸미던 화면이 물러난다 (LeeoCamera).
+            .leeoDepth(sub != nil)
             .tint(JujobTheme.ink)
             .navigationTitle("위젯 꾸미기")
             .navigationBarTitleDisplayMode(.inline)

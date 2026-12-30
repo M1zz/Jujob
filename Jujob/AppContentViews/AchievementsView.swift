@@ -24,7 +24,8 @@ struct AchievementsView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 24) {
-                    StreakSection
+                    // 컷의 호흡: 큰 숫자 → 스티커 → 특별 주접 순서로 드러난다 (LeeoCamera).
+                    StreakSection.leeoStagger(0)
                     if pro.hasPro {
                         // 주접을 받은 날이 쌓였을 때만, 드물게 응원을 부탁한다 (모달 아님). 이미 Pro 를 가진 사람에게만.
                         LeeoTipAskSlot<JujobSpec>(tipJar: JujobSpec.tipJar,
@@ -32,9 +33,9 @@ struct AchievementsView: View {
                     } else if showsStreakProCard {
                         StreakProCard
                     }
-                    StickerSection
+                    StickerSection.leeoStagger(1)
                     if let selected {
-                        SpecialQuotesCard(achievement: selected)
+                        SpecialQuotesCard(achievement: selected).leeoStagger(2)
                     }
                 }
                 .padding(20)
