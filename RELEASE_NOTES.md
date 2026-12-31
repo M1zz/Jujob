@@ -1,5 +1,151 @@
 # 오늘의 주접 릴리즈 노트
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+주접이 다시 한국어로 나와요
+요금제와 의견 화면의 글자가 커졌어요
+나의 기록 숫자가 차례로 나타나요
+
+### App Store (en)
+
+Compliments show in Korean again
+Larger text on plans and feedback
+My stats now appear one by one
+
+### App Store (en-GB)
+
+Compliments show in Korean again
+Larger text on plans and feedback
+My stats now appear one by one
+
+### App Store (zh-Hans)
+
+韩语设备上重新显示韩语夸奖
+方案和反馈页面的文字更大了
+我的记录数字会依次出现
+
+### App Store (zh-Hant)
+
+韓文裝置上重新顯示韓文稱讚
+方案和意見頁面的文字更大了
+我的紀錄數字會依序出現
+
+### App Store (ja)
+
+韓国語の端末でほめ言葉が韓国語に戻りました
+プランとご意見の画面の文字を大きくしました
+マイ記録の数字が順に現れます
+
+### App Store (Russian)
+
+Комплименты снова видны на корейском
+Крупнее текст в тарифах и отзывах
+Числа в статистике появляются по очереди
+
+### App Store (Spanish)
+
+Los piropos vuelven a verse en coreano
+Texto más grande en planes y opiniones
+Tus cifras aparecen una a una
+
+### App Store (German)
+
+Komplimente wieder auf Koreanisch
+Größere Schrift bei Abos und Feedback
+Deine Zahlen erscheinen nacheinander
+
+### App Store (French)
+
+Les compliments reviennent en coréen
+Texte agrandi : offres et avis
+Vos chiffres apparaissent un par un
+
+### App Store (Italian)
+
+I complimenti tornano in coreano
+Testo più grande in piani e opinioni
+I tuoi numeri appaiono uno alla volta
+
+### App Store (pt-BR)
+
+Os elogios voltam a aparecer em coreano
+Texto maior em planos e opiniões
+Seus números aparecem um a um
+
+### App Store (Thai)
+
+คำชมกลับมาแสดงเป็นภาษาเกาหลี
+ตัวอักษรหน้าแพ็กเกจและความเห็นใหญ่ขึ้น
+ตัวเลขสถิติปรากฏทีละรายการ
+
+### App Store (Vietnamese)
+
+Lời khen lại hiện bằng tiếng Hàn
+Chữ lớn hơn ở phần gói và góp ý
+Các con số lần lượt hiện ra
+
+### App Store (Czech)
+
+Komplimenty jsou zase v korejštině
+Větší text u tarifů a zpětné vazby
+Vaše čísla se objeví postupně
+
+### App Store (Danish)
+
+Komplimenter vises igen på koreansk
+Større tekst i abonnementer og feedback
+Dine tal vises ét ad gangen
+
+### App Store (Greek)
+
+Τα κομπλιμέντα ξανά στα κορεατικά
+Μεγαλύτερο κείμενο σε πλάνα και σχόλια
+Οι αριθμοί σου εμφανίζονται ένας ένας
+
+### App Store (Finnish)
+
+Kehut näkyvät taas koreaksi
+Isompi teksti tilaus- ja palautesivuilla
+Lukusi ilmestyvät yksi kerrallaan
+
+### App Store (Indonesian)
+
+Pujian kembali tampil dalam bahasa Korea
+Teks paket dan masukan lebih besar
+Angka catatanmu muncul satu per satu
+
+### App Store (Norwegian Bokmål)
+
+Komplimentene vises på koreansk igjen
+Større tekst i abonnement og innspill
+Tallene dine vises ett om gangen
+
+### App Store (Dutch)
+
+Complimenten weer in het Koreaans
+Grotere tekst bij abonnement en feedback
+Je cijfers verschijnen een voor een
+
+### App Store (Polish)
+
+Komplementy znów są po koreańsku
+Większy tekst w planach i opiniach
+Twoje liczby pojawiają się po kolei
+
+### App Store (Swedish)
+
+Komplimangerna visas på koreanska igen
+Större text i abonnemang och feedback
+Dina siffror visas en i taget
+
+### App Store (Turkish)
+
+İltifatlar yeniden Korece görünüyor
+Planlar ve geri bildirimde yazı büyüdü
+Sayıların sırayla beliriyor
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
